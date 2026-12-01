@@ -170,6 +170,7 @@ export default function TestRun() {
   const [sheet, setSheet] = useState(false);
   const [saved, setSaved] = useState(null);
   const started = useRef(0);
+  const sectionDeadline = useRef(0);
   const focusRef = useRef(null);
 
   useEffect(() => {
@@ -212,8 +213,13 @@ export default function TestRun() {
   // Section timer.
   useEffect(() => {
     if (phase !== 'run') return undefined;
-    const id = setInterval(() => setLeft((s) => s - 1), 1000);
-    return () => clearInterval(id);
+    const tick = () => setLeft(Math.max(0, Math.ceil((sectionDeadline.current - Date.now()) / 1000)));
+    const id = setInterval(tick, 1000);
+    document.addEventListener('visibilitychange', tick);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener('visibilitychange', tick);
+    };
   }, [phase]);
   useEffect(() => {
     if (phase === 'run' && left <= 0) endSection();
@@ -240,7 +246,9 @@ export default function TestRun() {
   const startSection = (n) => {
     setSection(n);
     setIndex(0);
-    setLeft(test.sections[n].minutes * 60);
+    const seconds = test.sections[n].minutes * 60;
+    sectionDeadline.current = Date.now() + seconds * 1000;
+    setLeft(seconds);
     setPhase('run');
   };
   const begin = () => {

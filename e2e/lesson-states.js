@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { topikStates, visitTopik } from './topik-states.js';
 
 const courses = await Promise.all(['ko', 'ar'].map(async lang => {
   const day = JSON.parse(await readFile(new URL(`../src/data/${lang}/day01.json`, import.meta.url)));
@@ -15,7 +16,7 @@ const courseStates = [
 
 export const expectedStates = [
   'landing', 'ar-landing', 'welcome', 'welcome-error',
-  ...courseStates, ...courseStates.map(state => `ar-${state}`), 'profile-edit', '404',
+  ...courseStates, ...courseStates.map(state => `ar-${state}`), ...topikStates, 'profile-edit', '404',
 ];
 
 function typingTarget(button) {
@@ -44,7 +45,12 @@ export async function visitStates(page, baseURL, { theme, mobile }, scan) {
     const response = await page.goto(url, { waitUntil: 'domcontentloaded' });
     assert.equal(response.status(), status, url);
     assert.equal(page.url(), url);
-    await page.locator(`main#main ${selector}`).first().waitFor();
+    try {
+      await page.locator(`main#main ${selector}`).first().waitFor();
+    } catch (error) {
+      const visible = await page.locator('body').innerText({ timeout: 1000 }).catch(() => '');
+      throw new Error(`Missing ${selector} on ${url}. Visible text: ${visible.slice(0, 500)}`, { cause: error });
+    }
     await page.waitForFunction(expected =>
       document.documentElement.dataset.theme === expected &&
       matchMedia('(prefers-reduced-motion: reduce)').matches, theme);
@@ -66,6 +72,7 @@ export async function visitStates(page, baseURL, { theme, mobile }, scan) {
   await name.fill('Ari');
   await activate(page.getByRole('button', { name: 'Start learning Korean' }));
   await page.getByRole('heading', { level: 1, name: /Ari/ }).waitFor();
+  await visitTopik(page, open, activate, scan);
 
   for (const course of courses) {
     const { lang, day } = course;
