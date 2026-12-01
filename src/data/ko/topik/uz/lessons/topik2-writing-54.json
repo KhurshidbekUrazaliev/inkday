@@ -1,0 +1,90 @@
+{
+  "teach": {
+    "tests": "54-savolda ijtimoiy mavzuda 600–700 belgidan iborat dalilli insho yozasiz. -다 uslubida yozib, topshiriqning har bir kichik savoliga javob bering. Insho 50 ball turadi, eng katta ulush tildan foydalanishga beriladi. Savol matnini koʻchirmang. Chala inshoga ham qisman ball beriladi, shuning uchun javobni boʻsh qoldirmang.",
+    "method": [
+      "Rejaga 3–5 daqiqa ajrating. Kirish, har bir kichik savol va xulosa uchun bittadan qatorga tayanch soʻzlarni yozing.",
+      "Kirish qismida (taxminan 100–150 belgi) masalani tanishtiring va nimalarni muhokama qilishingizni ayting.",
+      "Asosiy qismda (taxminan 400–450 belgi) har bir kichik savolga bitta xatboshi ajrating. Har birida fikr, sabab va misol boʻlsin. 첫째, 둘째, 또한, 그러나, 예를 들어 kabi bogʻlovchilardan foydalaning.",
+      "Xulosada (taxminan 100–150 belgi) 이처럼 yoki 따라서 bilan fikrlarni umumlashtiring va oʻz qarashingizni bildiring. Bu yerda yangi fikr kiritmang.",
+      "600–700 belgi chegarasida qolish uchun taxminan 650 belgini moʻljallang. Soʻng -요 va -습니다 yakunlari qolmaganini tekshiring."
+    ],
+    "traps": [
+      "Kichik savollardan birini tushirib qoldirish. Har biri topshiriqning bir qismi.",
+      "Oʻz soʻzlaringiz bilan yozish oʻrniga topshiriqdagi gaplarni koʻchirish.",
+      "Ogʻzaki nutqdagi 근데, 되게, 진짜 kabi soʻzlar va -요 yakunlarini ishlatish.",
+      "Vaqt yetmay qolishi. Ayrimlar 50 balli 54-savolga vaqt ajratish uchun avval shuni yozadi."
+    ],
+    "phrases": [
+      {
+        "en": "soʻnggi paytlarda … ijtimoiy masalaga aylandi"
+      },
+      {
+        "en": "…ni koʻrib chiqaman"
+      },
+      {
+        "en": "birinchidan · ikkinchidan"
+      },
+      {
+        "en": "masalan"
+      },
+      {
+        "en": "chunki, buning sababi"
+      },
+      {
+        "en": "boshqa tomondan"
+      },
+      {
+        "en": "buni amalga oshirish uchun"
+      },
+      {
+        "en": "yuqorida koʻrib chiqilganidek"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Kitob oʻqish haqidagi 54-savol inshosiga qaysi kirish eng mos?",
+        "explain": "① masalani qoʻyadi va inshoda qaysi savollarga javob berilishini tanishtiradi. U -다 uslubida yozilgan."
+      },
+      "walkthrough": [
+        "Kirishda muammo qoʻyiladi va inshoda nimalar koʻrib chiqilishi aytiladi.",
+        "② ogʻzaki uslubda yozilgan va shaxsiy didga urgʻu beradi. ③ faqat sarlavha. ④ oʻqishning ahamiyati yoki inshoda muhokama qilinadigan masalalarni tanishtirmay, noaniq baho beradi.",
+        "① kirishning ikkala vazifasini ham mos uslubda bajaradi."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2w4-01": {
+      "promptEn": "54-savol inshosiga qaysi bogʻlovchi mos kelmaydi?",
+      "explain": "근데 ogʻzaki nutqqa xos. Yozma javobda 그런데 yoki 그러나 ishlating. Qolgan bogʻlovchilar yozma uslubga mos."
+    },
+    "tk-t2w4-02": {
+      "promptEn": "Eng yaxshi xulosa qaysi?",
+      "explain": "Xulosada muhokama umumlashtiriladi (이상에서 살펴본 바와 같이) va muallif qarashi bildiriladi (따라서 ...). ① yangi mavzuni boshlaydi."
+    },
+    "tk-t2w4-03": {
+      "promptEn": "Qaysi variant 54-savolning hajm va shakl talablariga mos?",
+      "explain": "Taxminan 650 belgi, -다 uslubi hamda kirish, asosiy qism va xulosadan iborat tuzilish."
+    },
+    "tk-t2w4-04": {
+      "promptEn": "Uchala masalaga javob berib, 600–700 belgi yozing. Topshiriqdagi gaplarni koʻchirmang.",
+      "explain": "Toʻrtta xatboshi bor. Avval masala tanishtiriladi, keyin har bir kichik savolga bir xatboshi ajratilib, yakunda muallifning qarashi bildiriladi. 예를 들어, 또한, 그러나, 우선, 그러므로 fikrlarni bogʻlab turadi.",
+      "outline": [
+        "Kirish. Sunʼiy intellekt koʻp sohada ishlatiladi, foyda keltiradi va ayrim muammolarni ham yuzaga chiqaradi.",
+        "Foydalar. Tezlik va aniqlik, shifoxonalar va taʼlimdan misollar, xavfsizlik.",
+        "Muammolar. Shaxsiy maʼlumotlarning sizib chiqishi, ortiqcha qaramlik va yolgʻon maʼlumot.",
+        "Choralar. Maʼlumotlarni himoyalash qoidalari, foydalanuvchining tanqidiy yondashuvi va maktablarda oʻqitish.",
+        "Xulosa. Sunʼiy intellekt vositadir. Undan qanday foydalanishimiz oʻzimizga bogʻliq."
+      ]
+    },
+    "tk-t2w4-05": {
+      "promptEn": "Uchala masalaga javob berib, 600–700 belgi yozing. Topshiriqdagi gaplarni koʻchirmang.",
+      "explain": "Asosiy qismning har bir xatboshisi kichik savolga javob beruvchi gap bilan boshlanadi, keyin shu fikr asoslanadi. Xulosa 아울러 ... 할 것이다 shaklida oxirgi xatboshiga qoʻshilgan.",
+      "outline": [
+        "Kirish. Ilgari taʼlim maktab bilan tugagan boʻlsa, hozir barcha yoshdagi odamlar oʻqiydi.",
+        "Sabablar. Jamiyat va texnologiya tez oʻzgaradi, odamlar nafaqadan keyin ham uzoqroq umr koʻradi.",
+        "Foydalar. Insonning oʻziga ishonchi va qoniqishi ortadi. Jamiyatda moslashuvchanlik va avlodlar oʻrtasidagi tushunish kuchayadi.",
+        "Choralar. Hamyonbop mashgʻulotlar, kechki va onlayn kurslar, ish beruvchilar koʻmagi hamda munosabatning oʻzgarishi."
+      ]
+    }
+  }
+}

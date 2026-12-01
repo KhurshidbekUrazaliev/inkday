@@ -1,0 +1,77 @@
+{
+  "teach": {
+    "tests": "Qogʻozdagi imtihonda 53- va 54-savollarga 원고지 (katakli qogʻoz)da yozasiz. Har katakka bitta belgi sigʻadi. Joylashtirish qoidalari belgilar soniga va javobning baholovchiga qanday koʻrinishiga taʼsir qiladi. Javob maydonidan tashqariga yozilgan qismga ball berilmaydi. Kompyuterdagi imtihonda matn teriladi, ammo hajm hisobida boʻshliqlar ham sanaladi.",
+    "method": [
+      "Har bir xatboshining birinchi qatorida bitta katak tashlab yozing.",
+      "Har bir hangul boʻgʻini yoki bosh lotin harfiga bittadan katak ajrating. Kichik lotin harflarini juftlab yozing. Soʻzlar orasidagi boʻshliq ham bitta katak.",
+      "Qatorga sigʻmay qolgan soʻzlararo boʻshliqni yangi qatorning boshiga koʻchirmang. Yangi qatorni keyingi soʻzdan boshlang.",
+      "Bir katakka ikkita raqam yozing. 2026 uchun ikki katak kerak. Biriga 20, ikkinchisiga 26 yoziladi.",
+      "Toʻlgan qatordan keyingi nuqta yoki vergulni oxirgi katakka harf bilan birga yozing. Agar bitta boʻsh katak qolgan boʻlsa, ochiluvchi qavsni ichidagi matn bilan birga keyingi qatordan boshlang.",
+      "Soʻroq yoki undov belgisidan keyin bir katak boʻsh qoldiring. Nuqta yoki verguldan keyin boʻsh katak talab qilinmaydi.",
+      "Tire (―) yoki koʻp nuqta (……) uchun ikki katak ajrating."
+    ],
+    "traps": [
+      "200–300 va 600–700 belgi hisobiga boʻshliqlar ham kirishini unutish.",
+      "Yangi qatorni nuqta yoki vergul bilan boshlash.",
+      "Xatboshi boshlanmagan joyda ham yangi qator boshida katak tashlab ketish.",
+      "Bir katakka ikkita bosh harf yozish. Faqat kichik lotin harflari va raqamlar juftlab yoziladi."
+    ],
+    "phrases": [
+      {
+        "en": "원고지 (katakli qogʻoz)"
+      },
+      {
+        "en": "katak"
+      },
+      {
+        "en": "soʻzlar orasidagi boʻshliq"
+      },
+      {
+        "en": "xatboshi"
+      },
+      {
+        "en": "satr boshida joy tashlash"
+      },
+      {
+        "en": "nuqta · vergul"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Qaysi qoida 원고지 (katakli qogʻoz)ga toʻgʻri keladi?",
+        "explain": "Har bir xatboshi bitta boʻsh katak bilan boshlanadi. Soʻzlar orasidagi boʻshliq bitta katakni egallaydi, raqamlar ikki donadan yoziladi. Soʻzlararo boʻshliq yangi qator boshiga koʻchirilmaydi."
+      },
+      "walkthrough": [
+        "② xato. Boʻshliq bitta katakni egallaydi va javob hajmida sanaladi.",
+        "③ xato. Bir katakka ikki raqam yoziladi.",
+        "④ xato. Soʻzlararo boʻshliq qator boshiga koʻchirilmaydi. ① xatboshi qoidasini toʻgʻri ifodalagan."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2wg-01": {
+      "promptEn": "원고지 (katakli qogʻoz)da «2026년» qanday yoziladi?",
+      "explain": "Har bir katakka ikkitadan raqam yoziladi. Birinchi katakka 20, ikkinchisiga 26, keyin alohida katakka 년 yoziladi."
+    },
+    "tk-t2wg-02": {
+      "promptEn": "Qatorning oxirgi katagi harf bilan band. Undan keyin nuqta qoʻyish kerak. Nima qilasiz?",
+      "explain": "Nuqta oldingi soʻz bilan qoladi. Soʻz qatorni toʻldirgan boʻlsa, nuqtani oʻsha soʻzning oxirgi katagiga yozing."
+    },
+    "tk-t2wg-03": {
+      "promptEn": "Soʻzlar orasidagi boʻshliq yangi qatorning birinchi katagiga toʻgʻri kelib qoldi. Nima qilasiz?",
+      "explain": "Faqat yangi xatboshi boʻsh katak bilan boshlanadi. Boshqa holatda keyingi qatorni navbatdagi soʻzdan boshlang."
+    },
+    "tk-t2wg-04": {
+      "promptEn": "53- va 54-savol javoblarining hajmida boʻshliqlar qanday sanaladi?",
+      "explain": "Har bir boʻshliq bitta katakni egallaydi va bitta belgi sifatida sanaladi."
+    },
+    "tk-t2wg-05": {
+      "promptEn": "Har qatorda 20 ta katak boʻlsa, 650 ta band katak uchun nechta qator kerak?",
+      "explain": "650 ta katak 32 qatorni toʻliq, keyingi qatorning esa yarmini band qiladi. Demak, kamida 33 qator kerak."
+    },
+    "tk-t2wg-06": {
+      "promptEn": "Vergul 원고지 (katakli qogʻoz)da qanday yoziladi?",
+      "explain": "Bu yerda vergul uchun boʻsh katak bor. Agar oldingi belgi qatorning oxirgi katagini egallaganida, vergul shu belgi bilan bir katakka yozilardi."
+    }
+  }
+}

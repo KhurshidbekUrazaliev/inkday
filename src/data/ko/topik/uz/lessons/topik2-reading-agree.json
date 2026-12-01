@@ -1,0 +1,142 @@
+{
+  "teach": {
+    "tests": "32–34-savollarning har birida koʻpincha tarix, fan, madaniyat yoki jamiyatga oid axborot matni beriladi. Unga mazmunan mos fikrni (내용이 같은 것) tanlaysiz. Matnlarda tafsilot va yozma uslubga xos soʻzlar koʻp. Vazifa ulardagi faktlarni tekshirishdan iborat.",
+    "method": [
+      "Avval variantlarni oʻqing va har biridagi tayanch soʻzni belgilang. Bu ism, son, vaqt yoki sabab boʻlishi mumkin.",
+      "Har bir tayanch soʻzga oid gapni toping. Kim, qachon va qancha degan savollarni, shuningdek nima nimaga sabab boʻlganini matn bilan solishtiring.",
+      "Maʼnoni oʻzgartiradigan soʻzlarga eʼtibor bering. 처음 «birinchi marta», 오직 «faqat», 아직 «hali», 더 이상 «endi boshqa», 반드시 «albatta» degani.",
+      "Toʻgʻri variant mazmunni koʻpincha boshqa soʻz bilan ifodalaydi. Masalan, 증가했다 oʻrniga 늘었다 yoki 감소했다 oʻrniga 줄었다 deyiladi."
+    ],
+    "traps": [
+      "Sabab va natija oʻrin almashgan variantlar. «A ga B sabab boʻldi» degan fikrni «B ga A sabab boʻldi» deb berish.",
+      "Vaqt yoki tartib almashtirilgan variantlar. Masalan, 마지막 oʻrniga 처음 yoki 1443년 oʻrniga 1446년 deyiladi.",
+      "Hayotda toʻgʻri boʻlsa ham, berilgan matnda aytilmagan faktlar."
+    ],
+    "phrases": [
+      {
+        "en": "qayd, yozuv"
+      },
+      {
+        "en": "keng miqyosda"
+      },
+      {
+        "en": "hozirgi kunda"
+      },
+      {
+        "en": "birinchi marta"
+      },
+      {
+        "en": "kelib chiqmoq"
+      },
+      {
+        "en": "chamalamoq, taxmin qilmoq"
+      },
+      {
+        "en": "mos kelmoq"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+        "explain": "훈민정음 반포를 기념하고 있다 degani bayramda 훈민정음 ning eʼlon qilingani nishonlanishini anglatadi."
+      },
+      "walkthrough": [
+        "Variantlardagi tayanch iboralar 1446년 처음, 한자를 쉽게, 한글날 va 한자를 배우기 위해.",
+        "Yozuv 1443-yilda yaratilgan, 1446-yilda eʼlon qilingan. ① sanalarni almashtirgan. Xitoy iyerogliflarini oʻrganish qiyin boʻlgan, ② esa buning aksini aytadi. ④ da yozuvning yaratilish maqsadi xato.",
+        "Matnga koʻra, Koreyada ushbu eʼlon 9-oktabrda yodga olinadi. Bunga ③ mos."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2re-01": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "Asalari uzoqdagi gul shirasi manbasining yoʻnalishi va masofasini sakkiz shaklidagi raqs bilan bildiradi. Yaqindagi gullar uchun doira boʻylab harakat qiladi. Buni aniqlash uzoq kuzatuv talab qilgan. Asalari oʻz uyasiga qaytadi.",
+      "vocab": [
+        {
+          "en": "asalari uyasi"
+        },
+        {
+          "en": "kuzatuv"
+        },
+        {
+          "en": "aniqlamoq, ochib bermoq"
+        }
+      ]
+    },
+    "tk-t2re-02": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "가족과 이웃이 모여 함께 김치를 담그고 나누어 왔다 oilalar va qoʻshnilar kimchini birga tayyorlab, boʻlishib kelganini bildiradi. Kimjang kech kuzda oʻtkaziladi. U qishda sabzavot topish qiyin boʻlgani uchun paydo boʻlgan. 2013-yilda UNESCO roʻyxatiga kiritilgan.",
+      "vocab": [
+        {
+          "en": "bir yoʻla"
+        },
+        {
+          "en": "roʻyxatga kiritilmoq"
+        },
+        {
+          "en": "baham koʻrish"
+        }
+      ]
+    },
+    "tk-t2re-03": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "제자들과 함께 한글 점자를 연구하여 iborasi Park shogirdlari bilan ishlaganini koʻrsatadi. Matnda paypaslab oʻqish, olti nuqtaning turli birikmalari va jamoat joylaridagi yozuvlar tilga olingan.",
+      "vocab": [
+        {
+          "en": "boʻrtib chiqqan, qavariq"
+        },
+        {
+          "en": "koʻrishida nuqsoni boʻlgan kishi"
+        },
+        {
+          "en": "birlashtirmoq"
+        }
+      ]
+    },
+    "tk-t2re-04": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "나이테의 간격을 보면 그해의 날씨가 ... 좋았는지도 짐작할 수 있다 deyiladi. Halqalar oraligʻidan oʻsha yilgi ob-havo oʻsishga qanchalik qulay boʻlganini chamalash mumkin. Bu daraxtlarda odatda yiliga bitta halqa hosil boʻladi va qishda oʻsish toʻxtaydi. Tropik daraxtlarda halqalar koʻpincha aniq koʻrinmaydi.",
+      "vocab": [
+        {
+          "en": "oraliq, masofa"
+        },
+        {
+          "en": "chamalamoq, taxmin qilmoq"
+        },
+        {
+          "en": "aniq, yaqqol"
+        }
+      ]
+    },
+    "tk-t2re-05": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "이 때문에 ... 바닥에 앉거나 누워서 생활하는 데 익숙하다 degani koreyslarning polda oʻtirish va yotishga odatlanishini polning iliqligi bilan bogʻlaydi. Isitilgan pol issiqlikni uzoq saqlaydi. Kvartiralarda buning uchun issiq suv quvurlari ishlatiladi.",
+      "vocab": [
+        {
+          "en": "anʼanaviy oʻchoq yoki isitish tizimining oʻtxonasi"
+        },
+        {
+          "en": "isitmoq, ilitmoq"
+        },
+        {
+          "en": "quvur"
+        }
+      ]
+    },
+    "tk-t2re-06": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "정해진 시간 동안 직접 대화를 나눈다 degani kitobxonning odam bilan bevosita suhbatlashishini anglatadi. Bu tashabbus Daniyada boshlangan. Odatdagi kitob oʻrnida suhbatga oʻz kelib chiqishi yoki boshidan kechirganlari tufayli biryoqlama qarashlarga duch kelgan odamlar taklif etiladi.",
+      "vocab": [
+        {
+          "en": "biryoqlama qarash, oldindan shakllangan salbiy fikr"
+        },
+        {
+          "en": "notoʻgʻri tushunish"
+        },
+        {
+          "en": "oʻtgan voqeani eslamoq, qayta oʻylab koʻrmoq"
+        }
+      ]
+    }
+  }
+}

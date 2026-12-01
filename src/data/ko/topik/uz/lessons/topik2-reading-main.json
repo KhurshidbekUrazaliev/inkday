@@ -1,0 +1,124 @@
+{
+  "teach": {
+    "tests": "TOPIK II ning taxminan 35–38-savollarida muallif fikrini bildirgan xatboshining mavzusi (주제) soʻraladi. Dastlab keng tarqalgan qarash yoki vaziyat beriladi. 그러나 yoki 오히려 orqali fikr oʻzgaradi. Oxirida, koʻpincha 따라서 yoki 그러므로 dan keyin, muallifning fikri aniq aytiladi.",
+    "method": [
+      "Avval birinchi va oxirgi gapni oʻqing. Ularda mavzu va xulosa boʻladi.",
+      "Fikrning burilishini (그러나, 하지만, 오히려) va xulosa bildiruvchi soʻzni (따라서, 그러므로, 이처럼) toping.",
+      "Mavzu muallif asoslayotgan fikrdir. Uni quvvatlash uchun keltirilgan misol bitta dalil, xolos.",
+      "Tanlagan variantingiz butun xatboshini qamrab olishini tekshiring. Uning doirasi torroq ham, kengroq ham boʻlmasin."
+    ],
+    "traps": [
+      "Muallif rad etayotgan ommaviy qarashni tanlash.",
+      "Bitta misol yoki tafsilotni butun mavzu sifatida qabul qilish.",
+      "Yaxshi maslahatdek eshitilsa-da, muallif aytmagan fikrni qoʻshgan variant."
+    ],
+    "phrases": [
+      {
+        "en": "mavzu, asosiy fikr"
+      },
+      {
+        "en": "aksincha"
+      },
+      {
+        "en": "shuning uchun"
+      },
+      {
+        "en": "izchil ravishda"
+      },
+      {
+        "en": "samarali"
+      },
+      {
+        "en": "isteʼmol"
+      },
+      {
+        "en": "munosabat"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Matnning asosiy fikrini tanlang.",
+        "explain": "그러나 va 오히려 orqali fikr burilgach, muallif kichik maqsadlarni izchil amalga oshirishni yoqlaydi."
+      },
+      "walkthrough": [
+        "Boshida odamlarning ulkan rejalar tuzishi haqida keng tarqalgan qarash aytiladi.",
+        "그러나 katta maqsadlarga muntazam amal qilish qiyinligini, 오히려 esa kichik maqsadlar yaxshiroq samara berishini koʻrsatadi.",
+        "① muallif qarshi chiqqan fikr. ③ bir misolni umumiy mavzuga aylantirgan. ④ matndan ortiqcha xulosa chiqargan. Javob ②."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2ri-01": {
+      "promptEn": "Matnning asosiy fikrini tanlang.",
+      "explain": "Bogʻlarning vazifalari 따라서 dan keyin keladigan xulosaga olib keladi. Rejada yetarlicha bogʻ uchun joy ajratish kerak.",
+      "vocab": [
+        {
+          "en": "suvni tutib qolmoq"
+        },
+        {
+          "en": "oʻzaro muloqot qilmoq"
+        }
+      ]
+    },
+    "tk-t2ri-02": {
+      "promptEn": "Matnning asosiy fikrini tanlang.",
+      "explain": "그러므로 dan keyingi xulosa shuki, xato qilsangiz ham, tez-tez gapirish kerak.",
+      "vocab": [
+        {
+          "en": "qoʻrqmoq"
+        },
+        {
+          "en": "qobiliyat, mahorat"
+        }
+      ]
+    },
+    "tk-t2ri-03": {
+      "promptEn": "Matnning asosiy fikrini tanlang.",
+      "explain": "Oxirgi gap fikrni umumlashtiradi. Bu ham odamga, ham atrof-muhitga foydali.",
+      "vocab": [
+        {
+          "en": "ishlatilgan, ikkinchi qoʻl"
+        },
+        {
+          "en": "oldi-sotdi, bitim"
+        }
+      ]
+    },
+    "tk-t2ri-04": {
+      "promptEn": "Matnning asosiy fikrini tanlang.",
+      "explain": "Asosiy fikr birinchi gapda. Tadqiqot va keltirilgan sabab uni asoslaydi.",
+      "vocab": [
+        {
+          "en": "jarayon"
+        },
+        {
+          "en": "qiyin ishni sinab koʻrmoq"
+        }
+      ]
+    },
+    "tk-t2ri-05": {
+      "promptEn": "Matnning asosiy fikrini tanlang.",
+      "explain": "하지만 dan keyin muallif bir joyda uzoqroq qolib, mahalliy odamdek yashab koʻrish foydali ekanini asoslaydi.",
+      "vocab": [
+        {
+          "en": "turmoq, qolmoq"
+        },
+        {
+          "en": "kashf qilmoq"
+        }
+      ]
+    },
+    "tk-t2ri-06": {
+      "promptEn": "Matnning asosiy fikrini tanlang.",
+      "explain": "Oxirgi gapda muallifning fikri berilgan. ④ dagi 매일 matnda aytilganidan ortiqcha.",
+      "vocab": [
+        {
+          "en": "qornini toʻydirmoq"
+        },
+        {
+          "en": "qadrli"
+        }
+      ]
+    }
+  }
+}

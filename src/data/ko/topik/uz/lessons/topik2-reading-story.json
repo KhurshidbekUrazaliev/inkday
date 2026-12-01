@@ -1,0 +1,163 @@
+{
+  "teach": {
+    "tests": "23–24-savollarda qisqa shaxsiy xotira, 42–43-savollarda uzunroq hikoya parchasi beriladi. 23- va 42-savollar tagiga chizilgan gapda qahramon nimani his qilayotganini soʻraydi. 24-savol matnda aytilgan tafsilotga oid. 43-savolda esa tafsilotlardan qanday xulosa chiqishini topasiz. Javob matnda aynan oʻsha soʻzlar bilan yozilmasligi mumkin.",
+    "method": [
+      "Tagiga chizilgan gapni, keyin undan oldingi ikki-uch gapni oʻqing. Qahramonning kechinmasiga hozirgina nima sodir boʻlgani sabab boʻladi.",
+      "Avval hisni oʻzingiz taʼriflang. Qahramon dovdiradimi, yengil tortdimi yoki oʻzini aybdor his qildimi? Soʻng mos variantni toping. Variantdagi ikkala sifat ham toʻgʻri kelishi kerak.",
+      "43-savolda (알 수 있는 것) tafsilotlar asoslaydigan xulosani tanlang. Matnda berilmagan fakt talab qiladigan variantlarni chiqarib tashlang.",
+      "Qahramonning kechinmasi (23-, 42-savollar) bilan muallifning munosabatini (46-savol) ajrating. Savolga qarab, qahramonning voqeaga javobini yoki muallifning masalaga qarashini aniqlang."
+    ],
+    "traps": [
+      "Umumiy voqeaga mos kelgan, ammo tagiga chizilgan paytdagi hisni ifodalamaydigan variant.",
+      "Bir sahnadagi ikki odamning munosabati turlicha boʻlishi mumkin. Savolda nomi berilgan kishi haqidagi dalillarni izlang.",
+      "Boʻlishi mumkin, ammo dalili yoʻq xulosalar. 43-savolda «balki» deyish yetmaydi."
+    ],
+    "phrases": [
+      {
+        "en": "kechinma, ruhiy holat"
+      },
+      {
+        "en": "yengil tortgan, yuki yengillashgan"
+      },
+      {
+        "en": "dovdiragan"
+      },
+      {
+        "en": "nima qilishni bilmay qolgan"
+      },
+      {
+        "en": "hayajon bilan intiq boʻlmoq"
+      },
+      {
+        "en": "koʻngli gʻash, yuragi ogʻir"
+      },
+      {
+        "en": "ayriliqdan koʻngli choʻkkan, maʼyus"
+      },
+      {
+        "en": "faxrlangan, mamnun"
+      },
+      {
+        "en": "xulosa qilish mumkin"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Tagiga chizilgan qismda hikoyachi oʻzini qanday his qilmoqda?",
+        "explain": "Oʻn yil yashagan xonasi boʻshab qolgan, devorda boʻy oʻlchagan chiziqlar hamon turibdi, hikoyachi esa chiqib ketolmayapti. Bu joydan ayrilayotganiga ichi achiyapti."
+      },
+      "walkthrough": [
+        "Xona boʻshab qolgan. Hikoyachi u yerda oʻn yil yashagan, devorda boʻy oʻlchagan chiziqlar hali ham koʻrinadi.",
+        "Hikoyachi tagiga chizilgan gapdan oldin chiziqlarga qoʻl tekkizadi. Boʻsh xonada turib qolishi shu uydan ketish qanchalik ogʻirligini koʻrsatadi.",
+        "Ayriliqdan afsus va maʼyuslik seziladi. 아쉽고 섭섭하다, javob ①. Quvonchli hayajon, gʻazab yoki uyalishga ishora yoʻq."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2rn-01": {
+      "promptEn": "Tagiga chizilgan qismda hikoyachi oʻzini qanday his qilmoqda?",
+      "explain": "Fayl ochilmaydi, hammaning nigohi hikoyachiga qadaladi. Yuzi qizib, xayoliga hech narsa kelmay qolishi dovdirash va ilojsizlikni bildiradi. Katta hamkasbi faqat shundan keyin yordam beradi.",
+      "vocab": [
+        {
+          "en": "barcha nigohlar …ga qaratilmoq"
+        },
+        {
+          "en": "xayoliga hech narsa kelmay qolmoq"
+        },
+        {
+          "en": "nima qilishni bilmay qolgan"
+        }
+      ]
+    },
+    "tk-t2rn-02": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "선배가 자기 노트북을 조용히 건네주었다 deyiladi. Katta hamkasbi oʻz noutbukini uzatgan. Hikoyachi bir hafta tayyorlangan, hamkasbining noutbukida taqdimot oʻtkazgan va unga kechki ovqat olib bergan.",
+      "vocab": [
+        {
+          "en": "uzatmoq, qoʻliga bermoq"
+        },
+        {
+          "en": "eson-omon, muammosiz"
+        }
+      ]
+    },
+    "tk-t2rn-03": {
+      "promptEn": "Tagiga chizilgan qismda bobo oʻzini qanday his qilmoqda?",
+      "explain": "Oila boboning xafa boʻlishidan xavotirlangan, lekin u kulib, yelkasidan ogʻir yuk tushgandek boʻlganini aytadi. U yengil tortgan va xotirjam. 서운하다 yaqinlari kutgan holat edi.",
+      "vocab": [
+        {
+          "en": "ogʻir yukni yelkadan tushirmoq"
+        },
+        {
+          "en": "kutilmaganda"
+        },
+        {
+          "en": "yengil tortgan, yuki yengillashgan"
+        }
+      ]
+    },
+    "tk-t2rn-04": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "가족들은 모두 걱정했다 deyiladi. U ishni toʻxtatishga qaror qilganida butun oila xavotirlangan. Umr boʻyi olma yetishtirgan bobo endi bu ishni tugatyapti.",
+      "vocab": [
+        {
+          "en": "butun umri davomida"
+        },
+        {
+          "en": "dehqonchilik qilmoq"
+        }
+      ]
+    },
+    "tk-t2rn-05": {
+      "promptEn": "Tagiga chizilgan qismda 민수 oʻzini qanday his qilmoqda?",
+      "explain": "Sovgʻani bagʻriga bosishi, avtobusda jilmayishi va onasi uni ochishini tasavvur qilishi 민수 shu onni hayajon bilan kutayotganini koʻrsatadi. Oʻtgan qish haqidagi xotira avval keladi, bu paytda esa u xursand.",
+      "vocab": [
+        {
+          "en": "hayajon bilan kutmoq"
+        },
+        {
+          "en": "yeyilib, teshilib ketmoq"
+        },
+        {
+          "en": "nafas, hovur"
+        }
+      ]
+    },
+    "tk-t2rn-06": {
+      "promptEn": "Matndan qanday xulosa chiqarish mumkin?",
+      "explain": "Onasi saharda bozorga ishga eskirgan qoʻlqopda chiqqan, oʻgʻli oʻtgan qishda onasining qoʻllari sovuq boʻlganini eslaydi. Demak, onasi sovuqda ham erta ishga borgan. Oʻgʻli pulni qoʻshimcha ishidan topgan, sovgʻani hali bermagan, onasi qoʻlqop soʻragani aytilmagan.",
+      "vocab": [
+        {
+          "en": "vaqtinchalik yoki yarim kunlik ish"
+        },
+        {
+          "en": "tong, sahar"
+        }
+      ]
+    },
+    "tk-t2rn-07": {
+      "promptEn": "Tagiga chizilgan qismda 수진 oʻzini qanday his qilmoqda?",
+      "explain": "U maktabga borolmaganida daftar yozuvlarini olib kelgan dugonasiga hozir sovuqqina javob berdi. Telefonni qayta-qayta olib, yana qoʻyishi afsus chekayotgani va koʻngli gʻashligini koʻrsatadi.",
+      "vocab": [
+        {
+          "en": "koʻngli gʻash, yuragi ogʻir"
+        },
+        {
+          "en": "takrorlamoq"
+        }
+      ]
+    },
+    "tk-t2rn-08": {
+      "promptEn": "Matndan qanday xulosa chiqarish mumkin?",
+      "explain": "수진 dugonasi 지영 ning yordamini eslab, telefonni bir necha bor qoʻliga oladi-yu, yana qoʻyadi. Bundan qayta qoʻngʻiroq qilishga ikkilanayotganini bilamiz. Ular telefonda gaplashgan, ammo 지영 ketishidan oldin uchrashishga hali kelishmagan.",
+      "vocab": [
+        {
+          "en": "oʻtib ketmoq"
+        },
+        {
+          "en": "yodga tushmoq"
+        }
+      ]
+    }
+  }
+}

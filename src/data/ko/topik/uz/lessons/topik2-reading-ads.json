@@ -1,0 +1,169 @@
+{
+  "teach": {
+    "tests": "5–8-savollarda shior, reklama yoki qisqa eʼlon beriladi. Siz u qaysi mahsulot, joy yoki tadbir haqida ekanini yoxud eʼlonning turini aniqlaysiz. Bunga ikki-uchta tayanch soʻz yordam beradi.",
+    "method": [
+      "Aniq narsa yoki harakatni bildiradigan soʻzlarni belgilang. Masalan, 충전 (quvvatlash), 들고 다니다 (olib yurish), 정수 (tozalangan suv).",
+      "Bu soʻzlarning barchasi qaysi mahsulot yoki maqsadga ishora qilishini oʻylang.",
+      "Eʼlonning maqsadini undagi tafsilotlardan ajrating. 점검 tekshiruvni, 안내 yoʻl-yoʻriqni, 모집 odamlarni jalb qilishni, 판매 esa savdoni bildiradi.",
+      "7-savolda targʻibot qaysi xatti-harakatga undayotganini aniqlang. Chiqindini saralash 환경 보호, har kuni piyoda yurish 건강 관리 mavzusiga kiradi. 8-savolda amaliy matn turini ayting. U band qilish tartibi (예약 방법), tomosha qilish qoidalari yoki ehtiyot choralari (관람 규칙, 주의 사항) yoxud ariza berish tartibi (신청 방법) boʻlishi mumkin."
+    ],
+    "traps": [
+      "Bitta soʻzga mos tushsa ham, shiorning umumiy mazmunini ifodalamaydigan variantlar.",
+      "Bir-biriga aloqador buyumlarni, masalan, 정수기 (suv tozalagich) va 냉장고 (muzlatkich)ni chalkashtirish.",
+      "Eʼlon turini aytish oʻrniga undagi bitta tafsilotni koʻrsatadigan variant."
+    ],
+    "phrases": [
+      {
+        "en": "quvvatlash"
+      },
+      {
+        "en": "suv tozalagich"
+      },
+      {
+        "en": "oʻquv zali"
+      },
+      {
+        "en": "texnik koʻrik, texnik xizmat"
+      },
+      {
+        "en": "amalda bajarish"
+      },
+      {
+        "en": "yetkazib berish"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Bu nima haqida?",
+        "explain": "Quvvatlanadi, kun boʻyi ishlaydi, olib yurishga yengil, koʻchma idora vazifasini bajaradi. Bu noutbuk."
+      },
+      "walkthrough": [
+        "Tayanch soʻzlar 충전 (quvvatlash), 하루 종일 (kun boʻyi), 가볍게 들고 다니다 (oson olib yurish) va 사무실 (idora).",
+        "Quvvatlab, olib yurish va unda ishlash mumkin boʻlgan qurilma 노트북, yaʼni noutbuk.",
+        "Muzlatkichni koʻtarib yurishmaydi, velosipedni idora ishlarini bajarish uchun quvvatlashmaydi. Karavotga bu belgilarning hech biri mos kelmaydi."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2ra-01": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Bir tugmani bosish bilan issiq yoki sovuq toza suv olinadi. Bu 정수기, yaʼni suv tozalagich.",
+      "vocab": [
+        {
+          "en": "tugma"
+        }
+      ]
+    },
+    "tk-t2ra-02": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Oʻquv zali bor, kitoblarni bepul oʻqishga olish mumkin. Bu 도서관, yaʼni kutubxona. Kitob doʻkoni kitob sotadi.",
+      "vocab": [
+        {
+          "en": "bepul"
+        },
+        {
+          "en": "oʻquv zali"
+        }
+      ]
+    },
+    "tk-t2ra-03": {
+      "promptEn": "Bu eʼlon nima haqida?",
+      "explain": "Lift ikki soat davomida tekshiriladi. Demak, bu 시설 점검, yaʼni jihozni texnik koʻrikdan oʻtkazish haqidagi eʼlon.",
+      "vocab": [
+        {
+          "en": "tekshiruv, koʻrik"
+        },
+        {
+          "en": "zinapoya"
+        }
+      ]
+    },
+    "tk-t2ra-04": {
+      "promptEn": "Bu eʼlon nima haqida?",
+      "explain": "Samolyotga chiqish darvozalari va suyuqlik olib oʻtish cheklovlari aeroport haqidagi eʼlonga xos.",
+      "vocab": [
+        {
+          "en": "samolyotga chiqish darvozasi"
+        },
+        {
+          "en": "suyuqliklar"
+        }
+      ]
+    },
+    "tk-t2ra-05": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Sayyorani asrash uchun chiqindini saralash 환경 보호, yaʼni atrof-muhitni muhofaza qilishga kiradi.",
+      "vocab": [
+        {
+          "en": "turiga qarab"
+        },
+        {
+          "en": "Yer sayyorasi"
+        }
+      ]
+    },
+    "tk-t2ra-06": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Piyoda yurish va zinadan chiqishni odat qilish sogʻliqni asrashga yordam beradi. Mavzu 건강 관리.",
+      "vocab": [
+        {
+          "en": "odat"
+        }
+      ]
+    },
+    "tk-t2ra-07": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Soat 15:00 gacha buyurtma bersangiz, shu kuniyoq yetkaziladi. Bu yetkazib berish xizmati.",
+      "vocab": [
+        {
+          "en": "yetkazib berish"
+        },
+        {
+          "en": "buyurtma bermoq"
+        }
+      ]
+    },
+    "tk-t2ra-08": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Charchoqli kun oxirida yotib, darrov uyquga ketish haqida gap boradi. Reklama karavot haqida.",
+      "vocab": [
+        {
+          "en": "yotmoq"
+        },
+        {
+          "en": "uyquga ketmoq"
+        }
+      ]
+    },
+    "tk-t2ra-09": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Sana va vaqtni tanlash, odamlar sonini kiritish va tasdiq xabarini kutish joy band qilish bosqichlaridir.",
+      "vocab": [
+        {
+          "en": "odamlar soni"
+        },
+        {
+          "en": "maʼlumot kiritmoq"
+        },
+        {
+          "en": "yakunlanish"
+        }
+      ]
+    },
+    "tk-t2ra-10": {
+      "promptEn": "Bu nima haqida?",
+      "explain": "Ovqat olib kirmaslik, telefonni tebranish rejimiga qoʻyish, suratga olmaslik soʻralgan. Bular tomoshabinlar uchun qoidalar.",
+      "vocab": [
+        {
+          "en": "tebranish rejimi"
+        },
+        {
+          "en": "tasvirga yoki suratga olish"
+        },
+        {
+          "en": "tomosha qilish, koʻrgazmani koʻrish"
+        }
+      ]
+    }
+  }
+}

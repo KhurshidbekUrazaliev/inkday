@@ -1,0 +1,87 @@
+{
+  "teach": {
+    "tests": "53- va 54-savollarning kengaytirilgan javoblarida koreyscha oddiy yozma uslubdan foydalaning. 52-savolda boʻsh joyni atrofidagi izohli matnga mos toʻldiring. Gap davom etsa, bogʻlovchi shakl kerak boʻlishi mumkin. 51-savolda xabarni qabul qiluvchiga mos muomala uslubini tanlang.",
+    "method": [
+      "Hozirgi zamondagi feʼllar -ㄴ다 / -는다 oladi. Masalan, 가요 → 간다 va 먹어요 → 먹는다.",
+      "Sifatlar va 이다 faqat -다 oladi. Masalan, 좋아요 → 좋다, 학생이에요 → 학생이다, 효과적이에요 → 효과적이다.",
+      "Oʻtgan zamon uchun -았다 / -었다 (올랐다, 많았다), kelasi zamon va taxmin uchun -(으)ㄹ 것이다 ishlatiladi.",
+      "Ogʻzaki shakllarni yozma muqobili bilan almashtiring. 근데 → 그런데, 되게 · 진짜 → 매우, 하고 · 이랑 → 와 / 과, 저 → 나. Ega ravshan boʻlsa, olmoshni tushirib qoldirish ham mumkin."
+    ],
+    "traps": [
+      "Feʼlning lugʻat shakli yozma gapdagi hozirgi zamon shaklidan farq qiladi. Gapda 줄어들다 oʻrniga 줄어든다 yozing.",
+      "Sifatlarga -는다 qoʻshilmaydi. 효과적인다 va 좋는다 shakllari yoʻq.",
+      "Yozma javob davomida bitta uslubni saqlang. 52-savolda avval boʻsh joy gapni tugatyaptimi yoki yoʻqmi, tekshiring."
+    ],
+    "phrases": [
+      {
+        "en": "boradi · yeydi (feʼllar, hozirgi zamon)"
+      },
+      {
+        "en": "yaxshi · koʻp (sifatlar)"
+      },
+      {
+        "en": "talaba"
+      },
+      {
+        "en": "oshdi (oʻtgan zamon)"
+      },
+      {
+        "en": "oshadi (kelasi zamon)"
+      },
+      {
+        "en": "qilishi kerak"
+      },
+      {
+        "en": "lekin"
+      },
+      {
+        "en": "juda"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Yozma uslubda (-다) qayta yozilgan gapni tanlang.",
+        "explain": "많다 sifat, shu sabab yozma shakli ham 많다."
+      },
+      "walkthrough": [
+        "많아요 koʻp maʼnosidagi 많다 sifatidan kelib chiqqan.",
+        "Yozma uslubda sifatlarga -다 dan boshqa qoʻshimcha kerak emas. Bu yerda shakl 많다.",
+        "② rasmiy ogʻzaki uslubda. ③ va ④ ham ogʻzaki yakunga ega. Javob ①."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2ws-01": {
+      "promptEn": "Yozma uslubda (-다) qayta yozilgan gapni tanlang.",
+      "explain": "줄어들다 feʼl boʻlgani uchun hozirgi zamon yozma shaklida -ㄴ다 qoʻshilib, 줄어든다 boʻladi. Bu gapni lugʻat shakli bilan tugatib boʻlmaydi."
+    },
+    "tk-t2ws-02": {
+      "promptEn": "Yozma uslubda (-다) qayta yozilgan gapni tanlang.",
+      "explain": "효과적이에요 ot va 이다 dan tuzilgan. Shu sabab u 효과적이다 boʻladi. Bu yerda bogʻlamaga feʼlning -ㄴ다 qoʻshimchasini qoʻshsangiz, notoʻgʻri 효과적인다 shakli chiqadi."
+    },
+    "tk-t2ws-03": {
+      "promptEn": "Yozma uslubda (-다) qayta yozilgan gapni tanlang.",
+      "explain": "Oʻtgan zamonni saqlab, gapni -다 bilan tugating. Javob 올랐다."
+    },
+    "tk-t2ws-04": {
+      "promptEn": "Yozma uslubda (-다) qayta yozilgan gapni tanlang.",
+      "explain": "-ㄹ 거예요 yozma uslubda -ㄹ 것이다 boʻladi. 거다 ogʻzaki nutqdagi qisqartma."
+    },
+    "tk-t2ws-05": {
+      "promptEn": "Qaysi gap yozma javobga mos?",
+      "explain": "Faqat ② da yozma 그런데 bogʻlovchisi va -다 yakuni ishlatilgan. 근데 ogʻzaki nutqqa xos."
+    },
+    "tk-t2ws-06": {
+      "promptEn": "Yozma uslubda (-다) qayta yozilgan gapni tanlang.",
+      "explain": "-아/어야 해요 yozma uslubda -아/어야 한다 boʻladi. 하다 feʼl, shuning uchun 한다 shaklini oladi."
+    },
+    "tk-t2ws-07": {
+      "promptEn": "Yozma uslubda (-다) qayta yozilgan gapni tanlang.",
+      "explain": "-다 uslubida kamtarlik ifodalovchi 저 oʻrniga 나 ishlatiladi, feʼl esa -ㄴ다 oladi. Masalan, 나는 ... 찬성한다."
+    },
+    "tk-t2ws-08": {
+      "promptEn": "Qaysi gap yozma javobga mos?",
+      "explain": "되게, 진짜 va 너무너무 ogʻzaki nutqda maʼnoni kuchaytiradi. Yozma uslubda 매우 yoki 아주 yozing."
+    }
+  }
+}
