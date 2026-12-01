@@ -83,8 +83,39 @@ export const countChars = (text) => [...text.replace(/\r?\n/g, '')].length;
 
 // The formal ending -ㅂ니다 has a final ㅂ (Hangul jongseong pieup) before 니다.
 const FORMAL_POLITE_ENDING = '\u11B8' + '니다'.normalize('NFD');
+// These nouns retain their final 요 in headings and other plain written phrases.
+const YO_NOUN = /(?:수요|필요|주요|중요|개요|소요|강요|동요|민요|담요|풍요)$/u;
+// Between words on the same line, only treat recognizable verb endings as a sentence break.
+const INFERRED_YO_ENDING = /(?:[아어해세에예네군지까돼봐줘워져]요|거든요|는데요)$/u;
 const OPINION = /(?<![\p{L}\p{M}\p{N}])(?:저는|제\s+생각|나는\s+[^.!?\n]*생각|생각한다|생각합니다|바람직하다|바람직합니다)/u;
 const SPOKEN = /(?<![\p{L}\p{M}\p{N}])(?:근데|그치만|되게|진짜|엄청|너무너무|그래서요)/gu;
+
+function isPoliteEnding(text) {
+  if (text.endsWith('요')) return !YO_NOUN.test(text);
+  return text.normalize('NFD').endsWith(FORMAL_POLITE_ENDING);
+}
+
+function writingSentences(text) {
+  const sentences = [];
+  let start = 0;
+  // Skip quoted passages, so a cited speaker's register is not attributed to the learner.
+  const tokens = /“[^“”]*”|‘[^‘’]*’|「[^「」]*」|『[^『』]*』|"[^"\n]*"|'[^'\n]*'|([.!?]+)|([가-힣]+)(\s*)/gu;
+  for (const match of text.matchAll(tokens)) {
+    const [, punctuation, word, gap] = match;
+    if (!punctuation && !word) continue;
+    const end = match.index + (punctuation ?? word).length;
+    if (punctuation === '.' && /\d\.\d|[a-z]\.[a-z]/i.test(text.slice(match.index - 1, end + 1))) continue;
+    if (word) {
+      if (!gap || !isPoliteEnding(word)) continue;
+      if (!/[\r\n]/.test(gap) && word.endsWith('요') && !INFERRED_YO_ENDING.test(word)) continue;
+    }
+    sentences.push(text.slice(start, end).trim());
+    start = end;
+  }
+  const remainder = text.slice(start).trim();
+  if (remainder) sentences.push(remainder);
+  return sentences;
+}
 
 /**
  * Warnings for a writing answer. `task` is `{ kind: 'q51'|'q52'|'q53'|'q54', limits?: [min, max], prompt? }`.
@@ -93,7 +124,7 @@ const SPOKEN = /(?<![\p{L}\p{M}\p{N}])(?:근데|그치만|되게|진짜|엄청|�
 export function checkWriting(text, task) {
   const value = text.trim();
   const length = countChars(value);
-  const sentences = value.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
+  const sentences = writingSentences(value);
   const warnings = [];
   const add = (code, message) => warnings.push({ code, text: message });
   if (!value) return { length, sentences, warnings };
@@ -106,7 +137,7 @@ export function checkWriting(text, task) {
   if (written) {
     const polite = sentences.filter((sentence) => {
       const ending = sentence.replace(/[.!?]+$/, '');
-      return ending.endsWith('요') || ending.normalize('NFD').endsWith(FORMAL_POLITE_ENDING);
+      return isPoliteEnding(ending);
     });
     if (polite.length) add('register', `${polite.length} sentence${polite.length > 1 ? 's end' : ' ends'} in -요 or -습니다. Use the plain written style (-다).`);
     const spoken = [...new Set(value.match(SPOKEN))];
@@ -130,19 +161,20 @@ export function checkWriting(text, task) {
   return { length, sentences, warnings };
 }
 
-const PUNCT = /[.,!?'"“”‘’·:;()]/;
+const OPENING_PUNCT = /[\p{Ps}\p{Pi}]/u;
+const CLOSING_PUNCT = /[.,!?'"·:;\p{Pe}\p{Pf}]/u;
 
 /**
  * Lay text out on 원고지 (manuscript paper), following the rules in the official guide and wongoji.com:
  * Each paragraph starts with one empty cell. A space between words takes one cell.
- * Pair digits and lowercase Latin letters within each run. Closing punctuation can share
- * the final cell. A long dash or double ellipsis spans two cells.
+ * Pair digits and lowercase Latin letters within each run. Leave room for text after an
+ * opening mark. Closing punctuation can share the final cell. A long dash or double ellipsis spans two cells.
  */
 export function wongoji(text, columns = 20) {
   const rows = [];
   let row = [];
-  const push = (cell) => {
-    if (row.length === columns) {
+  const push = (cell, cellsNeeded = 1) => {
+    if (row.length && columns - row.length < cellsNeeded) {
       rows.push(row);
       row = [];
     }
@@ -170,14 +202,16 @@ export function wongoji(text, columns = 20) {
         push({ text: ch, kind: 'punct' });
         push({ text: ch === '―' ? '' : next, kind: 'punct' });
         if (pair === '……') i += 1;
-      } else if (PUNCT.test(ch)) {
+      } else if (OPENING_PUNCT.test(ch)) {
+        push({ text: ch, kind: 'punct' }, 2);
+      } else if (CLOSING_PUNCT.test(ch)) {
         if (row.length === columns) {
           const last = row[columns - 1];
           last.shared = (last.shared ?? '') + ch;
         } else {
           push({ text: ch, kind: 'punct' });
         }
-        if (/[!?]/.test(ch) && row.length < columns && next && next !== ' ' && !PUNCT.test(next)) {
+        if (/[!?]/.test(ch) && row.length < columns && next && next !== ' ' && !CLOSING_PUNCT.test(next)) {
           push({ text: '', kind: 'space' });
         }
       } else {

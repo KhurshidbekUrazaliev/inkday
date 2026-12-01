@@ -6,7 +6,7 @@
       "Give each Hangul syllable or capital Latin letter one cell. Pair lowercase Latin letters, and count a space between words as one cell.",
       "Never start a line with an empty cell for a space: start with the next word.",
       "Write two digits in one cell: 2026 takes two cells, 20 and 26.",
-      "If a line ends exactly at the last cell, put the full stop or comma in that last cell with the letter.",
+      "A full stop or comma after a full line shares the final cell. If only one cell is left, start an opening bracket and its text on the next line.",
       "Leave one empty cell after a question mark or an exclamation mark. A full stop or a comma needs no empty cell after it.",
       "Give a dash (―) or an ellipsis (……) two cells."
     ],
@@ -39,7 +39,7 @@
       "explain": "Two digits per cell: 20, 26, then 년 in its own cell." },
     { "id": "tk-t2wg-02", "type": "choice", "skillTag": "topik2-writing-wongoji", "points": 2, "prompt": "줄의 마지막 칸에 글자를 쓰고 바로 마침표를 써야 할 때 어떻게 합니까?", "promptEn": "The last cell of a line holds a letter and a full stop must follow. What do you do?",
       "options": ["다음 줄 첫 칸에 마침표를 쓴다.", "마침표를 생략한다.", "다음 줄 두 번째 칸에 쓴다.", "마지막 칸에 글자와 마침표를 함께 쓴다."], "answer": 3,
-      "explain": "The full stop shares the last cell with the letter, so no line starts with punctuation." },
+      "explain": "The full stop belongs with the preceding word. When that word fills the line, the stop shares its last cell." },
     { "id": "tk-t2wg-03", "type": "choice", "skillTag": "topik2-writing-wongoji", "points": 2, "prompt": "새 줄의 첫 칸에 띄어쓰기가 와야 할 때 어떻게 합니까?", "promptEn": "A space would fall in the first cell of a new line. What do you do?",
       "options": ["띄어쓰기를 하지 않고 다음 글자를 첫 칸에 쓴다.", "첫 칸을 비운다.", "앞 줄의 마지막 칸을 비운다.", "줄을 하나 비운다."], "answer": 0,
       "explain": "Only a new paragraph starts with an empty cell. Otherwise the line starts with the next word." },
@@ -51,6 +51,6 @@
       "explain": "650 occupied cells fill 32 lines and half of the next, so the minimum is 33 lines." },
     { "id": "tk-t2wg-06", "type": "choice", "skillTag": "topik2-writing-wongoji", "points": 2, "prompt": "줄 끝에 빈칸이 있을 때 원고지에 쉼표(,)를 쓰는 방법으로 맞는 것을 고르십시오.", "promptEn": "How is a comma written on 원고지?",
       "options": ["앞 글자와 같은 칸에 쓴다.", "쓰지 않는다.", "한 칸에 하나를 쓴다.", "두 칸을 차지한다."], "answer": 2,
-      "explain": "Each punctuation mark takes its own cell, except when it falls after the last cell of a line." }
+      "explain": "Here the comma has an empty cell available. It would share the preceding character’s cell if that character filled the line." }
   ]
 }

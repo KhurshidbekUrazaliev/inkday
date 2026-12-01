@@ -15,7 +15,7 @@ const RULES = [
   ['Two digits or two small letters per cell', 'Numbers go two digits to a cell: 2026 fills two cells as 20 and 26. Lowercase Latin letters pair up the same way, so cm fits in one cell, while capitals such as TV take a cell each.'],
   ['Space after ? and !', 'After a question mark or an exclamation mark, leave one cell empty before the next sentence. After a full stop or a comma, go straight on.'],
   ['Long marks take two cells', 'A dash (―) and an ellipsis (……) each fill two cells.'],
-  ['Punctuation at the end of a line', 'If a line ends exactly at the last cell, write the full stop or comma in that same last cell instead of starting a new line with it.'],
+  ['Punctuation at the end of a line', 'A full stop or comma after a full line shares its last cell. If only one cell is left, move an opening bracket and the text it introduces to the next line.'],
 ];
 
 export default function WongojiPage() {

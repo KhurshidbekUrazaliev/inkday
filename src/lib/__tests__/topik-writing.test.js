@@ -41,6 +41,46 @@ describe('TOPIK writing feedback', () => {
     expect(warningCodes(answer, { kind })).toContain('register');
   });
 
+  it.each([
+    ['q53', '이용자가 늘었어요.올해도 같은 경향을 보인다.'],
+    ['q53', '참여율이 높습니다.2025년도 마찬가지였다.'],
+    ['q53', '관심이 커요\n차이는 작다.'],
+    ['q53', '학교에 가요\n다음 날은 쉰다.'],
+    ['q53', '이용자가 늘어요.“증가”로 분류했다.'],
+    ['q53', '이용자가 늘어요.A 집단에서 변화가 컸다.'],
+    ['q54', '비용이 줄었어요\r\n조사 기간은 짧았다.\n추가 연구가 필요하다.'],
+    ['q53', '참여율이 높습니다 지난해에도 같은 결과였다.'],
+    ['q53', '이용자가 늘었어요 지난해에도 같은 경향을 보였다.'],
+  ])('catches a polite ending across a missing separator in %s: %s', (kind, answer) => {
+    expect(warningCodes(answer, { kind })).toEqual(['register']);
+  });
+
+  it('counts each polite ending once and returns one register warning', () => {
+    const result = checkWriting('줄었어요.늘었습니다 다시 줄어요!', { kind: 'q53' });
+    expect(result.sentences).toEqual(['줄었어요.', '늘었습니다', '다시 줄어요!']);
+    expect(result.warnings).toEqual([{ code: 'register', text: expect.stringContaining('3 sentences') }]);
+  });
+
+  it('preserves decimal numbers and plain prose containing nouns ending in 요', () => {
+    const answer = '주요 지표는 수요 증가와 필요 인력이다.수요\n증가율은 3.5%였다.';
+    const result = checkWriting(answer, { kind: 'q53' });
+    expect(result.warnings).toEqual([]);
+    expect(result.sentences.some((sentence) => sentence.includes('3.5%'))).toBe(true);
+  });
+
+  it('distinguishes noun headings ending in 요 from a short polite verb', () => {
+    expect(warningCodes('조사 항목: 전력 수요. 연구 개요. 추가 조사 필요.', { kind: 'q53' })).toEqual([]);
+    expect(warningCodes('학교에 가요.', { kind: 'q53' })).toEqual(['register']);
+  });
+
+  it('judges the writer’s register independently of quoted speech', () => {
+    expect(warningCodes('한 응답자는 “시간이 늘어요. 비용도 올라요.”라고 말했다.', { kind: 'q53' })).toEqual([]);
+  });
+
+  it('allows politely worded Q51 messages with missing separators', () => {
+    expect(warningCodes('먼저 가세요.문은 닫아 주세요\n감사합니다.', { kind: 'q51' })).toEqual([]);
+  });
+
   it('distinguishes the plain negative copula from its polite form', () => {
     expect(warningCodes('단순한 유행이 아니다.', { kind: 'q53' })).toEqual([]);
     expect(warningCodes('단순한 유행이 아닙니다.', { kind: 'q53' })).toContain('register');
