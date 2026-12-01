@@ -41,9 +41,13 @@ function coverPreload(path) {
   return '';
 }
 
+// Every sharing card a page names must exist, or link previews show a grey box.
+const missingCards = new Set();
+
 /** A static page for an app path in the current interface language. */
 function page(path, body = '') {
   const info = pageMetadata(path, COURSES);
+  if (info.image.startsWith(SITE + '/') && !existsSync(join(DIST, info.image.slice(SITE.length + 1)))) missingCards.add(info.image);
   const head = [
     coverPreload(path),
     `<title>${esc(info.title)}</title>`,
@@ -203,6 +207,7 @@ for (const { id } of LOCALES) {
   buildTopik();
 }
 setLocale('en');
+if (missingCards.size) throw new Error(`Missing sharing cards:\n${[...missingCards].join('\n')}`);
 const topik = readJson('catalog.json');
 
 // One 404 page for every address; the app shows it in the language of the address.

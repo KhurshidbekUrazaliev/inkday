@@ -80,20 +80,47 @@ function set(obj, path, value) {
   });
 }
 
-// Tests list their questions by id once for all sections.
-const testPath = (path) => (path[0] === 'sections' && path[2] === 'items' ? ['items', ...path.slice(3)] : path);
+// Lessons and tests: the fields the translation contract names (AGENTS.md), listed explicitly so
+// short glosses and explanations that open with Korean are counted too.
+function itemFields(item, path, out) {
+  const add = (value, at) => typeof value === 'string' && value.trim() && out.push({ path: at, text: value });
+  add(item.promptEn, [...path, 'promptEn']);
+  add(item.explain, [...path, 'explain']);
+  (item.vocab ?? []).forEach((v, i) => add(v.en, [...path, 'vocab', i, 'en']));
+  (Array.isArray(item.outline) ? item.outline : [item.outline]).forEach((o, i) =>
+    add(o, Array.isArray(item.outline) ? [...path, 'outline', i] : [...path, 'outline']));
+}
+function contracted(file, kind) {
+  const out = [];
+  const add = (value, path) => typeof value === 'string' && value.trim() && out.push({ path, text: value });
+  if (kind === 'lesson') {
+    const { teach = {} } = file;
+    add(teach.tests, ['teach', 'tests']);
+    for (const key of ['method', 'traps']) (teach[key] ?? []).forEach((v, i) => add(v, ['teach', key, i]));
+    (teach.phrases ?? []).forEach((p, i) => add(p.en, ['teach', 'phrases', i, 'en']));
+    if (teach.example) {
+      add(teach.example.item?.promptEn, ['teach', 'example', 'item', 'promptEn']);
+      add(teach.example.item?.explain, ['teach', 'example', 'item', 'explain']);
+      (teach.example.walkthrough ?? []).forEach((v, i) => add(v, ['teach', 'example', 'walkthrough', i]));
+    }
+  }
+  // Tests list their questions by id once for all sections.
+  const items = kind === 'lesson' ? file.items ?? [] : (file.sections ?? []).flatMap((s) => s.items);
+  for (const item of items) itemFields(item, ['items', item.id], out);
+  return out;
+}
 
 const sources = [
-  ...['catalog', 'exam', 'resources'].map((f) => [`${f}.json`, `uz/${f}.json`, (p) => p]),
-  ...readdirSync(join(TOPIK, 'lessons')).map((f) => [`lessons/${f}`, `uz/lessons/${f}`, (p) => p]),
-  ...readdirSync(join(TOPIK, 'tests')).map((f) => [`tests/${f}`, `uz/tests/${f}`, testPath]),
+  ...['catalog', 'exam', 'resources'].map((f) => [`${f}.json`, `uz/${f}.json`, prose]),
+  ...readdirSync(join(TOPIK, 'lessons')).map((f) => [`lessons/${f}`, `uz/lessons/${f}`, (file) => contracted(file, 'lesson')]),
+  ...readdirSync(join(TOPIK, 'tests')).map((f) => [`tests/${f}`, `uz/tests/${f}`, (file) => contracted(file, 'test')]),
 ];
 let total = 0;
 let done = 0;
 const report = [];
-for (const [src, uzFile, mapPath] of sources) {
+for (const [src, uzFile, fields] of sources) {
   const english = JSON.parse(readFileSync(join(TOPIK, src), 'utf8'));
-  const strings = prose(english).map((s) => ({ ...s, path: mapPath(s.path) }));
+  const strings = fields(english);
   const target = join(TOPIK, uzFile);
   if (args.has('--skeleton') && !existsSync(target)) {
     const skeleton = {};
@@ -105,7 +132,8 @@ for (const [src, uzFile, mapPath] of sources) {
   // A string counts as translated when the overlay has text there that differs from the English.
   const left = strings.filter((s) => {
     const v = get(overlay, s.path);
-    return typeof v !== 'string' || !v.trim() || v === s.text;
+    // A copy of the English counts as untranslated, unless the text is not English prose ("TV", a name).
+    return typeof v !== 'string' || !v.trim() || (v === s.text && ENGLISH.test(s.text));
   });
   total += strings.length;
   done += strings.length - left.length;

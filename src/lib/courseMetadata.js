@@ -6,6 +6,8 @@ export const SITE = 'https://khurshidbekurazaliev.github.io/inkday';
 export const NAME = BRAND;
 /** A full address for an app path in the current interface language: '/topik' -> .../uz/topik. */
 export const pageUrl = (path, id) => SITE + (localePath(path, id) === '/' ? '/' : localePath(path, id));
+/** A sharing card: Uzbek pages use the Uzbek set under /og/uz, which mirrors the English one. */
+export const ogImage = (file) => `${SITE}/og${localeInfo().id === 'uz' ? '/uz' : ''}/${file}`;
 export const website = () => ({ '@context': 'https://schema.org', '@type': 'WebSite', name: NAME, url: pageUrl('/'), inLanguage: localeInfo().id });
 const COURSE_NAMES = { ko: 'Korean', ar: 'Arabic' };
 // "Korean" as a course name ("Koreys tili") and as an adjective ("koreyscha soʻzlar").
@@ -41,7 +43,7 @@ export function courseMetadata(pathname, courses, returning = false, sectionMeta
   const lang = adjective(id);
   const route = (title, description, extras = {}) => {
     const appPath = extras.path ?? lowerPath;
-    return { title, description, path: appPath, url: pageUrl(appPath), image: SITE + '/og' + base + '/home.jpg', ...extras };
+    return { title, description, path: appPath, url: pageUrl(appPath), image: ogImage(`${base.slice(1)}${base ? '/' : ''}home.jpg`), ...extras };
   };
   const notFound = () => route(`${t('Page not found')} | ${NAME}`, t('This page does not exist.'), { noindex: true });
 
@@ -66,8 +68,7 @@ export function courseMetadata(pathname, courses, returning = false, sectionMeta
   const day = match && days.find((d) => d.number === Number(match[1]));
   if (day && (!match[2] || Object.hasOwn(MODE_TITLES, match[2]))) {
     const topic = titleOf(day);
-    // Arabic sharing cards arrive with task B3; until then Arabic days use the site card.
-    const image = `${SITE}/og${base}/day${String(day.number).padStart(2, '0')}.jpg`;
+    const image = ogImage(`${base.slice(1)}${base ? '/' : ''}day${String(day.number).padStart(2, '0')}.jpg`);
     const dayPath = `${base}/day/${day.number}`;
     if (match[2]) {
       return route(`${modeTitle(match[2])}: ${dayName(day.number)} ${topic} · ${name} | ${NAME}`, t('Practice the {lang} {topic} words.', { lang, topic }), { image, noindex: true, path: `${dayPath}/practice/${match[2]}` });

@@ -2,7 +2,7 @@ import catalogEn from '../data/ko/topik/catalog.json' with { type: 'json' };
 import catalogUz from '../data/ko/topik/uz/catalog.json' with { type: 'json' };
 import { locale, localeInfo, t, tc } from '../i18n/index.js';
 import { overlay } from '../i18n/overlay.js';
-import { courseMetadata, NAME, pageUrl, SITE, website } from './courseMetadata.js';
+import { courseMetadata, NAME, ogImage, pageUrl, SITE, website } from './courseMetadata.js';
 export { alternates, NAME, pageUrl, SITE, socialTags } from './courseMetadata.js';
 
 // The static builder uses this for all paths. The browser loads it with the TOPIK routes.
@@ -27,7 +27,7 @@ const TOPIK_PAGES = () => ({
 
 /** Metadata for the TOPIK section (Korean course). */
 function topikMetadata(rest, route, notFound) {
-  const card = (page) => `${SITE}/og/topik/${page}.jpg`;
+  const card = (page) => ogImage(`topik/${page}.jpg`);
   const lesson = /^\/topik\/lesson\/([^/]+)$/.exec(rest);
   if (lesson) {
     const l = catalog().lessons.find((x) => x.slug === lesson[1]);
