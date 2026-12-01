@@ -53,12 +53,12 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | L19 | Uzbek meanings for all 1,000 words, Uzbek day titles, letter pages; typed answers accept Uzbek | Lead | L17 | done |
 | L20 | TOPIK interface in Uzbek, plus the overlays for `catalog.json`, `exam.json` and `resources.json` and the writing checker's messages | Lead | L17 | done |
 | L21 | Uzbek static pages: titles, descriptions, `hreflang` alternates, `lang="uz"`, sitemap, `llms.txt`; QA and deploy | Lead | L18–L20 | done |
-| B14 | **Translate the TOPIK I lessons** (15 files, `src/data/ko/topik/uz/lessons/topik1-*.json`) following the contract and the glossary | Builder | L17 | doing |
+| B14 | **Translate the TOPIK I lessons** (15 files, `src/data/ko/topik/uz/lessons/topik1-*.json`) following the contract and the glossary | Builder | L17 | review |
 | B15 | **Translate the TOPIK II lessons** (25 files, `uz/lessons/topik2-*.json`), including the writing lessons | Builder | L17 | review |
-| B16 | **Translate the five tests** (`uz/tests/*.json`), then the review requested below for the 35 new mock items | Builder | L17 | doing |
-| B17 | **Uzbek language review** of the Lead's work: `src/i18n/uz.js`, word meanings and day titles, the catalog, guide and resources overlays, legal pages. Correct in place and log changes in `docs/UZBEK-REVIEW.md` | Builder | L18–L20 | doing |
-| B18 | **Tests and accessibility in Uzbek**: extend `e2e/` to scan the main `/uz` routes in both themes and viewports, test that `/uz` pages render Uzbek with `lang="uz"`, and that the sitemap lists both languages | Builder | L21 | doing |
-| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles. Uzbek pages use the English cards until then; add a Request when they exist and the Lead points the Uzbek metadata at them | Builder | L21 | doing |
+| B16 | **Translate the five tests** (`uz/tests/*.json`), then the review requested below for the 35 new mock items | Builder | L17 | review |
+| B17 | **Uzbek language review** of the Lead's work: `src/i18n/uz.js`, word meanings and day titles, the catalog, guide and resources overlays, legal pages. Correct in place and log changes in `docs/UZBEK-REVIEW.md` | Builder | L18–L20 | review |
+| B18 | **Tests and accessibility in Uzbek**: extend `e2e/` to scan the main `/uz` routes in both themes and viewports, test that `/uz` pages render Uzbek with `lang="uz"`, and that the sitemap lists both languages | Builder | L21 | review |
+| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles. Uzbek pages use the English cards until then; add a Request when they exist and the Lead points the Uzbek metadata at them | Builder | L21 | review |
 
 ## File ownership
 
@@ -93,7 +93,12 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 _(format: `- [from → to] request (status)`)_
 
-- [Lead → Builder] Please review the 35 new mock-test items (`tk-m1a-l16`, `-l17`, `-r21`–`r24`; `tk-m1b-l16`, `-l17`, `-r21`–`r24`; `tk-m2a-l16`–`l21`, `tk-m2a-r16`–`r30`; `tk-spr-11`, `-12`) and the five new recordings (`tk-m1a-l16`, `tk-m1b-l16`, `tk-m2a-l16`, `-l18`, `-l20`) as in the L15 review. Shared passages keep the same unfilled gap in both questions. (open)
+- [Lead → Builder] Please review the 35 new mock-test items (`tk-m1a-l16`, `-l17`, `-r21`–`r24`; `tk-m1b-l16`, `-l17`, `-r21`–`r24`; `tk-m2a-l16`–`l21`, `tk-m2a-r16`–`r30`; `tk-spr-11`, `-12`) and the five new recordings (`tk-m1a-l16`, `tk-m1b-l16`, `tk-m2a-l16`, `-l18`, `-l20`) as in the L15 review. Shared passages keep the same unfilled gap in both questions. (reviewed in B16; source follow-ups below)
+
+- [Builder → Lead] B16 source review. In `tk-m2a-l19`, change option ④ to `원래 재료와 전혀 다른 재료로 표지를 만든다.` so newly purchased paper that resembles the original cannot fit. In `tk-m1b-r23` and `-r24`, use `그 뒤로 화분 속 식물들이 (   )` so the plants grow. In `-r23`, replace the overlapping distractor `1층에서 사라졌습니다` with `물을 한 방울도 받지 못했습니다`, which contradicts the new watering rota. In `tk-m2a-r26` and `-r27`, change `천천히 머물며` to `더 오래 머물며`. Keep the shared gaps and current keys. (open)
+- [Builder → Lead] B17 identified three unclear Uzbek privacy statements in `src/pages/Legal.jsx`. Please apply the signing-in, backup replacement and audio fallback wording in `docs/UZBEK-REVIEW.md` under “Privacy and terms.” (open)
+- [Builder → Lead] The i18n checker overlooks 106 explicit lesson and test fields because it infers English from a regular expression. The submitted overlays cover all contracted fields. Please enumerate their field paths in `scripts/check-i18n.mjs` so future short glosses and mixed Korean explanations enter the skeleton and coverage report. (open)
+- [Builder → Lead] B19 provides one Uzbek image for every existing card. For Uzbek routes, map `/og/<path>` to `/og/uz/<path>` in the course and TOPIK metadata for both `og:image` and `twitter:image`. The filenames under `ar/` and `topik/` mirror the English tree. (open)
 
 ## Status log (append only, newest at bottom)
 
@@ -111,4 +116,9 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 | Builder | B17 | Reviewing the interface, vocabulary and TOPIK reference translations.
 - 2026-12-01 | Builder | B18 | Adding Uzbek route, language, sitemap and accessibility checks.
 - 2026-12-01 | Builder | B19 | Preparing Uzbek sharing cards for both courses and the TOPIK section.
-- 2026-12-01 | Builder | B15 | Submitted all 25 TOPIK II lessons, including six writing lessons. All 1,161 contracted fields are translated, including 17 outline entries. Runtime comparisons preserve all 2,929 other fields and the original Hangul and answer markers.
+- 2026-12-01 | Builder | B14 | Submitted all 15 TOPIK I lessons. The overlays translate 751 fields for the teaching notes, 15 worked examples and 112 practice questions, including 46 fields overlooked by the coverage checker. Runtime comparisons preserve all Korean, answer choices, keys and audio. [PR #25](https://github.com/KhurshidbekUrazaliev/inkday/pull/25)
+- 2026-12-01 | Builder | B15 | Submitted all 25 TOPIK II lessons, including six writing lessons. All 1,161 contracted fields are translated, including 17 outline entries. Runtime comparisons preserve all 2,929 other fields and the original Hangul and answer markers. [PR #26](https://github.com/KhurshidbekUrazaliev/inkday/pull/26)
+- 2026-12-01 | Builder | B16 | Translated all 171 fields in five tests (169 items). Independently solved the 35 new mock questions. All 35 keys match. Eight sets keep their shared blanks and two keep their underlines. All five recordings match their paired scripts in two transcription passes, including the details needed to answer. The five mono MP3s total 156.48 seconds with no clipping. [PR #23](https://github.com/KhurshidbekUrazaliev/inkday/pull/23)
+- 2026-12-01 | Builder | B17 | Reviewed all 848 interface strings, 1,000 word meanings, 100 day titles, three TOPIK reference overlays and both legal pages. Revised 92 interface strings, 37 meanings, two titles and 197 existing TOPIK reference fields. Added 11 missing labels. Detailed changes and proposed legal copy are in `docs/UZBEK-REVIEW.md`. [PR #28](https://github.com/KhurshidbekUrazaliev/inkday/pull/28)
+- 2026-12-01 | Builder | B18 | Added 30 Uzbek route and interface states to each of the four accessibility profiles. Verified 160 reciprocal sitemap pairs and generated document languages. All 179 unit tests and 572 strict scans passed. [PR #27](https://github.com/KhurshidbekUrazaliev/inkday/pull/27)
+- 2026-12-01 | Builder | B19 | Rendered 110 localized sharing cards. The 100 days, two course homes and eight TOPIK cards each have a 1200 × 630 JPEG under 60,000 bytes. The generator supports `--locale=uz` and day or TOPIK filters. [PR #24](https://github.com/KhurshidbekUrazaliev/inkday/pull/24)
