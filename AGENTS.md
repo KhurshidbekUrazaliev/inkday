@@ -91,7 +91,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | L12 | Writing lessons: Q51, Q52, Q53 chart description, Q54 essay, written style (-다), 원고지 rules, with model answers and self-scoring by the published rubric | Lead | L9 | todo |
 | L13 | Mock tests: diagnostic, TOPIK I mocks, TOPIK II mock with writing; runner with timer, answer sheet, flags; results with estimated level and type breakdown; wrong-answer notebook | Lead | L9 | todo |
 | L14 | Listening audio for every item and picture sets for picture questions; static pages, sitemap, llms.txt; QA and deploy | Lead | L10–L13 | todo |
-| B8 | **Verify the question-type map** before content lands: compare the lesson list in the "Lesson plan" below with released official papers on topik.go.kr (for example the 91st, 96th and 102nd) and the official TOPIK II writing guide. Record per question number what it tests in `docs/TOPIK-QUESTION-TYPES.md`, with the paper you checked. Add a Request for every mismatch. Do not copy question text into the repo | Builder | | todo |
+| B8 | **Verify the question-type map** before content lands: compare the lesson list in the "Lesson plan" below with released official papers on topik.go.kr (for example the 91st, 96th and 102nd) and the official TOPIK II writing guide. Record per question number what it tests in `docs/TOPIK-QUESTION-TYPES.md`, with the paper you checked. Add a Request for every mismatch. Do not copy question text into the repo | Builder | | review |
 | B9 | **Engine tests** for `src/lib/topik.js`: every threshold boundary for the four formats, section scaling, `checkWriting` cases, each 원고지 rule, notebook scheduling | Builder | L7 | todo |
 | B10 | **Korean and answer-key review** of every TOPIK item: natural Korean at the stated level, exactly one correct option, explanation matches the answer, script matches the recorded audio, model answers in plain written style. Correct in place, log each change in `docs/TOPIK-REVIEW.md` | Builder | L10–L13 | todo |
 | B11 | **Tests and accessibility**: Testing Library tests for the lesson player, test runner (timer, submit, results) and notebook; extend `e2e/` scans to every TOPIK route, both themes and viewports | Builder | L9, L13 | todo |
@@ -135,10 +135,29 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 _(format: `- [from → to] request (status)`)_
 
-_(none open)_
+The [question-type map](docs/TOPIK-QUESTION-TYPES.md) gives the paper and question numbers behind these lesson requests.
+
+- [Builder → Lead] L10 listening Q27 asks for the conversation topic. Include it alongside purpose at Q25, reason at Q29 and detail checks at Q26, Q28 and Q30. (open)
+- [Builder → Lead] L10 reading Q52 asks for the topic of a shared passage. Include it in the Q49–70 lesson. (open)
+- [Builder → Lead] L10 reading Q57 and Q58 each present a separate set of sentences to order. Give each its own text when building the longer reading set. (open)
+- [Builder → Lead] L10 reading Q70 asks learners to draw a supported conclusion. Include inference alongside the stated-detail questions. (open)
+- [Builder → Lead] L11 listening Q21–50 pairs two different tasks on one recording. Use the per-question map for speaker intention, role, attitude, prior context and manner of speaking as well as topic and detail. Allow the observed variants at Q44 and Q50. (open)
+- [Builder → Lead] L11 reading Q5–8 asks what the material is about. Include campaign themes at Q7 and the function of practical instructions at Q8 alongside the advertised product and place at Q5–6. (open)
+- [Builder → Lead] L11 reading Q11–12 matches claims against short prose passages. Use a notice for Q9 and a graph for Q10. (open)
+- [Builder → Lead] L11 reading Q19–20 is missing. Add a shared passage with a linking-expression gap and a main-topic question. (open)
+- [Builder → Lead] L11 reading Q21–22 is missing. Pair an idiom in context with a stated-detail question. (open)
+- [Builder → Lead] L11 reading Q23–24 is missing. Pair a character's feelings with a stated-detail question. (open)
+- [Builder → Lead] L11 reading Q32–34 is missing. Add passages that ask which statement agrees with the text. (open)
+- [Builder → Lead] L11 reading Q42–43 asks about a character's feelings and a supported conclusion. Distinguish these from the author's attitude at Q46 and stated details at Q47 and Q50. (open)
+- [Builder → Lead] L11 reading Q44 and Q49 require gap completion within a shared passage. Include those slots in the long-passage lesson. (open)
+- [Builder → Lead] L11 reading Q45 asks for the main topic of the same passage as Q44. Include that skill in the long-passage lesson. (open)
+- [Builder → Lead] L12 writing needs task-specific register guidance. For Q51, teach the level of politeness appropriate to the recipient. Model plain expository endings in Q53–54. (open)
+- [Builder → Lead] L12 writing Q53 also accepts a qualitative diagram as source material in the official guide. Teach how to report relationships as well as numerical trends. (open)
 
 ## Status log (append only, newest at bottom)
 
 _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/history/](docs/history/))_
 
 - 2026-12-01 | Lead | setup | New phase: TOPIK preparation in the Korean course. Plan, contract and lesson plan written; previous phase archived in `docs/history/phase-2-arabic.md`. B8 can start now; L7 started.
+- 2026-12-01 01:59 UTC | Builder | B8 | Started checking the proposed lesson ranges against released PBT papers and the official writing guide.
+- 2026-12-01 02:07 UTC | Builder | B8 | Mapped all five sections of the 91st, 96th and 102nd PBT forms, checked writing against the official guide and recorded the lesson changes above for review.
