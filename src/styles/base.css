@@ -932,3 +932,29 @@ html {
     to { transform: translate(50%, 0); }
   }
 }
+
+/* ---------- New release notice (src/components/AppUpdate.jsx) ---------- */
+.update-note {
+  position: fixed;
+  left: 50%;
+  bottom: var(--s-5);
+  z-index: 61;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3);
+  width: min(460px, calc(100vw - 2 * var(--s-4)));
+  padding: var(--s-3) var(--s-4);
+  transform: translateX(-50%);
+  font-size: var(--fs-14);
+  box-shadow: var(--shadow-2, 0 12px 32px rgba(28, 26, 22, 0.16));
+}
+.update-note p {
+  flex: 1 1 220px;
+}
+@media (max-width: 820px) {
+  .update-note {
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px)); /* above the tab bar */
+  }
+}

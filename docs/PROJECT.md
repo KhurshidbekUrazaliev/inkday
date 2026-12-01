@@ -158,6 +158,7 @@ See `docs/DESIGN-CRITIQUE.md`: it explains why v1 looked like a template and wha
 | 2026-11-27 | One data file per day + one shared lesson UI instead of per-day components |
 | 2026-11-27 | Move off Create React App (deprecated) to Vite; pre-render every route |
 | 2026-11-27 | Progress kept in localStorage; no paid/permission state on the client |
+| 2026-12-01 | Updates reach installed apps without a reinstall. The service worker revalidates every page with the server (GitHub Pages otherwise lets browsers reuse a page for ten minutes), and `src/components/AppUpdate.jsx` compares the running entry script with the deployed one when the app opens, returns to the foreground and every half hour. A newer release reloads at once on a page with nothing in progress; during practice, review, tests, lesson practice, the notebook, 원고지 or the profile form it waits for the next page change and shows a notice. At most one automatic reload per release |
 | 2026-12-01 | Progress backup is a JSON file made and read in the browser (Progress page, sign-in screen, footer link). Restoring replaces this browser's profile, word progress and TOPIK record after a confirmation; word progress goes through the journal's replace operation so other open tabs stay consistent. iPhone and iPad use the share sheet because their web apps cannot download files |
 | 2026-11-27 | Plain CSS + tokens instead of Tailwind (fewer deps, design needs custom motion styles) |
 | 2026-11-27 | Days 16-50 drafted so the course is complete; marked draft until checked |

@@ -5,6 +5,7 @@ import { PageHead } from './components/PageHead.jsx';
 import { Header } from './components/Header.jsx';
 import { Footer } from './components/Footer.jsx';
 import { InstallBanner } from './components/InstallBanner.jsx';
+import { AppUpdate } from './components/AppUpdate.jsx';
 import { useTheme } from './hooks/useTheme.js';
 import { useCourse } from './hooks/useCourse.js';
 import { profileStore, useProfile } from './hooks/useProfile.js';
@@ -34,6 +35,7 @@ export function Layout({ bare = false }) {
         {!bare && <Footer />}
       </main>
       {!bare && <InstallBanner />}
+      <AppUpdate />
     </MotionProvider>
   );
 }

@@ -261,9 +261,11 @@ self.addEventListener('activate', (event) => {
 
 const cacheable = (response) => response && response.ok && (response.type === 'basic' || response.type === 'cors');\n// Asset names carry a content hash, so a Vary header (Origin, Accept-Encoding) must not block a match.\nconst match = (request, options) => caches.match(request, { ignoreVary: true, ...options });
 
+// Pages always ask the server first, revalidating past the browser's copy (GitHub Pages lets it
+// keep pages for ten minutes), so a new release shows the next time the app opens online.
 async function networkFirst(request) {
   try {
-    const response = await fetch(request);
+    const response = await fetch(request, { cache: 'no-cache' }).catch(() => fetch(request));
     if (cacheable(response)) (await caches.open(PAGES)).put(request, response.clone());
     return response;
   } catch {
