@@ -2,7 +2,7 @@
   "teach": {
     "tests": "Q7–10 play a two-line exchange and ask where it takes place. The place is never named: you work it out from what people ask for, what they buy or what is done to them.",
     "method": [
-      "Listen for the request or the service: 잘라 주세요 (cut), 바꾸러 왔어요 (exchange money), 무게를 재다 (weigh).",
+      "Listen for the service being requested. 달러를 원화로 바꾸러 왔어요 specifies a currency exchange. The amounts or currencies help identify the bank.",
       "Match the service to the one place where it happens.",
       "If two places seem possible, the second line usually decides: 입을 벌려 보세요 is a doctor, not a pharmacist."
     ],
@@ -41,7 +41,7 @@
       "explain": "Asking how to cut and asking for it short: a haircut at the hair salon, 미용실.", "vocab": [{ "ko": "자르다", "en": "to cut" }, { "ko": "짧게", "en": "short" }] },
     { "id": "tk-t1lp-03", "type": "choice", "skillTag": "topik1-listening-place", "points": 3, "prompt": "여기는 어디입니까? 알맞은 것을 고르십시오.", "promptEn": "Where are they? Choose the place.",
       "audio": { "script": [{ "who": "여", "text": "달러를 원으로 바꾸러 왔어요." }, { "who": "남", "text": "네, 얼마나 바꿔 드릴까요?" }] },
-      "options": ["시장", "극장", "공항", "은행"], "answer": 3,
+      "options": ["시장", "극장", "도서관", "은행"], "answer": 3,
       "explain": "Exchanging dollars for won is done at a bank: 은행.", "vocab": [{ "ko": "바꾸다", "en": "to exchange, change" }, { "ko": "얼마나", "en": "how much" }] },
     { "id": "tk-t1lp-04", "type": "choice", "skillTag": "topik1-listening-place", "points": 3, "prompt": "여기는 어디입니까? 알맞은 것을 고르십시오.", "promptEn": "Where are they? Choose the place.",
       "audio": { "script": [{ "who": "남", "text": "부산 가는 표 두 장 주세요." }, { "who": "여", "text": "몇 시 기차로 드릴까요?" }] },

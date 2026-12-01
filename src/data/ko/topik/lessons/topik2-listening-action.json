@@ -2,13 +2,13 @@
   "teach": {
     "tests": "Q9–12 play a conversation about a task and ask what the woman will do next. The plan often changes during the conversation; the answer is the last thing she agrees to do, usually in the final line.",
     "method": [
-      "Read the four actions before the audio: they are all mentioned or implied in the dialogue.",
-      "Track who will do each task: 제가 할 테니까 means the other person takes that one.",
+      "Read the four actions before listening. Check which ones the speakers actually mention and who would do each one.",
+      "In 제가 할 테니까, the speaker undertakes the task. Listen to the next clause to hear what the other person is asked to do.",
       "The decisive line is usually the woman's last: 그럼 ... 할게요, ... 가 볼게요, ... 부터 할게요."
     ],
     "traps": [
       "Tasks the other person will do.",
-      "Tasks that come later, not next: 순서를 기다리다 comes after filling in the form.",
+      "A later step can sound right. At the parcel counter in the example, she takes a number before she waits to be called.",
       "What she was doing before the plan changed."
     ],
     "phrases": [
@@ -31,7 +31,7 @@
   },
   "items": [
     { "id": "tk-t2la-01", "type": "choice", "skillTag": "topik2-listening-action", "points": 2, "prompt": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.", "promptEn": "Listen. What will the woman do next?",
-      "audio": { "script": [{ "who": "남", "text": "회의 자료 복사 다 했어요?" }, { "who": "여", "text": "아니요, 아직이요. 회의실 예약부터 하고 있었어요." }, { "who": "남", "text": "예약은 제가 할 테니까 복사부터 해 주세요." }, { "who": "여", "text": "네, 그렇게요." }] },
+      "audio": { "script": [{ "who": "남", "text": "회의 자료 복사 다 했어요?" }, { "who": "여", "text": "아니요, 아직이요. 회의실 예약부터 하고 있었어요." }, { "who": "남", "text": "예약은 제가 할 테니까 복사부터 해 주세요." }, { "who": "여", "text": "네, 그렇게 할게요." }] },
       "options": ["복사를 한다.", "회의실을 예약한다.", "회의를 시작한다.", "자료를 만든다."], "answer": 0,
       "explain": "He will book the room (제가 할 테니까), so she copies first.", "vocab": [{ "ko": "복사", "en": "photocopying" }, { "ko": "예약", "en": "booking" }] },
     { "id": "tk-t2la-02", "type": "choice", "skillTag": "topik2-listening-action", "points": 2, "prompt": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.", "promptEn": "Listen. What will the woman do next?",

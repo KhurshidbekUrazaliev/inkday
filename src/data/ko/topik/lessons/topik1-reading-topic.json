@@ -35,7 +35,7 @@
   "items": [
     { "id": "tk-t1rt-01", "type": "choice", "skillTag": "topik1-reading-topic", "points": 2, "prompt": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.", "promptEn": "What is it about? Choose the topic.",
       "passage": "여름에는 덥습니다. 겨울에는 춥습니다.", "options": ["계절", "날짜", "나이", "직업"], "answer": 0,
-      "explain": "여름 (summer) and 겨울 (winter) are seasons: 계절. 날씨 would describe one day, but it is not an option here.", "vocab": [{ "ko": "여름", "en": "summer" }, { "ko": "겨울", "en": "winter" }] },
+      "explain": "여름 (summer) and 겨울 (winter) are seasons: 계절. The passage pairs a typical temperature with each named season.", "vocab": [{ "ko": "여름", "en": "summer" }, { "ko": "겨울", "en": "winter" }] },
     { "id": "tk-t1rt-02", "type": "choice", "skillTag": "topik1-reading-topic", "points": 2, "prompt": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.", "promptEn": "What is it about? Choose the topic.",
       "passage": "저는 아버지와 어머니가 있습니다. 형도 한 명 있습니다.", "options": ["친구", "가족", "고향", "주말"], "answer": 1,
       "explain": "Father, mother and an older brother are members of a family: 가족.", "vocab": [{ "ko": "형", "en": "older brother (of a man)" }] },

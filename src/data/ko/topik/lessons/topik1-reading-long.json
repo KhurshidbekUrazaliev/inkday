@@ -1,8 +1,8 @@
 {
   "teach": {
-    "tests": "From about Q49 to the end, TOPIK I reading pairs two questions with one longer text: a blank, the reason the text was written, where a sentence fits, or which statement matches. The texts are diaries, emails, short essays and explanations.",
+    "tests": "In released papers 91, 96 and 102, most questions from Q49 to Q70 share a passage with a partner. Q57 and Q58 each give a separate set of sentences to put in order. Other tasks include completing a gap, identifying the topic at Q52, placing a sentence, identifying the writer's purpose, checking a detail or drawing a supported conclusion at Q70.",
     "method": [
-      "Read both questions before the text, so you read with a purpose.",
+      "When two questions share a passage, read both before starting the text. For a topic, look for the idea that covers the whole passage. For an inference, check which conclusion the details support.",
       "For a blank, read the sentence before and after it: they decide the connector or the word.",
       "For 'why did they write this', look for the request or the news: -(으)려고 options are reasons.",
       "For where a sentence fits, find the word in the given sentence that links back (이유, 그래서, 이렇게)."
@@ -10,7 +10,7 @@
     "traps": [
       "Options that use words from the text with the meaning changed.",
       "Purpose options that describe a detail rather than the reason for writing.",
-      "Running out of time: these questions are worth the most, so leave time for them."
+      "Spending too long on the first hard blank can leave too little time for later passages."
     ],
     "phrases": [
       { "ko": "-(으)려고", "en": "in order to (purpose)" }, { "ko": "알려 주시겠습니까?", "en": "could you let me know?" },

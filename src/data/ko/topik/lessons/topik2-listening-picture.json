@@ -50,14 +50,14 @@
       "audio": { "script": [{ "who": "남", "text": "이 화분은 어디에 놓을까요?" }, { "who": "여", "text": "햇빛이 잘 드는 창가에 놓아 주세요." }, { "who": "남", "text": "네, 여기에 둘게요." }] },
       "options": [
         { "img": "tk-t2lc-02-1.webp", "alt": "A man placing a potted plant on a sunny windowsill while a woman points to the spot" },
-        { "img": "tk-t2lc-02-2.webp", "alt": "A woman watering plants in a garden" },
+        { "img": "tk-t2lc-02-2.webp", "alt": "A woman watering potted flowers while a man kneels beside her with a trowel" },
         { "img": "tk-t2lc-02-3.webp", "alt": "A man buying a potted plant at a flower shop" },
         { "img": "tk-t2lc-02-4.webp", "alt": "A woman carrying a potted plant out of the front door" }
       ],
       "answer": 0,
       "explain": "She tells him to put the pot by the sunny window, and he does (여기에 둘게요).", "vocab": [{ "ko": "화분", "en": "plant pot" }, { "ko": "창가", "en": "by the window" }] },
     { "id": "tk-t2lc-03", "type": "chart-choice", "skillTag": "topik2-listening-picture", "points": 2, "prompt": "다음을 듣고 알맞은 그래프를 고르십시오.", "promptEn": "Listen and choose the matching graph. (Practice data, not real statistics.)",
-      "audio": { "script": [{ "who": "여", "text": "○○시의 공공 자전거 이용 건수가 크게 늘고 있습니다. 2023년 10만 건에서 2024년 25만 건, 2025년에는 40만 건으로 증가했습니다. 이용자들은 주로 출퇴근 시간에 공공 자전거를 이용한다고 응답했습니다." }] },
+      "audio": { "script": [{ "who": "여", "text": "우리 시의 공공 자전거 이용 건수가 크게 늘고 있습니다. 2023년 10만 건에서 2024년 25만 건, 2025년에는 40만 건으로 증가했습니다. 이용자들은 주로 출퇴근 시간에 공공 자전거를 이용한다고 응답했습니다." }] },
       "options": [
         { "type": "line", "title": "공공 자전거 이용 건수", "unit": "만", "labels": ["2023", "2024", "2025"], "series": [{ "values": [40, 25, 10] }] },
         { "type": "bar", "title": "공공 자전거 이용 건수", "unit": "만", "labels": ["2023", "2024", "2025"], "series": [{ "values": [10, 40, 25] }] },
@@ -75,6 +75,6 @@
         { "type": "line", "title": "아르바이트 하는 대학생", "unit": "%", "labels": ["2015", "2020", "2025"], "series": [{ "values": [40, 30, 25] }] }
       ],
       "answer": 1,
-      "explain": "Part-time work 40, travel 25, certificates 20, rest 15: the pie chart ②. ① and ③ move travel and rest.", "vocab": [{ "ko": "자격증", "en": "qualification, certificate" }, { "ko": "아르바이트", "en": "part-time job" }] }
+      "explain": "Part-time work 40, travel 25, certificates 20, rest 15: the pie chart ②. ① swaps part-time work and travel. ③ swaps travel and rest.", "vocab": [{ "ko": "자격증", "en": "qualification, certificate" }, { "ko": "아르바이트", "en": "part-time job" }] }
   ]
 }

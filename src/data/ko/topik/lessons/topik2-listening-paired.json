@@ -1,11 +1,11 @@
 {
   "teach": {
-    "tests": "From Q21 to Q50, TOPIK II listening pairs two questions with each recording: interviews, lectures, debates and documentaries. One question asks about the whole (central idea, topic, attitude, purpose); the other asks for a detail that matches. Levels 5 and 6 depend on this part.",
+    "tests": "From Q21 to Q50, each TOPIK II listening recording has two questions. Check the skill each one asks for. On released papers 91, 96 and 102, Q31 asks for the speaker's main point and Q32 asks about attitude. Q39 asks what was being discussed before the excerpt. At Q50, the task can ask about attitude or how the speaker makes a point.",
     "method": [
       "In the gap before each recording, read both questions and the eight options. Predict the topic from the repeated words.",
       "Listen for the structure: the opening sets the topic, examples follow, and the speaker's view or the main point comes at the end.",
       "For attitude, listen for evaluation words: 이해합니다 (concession), 하지만, -아/어야 합니다, 우려됩니다 (concern).",
-      "Answer the detail question while you listen; answer the central-idea question at the end."
+      "For a detail, listen for the matching fact. For attitude or manner of speaking, use the whole recording to judge the speaker's stance or how they support their point."
     ],
     "traps": [
       "Detail options that use the speaker's words with one fact changed (once a month against twice).",

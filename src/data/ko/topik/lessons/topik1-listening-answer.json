@@ -3,12 +3,12 @@
     "tests": "The first listening questions (Q1–4) play one short question. You choose the answer that fits it. Two kinds come up: yes or no questions (있어요?, 좋아해요?) and questions with a question word (뭐, 어디, 언제, 누구, 어떻게, 몇).",
     "method": [
       "Before the audio, glance at the options: if they start with 네 and 아니요, expect a yes or no question.",
-      "For yes or no: 네 must keep the same verb (있어요 → 네, 있어요), 아니요 must deny it (아니요, 없어요 or 안 ...).",
+      "네 confirms what the question asks and 아니요 rejects it. To confirm 있어요?, say 네, 있어요. To confirm 없어요?, say 네, 없어요.",
       "For a question word, the answer must give that kind of information: 언제 a time, 어디 a place, 어떻게 a way.",
       "Ignore options that only repeat a word from the question."
     ],
     "traps": [
-      "네 with the opposite verb: 네, 없어요 answers 있어요? the wrong way.",
+      "Listen for a negative in the question. 네, 없어요 confirms the negative question 없어요? but gives a mismatched answer to the affirmative question 있어요?",
       "Answers that repeat the noun from the question but say nothing about it (네, 가방이에요 for 가방이 있어요?).",
       "Mixing question words: 어떻게 (how) answered with a time."
     ],
@@ -21,12 +21,12 @@
         "id": "tk-t1la-ex", "type": "choice", "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
         "audio": { "script": [{ "who": "남", "text": "가방이 있어요?" }] },
         "options": ["네, 가방이 있어요.", "네, 가방이 아니에요.", "아니요, 가방이 좋아요.", "아니요, 가방이 커요."], "answer": 0,
-        "explain": "있어요? is a yes or no question. 네 keeps the verb: 네, 가방이 있어요."
+        "explain": "The man asks whether you have a bag. 네, 가방이 있어요 confirms that you do."
       },
       "walkthrough": [
         "The options start with 네 and 아니요: a yes or no question is coming.",
         "You hear 가방이 있어요? Do you have a bag?",
-        "네 must be followed by 있어요; 아니요 would need 없어요. Only ① fits."
+        "Only ① answers that you have a bag. A negative answer to this question could be 아니요, 없어요."
       ]
     }
   },
@@ -34,7 +34,7 @@
     { "id": "tk-t1la-01", "type": "choice", "skillTag": "topik1-listening-answer", "points": 4, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
       "audio": { "script": [{ "who": "남", "text": "동생이 있어요?" }] },
       "options": ["네, 동생이 없어요.", "네, 동생이 있어요.", "아니요, 동생이에요.", "아니요, 동생이 많아요."], "answer": 1,
-      "explain": "Yes keeps the verb: 네, 동생이 있어요. 네, 없어요 contradicts itself.", "vocab": [{ "ko": "동생", "en": "younger sibling" }] },
+      "explain": "동생이 있어요? asks whether you have a younger sibling. 네, 동생이 있어요 confirms that you do. 없어요 would make sense after 아니요 in this exchange.", "vocab": [{ "ko": "동생", "en": "younger sibling" }] },
     { "id": "tk-t1la-02", "type": "choice", "skillTag": "topik1-listening-answer", "points": 4, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
       "audio": { "script": [{ "who": "여", "text": "지금 배고파요?" }] },
       "options": ["네, 배고파요.", "네, 배가 아니에요.", "아니요, 배를 먹어요.", "아니요, 배가 많아요."], "answer": 0,
@@ -58,7 +58,7 @@
     { "id": "tk-t1la-07", "type": "choice", "skillTag": "topik1-listening-answer", "points": 4, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
       "audio": { "script": [{ "who": "남", "text": "커피 좋아해요?" }] },
       "options": ["네, 커피가 아니에요.", "아니요, 커피를 안 좋아해요.", "네, 커피가 비싸요.", "아니요, 커피를 마셔요."], "answer": 1,
-      "explain": "아니요 has to deny the same verb: 안 좋아해요. ④ says no but then talks about drinking.", "vocab": [{ "ko": "좋아하다", "en": "to like" }, { "ko": "안", "en": "not" }] },
+      "explain": "아니요, 커피를 안 좋아해요 answers that you do not like coffee. ④ describes drinking coffee without saying whether you like it.", "vocab": [{ "ko": "좋아하다", "en": "to like" }, { "ko": "안", "en": "not" }] },
     { "id": "tk-t1la-08", "type": "choice", "skillTag": "topik1-listening-answer", "points": 3, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
       "audio": { "script": [{ "who": "여", "text": "사과가 몇 개 있어요?" }] },
       "options": ["시장에 있어요.", "맛있어요.", "세 개 있어요.", "사과예요."], "answer": 2,

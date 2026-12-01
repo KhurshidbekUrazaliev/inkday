@@ -3,13 +3,13 @@
     "tests": "Q25–27 show a newspaper headline and ask which sentence explains it best. Headlines drop endings and particles and use vivid words for change: 껑충 (a jump), 주춤 (a pause), 몸살 (aching, overloaded), 울상 (a long face).",
     "method": [
       "Split the headline at the comma or the dots: usually a cause, then a result.",
-      "Translate each vivid word into plain Korean: 껑충 → 크게 올랐다; 주춤 → 줄었다; 울상 → 걱정한다.",
+      "Translate the key expression into plain Korean. 껑충 suggests 크게 올랐다. In a headline about growth, 주춤 can mean 증가세가 둔해졌다. 울상 suggests a worried reaction.",
       "Rebuild a full sentence and find the option that says the same, with the cause and the effect the right way round."
     ],
     "traps": [
       "Cause and effect swapped: 'air conditioners caused the heat' instead of 'the heat sold air conditioners'.",
       "A literal reading of an idiom: 구멍 in 안전 수칙 '구멍' means a gap in the rules, not a hole.",
-      "A change in the wrong direction: 주춤 is a slowdown, not a rise."
+      "Slower growth and a decrease are different. 성장세가 주춤하다 can describe a quantity that is still rising more slowly."
     ],
     "phrases": [
       { "ko": "껑충", "en": "a big jump (prices, sales)" }, { "ko": "주춤", "en": "a pause, slowdown" }, { "ko": "몸살", "en": "strain, overload (literally: body aches)" },

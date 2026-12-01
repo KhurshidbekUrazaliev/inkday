@@ -1,10 +1,10 @@
 {
   "teach": {
-    "tests": "Q53 gives survey data (a graph, a table or a diagram, sometimes with reasons or a forecast) and asks for 200–300 characters, spaces included, in the plain -다 style, with no title. It is worth 30 points, scored on content and task, organisation, and language use. Describe only what the data shows: never add your own opinion.",
+    "tests": "Q53 asks you to describe supplied information in 200–300 characters, including spaces. The source can be a numerical chart, a table or a diagram showing relationships without figures. Use plain written Korean and cover the information requested. The released prompts ask for no title. The 30 points are awarded for content and task fulfilment, organisation and language use.",
     "method": [
-      "Introduce the survey in one sentence: who ran it, who was asked, about what. (기관)에서 (대상)을 대상으로 (주제)에 대해 조사하였다.",
-      "Give the main result with the numbers: the biggest, the order, the change over time.",
-      "Compare: men and women, ages, years. Use -는 반면에, -보다, -에 비해.",
+      "Introduce the subject shown in the source. For a survey, name the organisation and respondents if given. For a diagram, identify what its categories or stages represent.",
+      "Report the principal findings of a numerical source with their values and units. For a qualitative diagram, explain the relationships or sequence shown.",
+      "Compare groups, dates or categories when the source calls for a comparison. Useful forms include -는 반면에, -보다 and -에 비해.",
       "Only if the prompt gives them, add the reasons (이러한 변화의 원인으로는 ...을/를 들 수 있다) and the outlook (... 것으로 전망된다).",
       "Count: 200 is the minimum. Aim for about 250 and spend 10–12 minutes in the test."
     ],
@@ -16,27 +16,27 @@
     ],
     "phrases": [
       { "ko": "을/를 대상으로 조사하였다", "en": "surveyed ... (subjects)" }, { "ko": "조사 결과에 따르면", "en": "according to the survey" },
-      { "ko": "에서 ...(으)로 증가하였다", "en": "increased from ... to ..." }, { "ko": "두 배 이상", "en": "more than twice" },
+      { "ko": "에서 ...(으)로 증가하였다", "en": "increased from ... to ..." }, { "ko": "두 배 이상", "en": "at least twice" },
       { "ko": "가장 큰 비중을 차지하였다", "en": "made up the largest share" }, { "ko": "그 뒤를 이었다", "en": "came next" },
       { "ko": "-는 반면에", "en": "whereas" }, { "ko": "꾸준히 · 급격히 · 소폭", "en": "steadily · sharply · slightly" },
       { "ko": "원인으로는 ...을/를 들 수 있다", "en": "the causes include" }, { "ko": "것으로 전망된다", "en": "is forecast to" }
     ],
     "example": {
       "item": {
-        "id": "tk-t2w3-ex", "type": "choice", "prompt": "53번 답안의 첫 문장으로 가장 알맞은 것을 고르십시오.", "promptEn": "Which is the best first sentence for a Q53 answer?",
+        "id": "tk-t2w3-ex", "type": "choice", "prompt": "○○연구소가 성인 500명의 독서량을 조사했습니다. 이 조사 결과를 설명하는 53번 답안의 첫 문장으로 가장 알맞은 것을 고르십시오.", "promptEn": "A research institute surveyed 500 adults about how much they read. Which sentence best introduces those results in a Q53 answer?",
         "options": ["저는 이 그래프를 보고 놀랐다.", "○○연구소에서 성인 500명을 대상으로 독서량에 대해 조사하였다.", "독서량의 변화", "요즘 사람들은 책을 안 읽어요."], "answer": 1,
         "explain": "The first sentence introduces the survey: who, whom and what, in the -다 style."
       },
       "walkthrough": [
         "① adds a personal reaction: no opinions in Q53.",
         "③ is a title, which the instructions forbid.",
-        "④ is spoken style with an opinion. ② introduces the survey correctly."
+        "④ uses a conversational ending and makes an unsupported general claim. ② introduces the survey in plain written Korean."
       ]
     }
   },
   "items": [
-    { "id": "tk-t2w3-01", "type": "choice", "skillTag": "topik2-writing-53", "points": 2, "prompt": "다음 내용을 53번 답안에 쓰기에 가장 알맞은 문장을 고르십시오.", "promptEn": "Which sentence is best for a Q53 answer? Data: 15% in 2015, 31% in 2025.",
-      "options": ["2015년 15%에서 2025년 31%로 두 배 이상 증가하였다.", "2015년 15%에서 2025년 31%로 약간 증가했어요.", "2015년 15%에서 2025년 31%로 많이 늘었다고 생각한다.", "2015년 15%에서 2025년 31%로 줄어들었다."], "answer": 0,
+    { "id": "tk-t2w3-01", "type": "choice", "skillTag": "topik2-writing-53", "points": 2, "prompt": "이용률이 2015년 15%에서 2025년 31%로 변했다. 이를 53번 답안에 쓰기에 가장 알맞은 문장을 고르십시오.", "promptEn": "Which sentence is best for a Q53 answer? Data: 15% in 2015, 31% in 2025.",
+      "options": ["2015년 15%에서 2025년 31%로 올라 두 배를 넘었다.", "2015년 15%에서 2025년 31%로 약간 증가했어요.", "2015년 15%에서 2025년 31%로 많이 늘었다고 생각한다.", "2015년 15%에서 2025년 31%로 줄어들었다."], "answer": 0,
       "explain": "31 is more than twice 15, and the sentence is in the -다 style with no opinion. ② is spoken and understated, ③ adds an opinion, ④ is the wrong direction." },
     { "id": "tk-t2w3-02", "type": "choice", "skillTag": "topik2-writing-53", "points": 2, "prompt": "53번 답안에 쓰지 않아야 하는 문장을 고르십시오.", "promptEn": "Which sentence should NOT appear in a Q53 answer?",
       "options": ["조사 결과에 따르면 20대의 이용률이 가장 높았다.", "이러한 변화의 원인으로는 물가 상승을 들 수 있다.", "나는 이러한 결과가 매우 바람직하다고 생각한다.", "이러한 추세가 계속된다면 2030년에는 더 늘어날 것으로 전망된다."], "answer": 2,
@@ -44,8 +44,8 @@
     { "id": "tk-t2w3-03", "type": "choice", "skillTag": "topik2-writing-53", "points": 2, "prompt": "'남자 30%, 여자 45%'를 비교하는 문장으로 가장 알맞은 것을 고르십시오.", "promptEn": "Which sentence best compares 'men 30%, women 45%'?",
       "options": ["남자와 여자는 비슷한 것으로 나타났다.", "남자가 여자보다 많은 것으로 나타났다.", "여자는 45%예요.", "남자는 30%인 반면에 여자는 45%로 여자가 15%p 더 높았다."], "answer": 3,
       "explain": "-는 반면에 contrasts the two, and the gap is 15 percentage points (%p), not 15%." },
-    { "id": "tk-t2w3-04", "type": "choice", "skillTag": "topik2-writing-53", "points": 2, "prompt": "다음 중 알맞게 쓴 문장을 고르십시오.", "promptEn": "Which sentence is written correctly?",
-      "options": ["관광객 수가 30만 명부터 60만 명까지 늘었다.", "관광객 수가 30만 명에서 60만 명으로 늘었다.", "관광객 수가 30만 명까지 60만 명으로 늘었다.", "관광객 수가 30만 명에서 60만 명을 늘었다."], "answer": 1,
+    { "id": "tk-t2w3-04", "type": "choice", "skillTag": "topik2-writing-53", "points": 2, "prompt": "관광객 수가 30만 명에서 60만 명으로 변했다. 이 변화를 알맞게 나타낸 문장을 고르십시오.", "promptEn": "Which sentence is written correctly?",
+      "options": ["관광객 수가 60만 명에서 30만 명으로 줄었다.", "관광객 수가 30만 명에서 60만 명으로 늘었다.", "관광객 수가 30만 명까지 60만 명으로 늘었다.", "관광객 수가 30만 명에서 60만 명을 늘었다."], "answer": 1,
       "explain": "A change in amount is A에서 B(으)로: 30만 명에서 60만 명으로 늘었다." },
     { "id": "tk-t2w3-05", "type": "essay", "kind": "q53", "skillTag": "topik2-writing-53", "points": 30, "limits": [200, 300],
       "prompt": "다음을 참고하여 '온라인 장보기 이용 변화'에 대한 글을 200~300자로 쓰십시오. 단, 글의 제목은 쓰지 마십시오.", "promptEn": "Write 200–300 characters describing the data. No title, no opinion. (Practice data, not real statistics.)",

@@ -331,7 +331,7 @@
               },
               {
                 "who": "여",
-                "text": "비행기 표는 샀어요?"
+                "text": "비행기표는 샀어요?"
               },
               {
                 "who": "남",
@@ -341,12 +341,12 @@
           },
           "options": [
             "남자는 혼자 제주도에 갈 겁니다.",
-            "남자는 비행기 표를 이미 샀습니다.",
+            "남자는 비행기표를 이미 샀습니다.",
             "남자는 형과 함께 제주도에 갈 겁니다.",
             "여자도 제주도에 갑니다."
           ],
           "answer": 2,
-          "explain": "형도 같이 가기로 했어요: his brother is coming too. He buys tickets this evening."
+          "explain": "His older brother has decided to join him. He plans to buy their tickets this evening."
         },
         {
           "id": "tk-m1b-l13",
@@ -514,7 +514,7 @@
           "skillTag": "topik1-reading-blank",
           "points": 2,
           "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.",
-          "passage": "길이 많이 막힙니다. 그래서 (   )을 탔습니다.",
+          "passage": "어제는 길이 많이 막혔습니다. 그래서 가까운 역으로 가서 (   )로 갈아탔습니다.",
           "options": [
             "지하철",
             "자동차",
@@ -522,7 +522,7 @@
             "버스"
           ],
           "answer": 0,
-          "explain": "Roads are jammed, so you take the subway, which avoids traffic."
+          "explain": "Heavy traffic leads the writer to a station (역) to switch to the subway (지하철)."
         },
         {
           "id": "tk-m1b-r05",
@@ -530,15 +530,15 @@
           "skillTag": "topik1-reading-blank",
           "points": 3,
           "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.",
-          "passage": "날씨가 (   ) 창문을 열었습니다.",
+          "passage": "방 안에서 땀이 났습니다. 너무 (   ) 창문을 열었습니다.",
           "options": [
             "추워서",
             "더워서",
-            "흐려서",
-            "비가 와서"
+            "어두워서",
+            "조용해서"
           ],
           "answer": 1,
-          "explain": "You open the window because it is hot: 더워서."
+          "explain": "Sweating indoors gives the reason for opening the window: it was too hot (더워서)."
         },
         {
           "id": "tk-m1b-r06",
@@ -599,7 +599,7 @@
           "options": [
             "버스는 부산에서 서울로 갑니다.",
             "버스는 오전에 출발합니다.",
-            "부산에 오후에 도착합니다.",
+            "오후에 부산에 도착합니다.",
             "버스표는 이만 삼천 원입니다."
           ],
           "answer": 0,
@@ -744,7 +744,7 @@
             "그래서",
             "그러면",
             "그런데",
-            "그리고"
+            "예를 들어"
           ],
           "answer": 2,
           "explain": "Only a hundred books at first, but now over a thousand: a contrast, 그런데."
@@ -755,7 +755,7 @@
           "skillTag": "topik1-reading-long",
           "points": 3,
           "prompt": "이 글의 내용과 같은 것을 고르십시오.",
-          "passage": "우리 아파트에는 작은 도서관이 있습니다. 주민들이 읽은 책을 가져와서 만든 도서관입니다. 처음에는 책이 백 권밖에 없었습니다. 그런데 지금은 천 권이 넘습니다. 주말에는 아이들과 함께 책을 읽는 부모들도 많습니다. 저도 다 읽은 책을 도서관에 가져다 놓을 생각입니다.",
+          "passage": "우리 아파트에는 작은 도서관이 있습니다. 주민들이 읽은 책을 가져와서 만든 도서관입니다. 처음에는 책이 백 권밖에 없었습니다. (   ) 지금은 천 권이 넘습니다. 주말에는 아이들과 함께 책을 읽는 부모들도 많습니다. 저도 다 읽은 책을 도서관에 가져다 놓을 생각입니다.",
           "options": [
             "도서관의 책은 주민들이 가져왔습니다.",
             "도서관에는 지금 백 권이 있습니다.",
@@ -798,12 +798,12 @@
           },
           "options": [
             "왕웨이 씨는 다음 주 월요일에 결혼합니다.",
-            "왕웨이 씨는 화요일에 시험을 볼 수 있습니다.",
+            "왕웨이 씨는 화요일에 시간이 있습니다.",
             "다음 주 수요일에 시험이 있습니다.",
             "왕웨이 씨는 월요일 수업에 갈 겁니다."
           ],
           "answer": 1,
-          "explain": "화요일이나 수요일에는 괜찮습니다: Tuesday works. The wedding is his younger sibling's, and the test is on Monday."
+          "explain": "The student says Tuesday or Wednesday works. The teacher has yet to confirm a new test date. The wedding is the younger sibling’s."
         }
       ]
     }

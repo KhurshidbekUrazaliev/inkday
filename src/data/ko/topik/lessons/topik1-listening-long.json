@@ -1,9 +1,9 @@
 {
   "teach": {
-    "tests": "The last TOPIK I listening questions (Q25–30) pair two questions with one recording: an announcement or a longer conversation. One question asks why someone is speaking or why something happened; the other asks which statement matches.",
+    "tests": "In released papers 91, 96 and 102, Q25–30 form three pairs. Q25 asks why the speaker is speaking, Q27 asks what the speakers are discussing and Q29 asks the reason for an action. The second question in each pair checks a detail from the same recording.",
     "method": [
       "Read both questions and all eight options before the recording.",
-      "For 'why is she saying this', listen for the request at the end: -아/어 주시기 바랍니다, -아/어 주십시오.",
+      "For a purpose question, listen for an invitation, request or announcement. For a topic question, look for the idea the speakers keep returning to.",
       "For a reason, listen for -아/어서, -기 때문에, -(으)려고.",
       "Tick details in the content options while you listen; do not wait until the end."
     ],

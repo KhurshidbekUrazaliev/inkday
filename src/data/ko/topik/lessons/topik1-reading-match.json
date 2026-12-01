@@ -4,7 +4,7 @@
     "method": [
       "Read the text once for the story: who, when, what.",
       "Take the options one at a time and find the sentence each one is about.",
-      "Look for the paraphrase: 처음에는 한국 음식이 매웠습니다 becomes 처음에는 한국 음식을 먹기 힘들었습니다.",
+      "Look for equivalent wording. 대회에 나갑니다 and 대회에 참가합니다 can both mean taking part in a competition.",
       "Reject anything the text does not say, even if it sounds likely."
     ],
     "traps": [
@@ -21,14 +21,14 @@
       "item": {
         "id": "tk-t1rm-ex", "type": "choice", "prompt": "다음의 내용과 같은 것을 고르십시오.", "promptEn": "Choose the statement that matches the text.",
         "passage": "저는 고양이를 키웁니다. 고양이 이름은 나비입니다. 나비는 낮에는 자고 밤에 놉니다.",
-        "options": ["저는 강아지를 키웁니다.", "나비는 낮에 많이 잡니다.", "나비는 밤에 잡니다.", "고양이 이름은 저와 같습니다."], "answer": 1,
+        "options": ["저는 강아지를 키웁니다.", "나비는 낮에 잠을 잡니다.", "나비는 밤에 잡니다.", "고양이 이름은 제 이름과 같습니다."], "answer": 1,
         "explain": "낮에는 자고 means it sleeps during the day: ② says the same."
       },
       "walkthrough": [
         "The story: I have a cat called 나비 that sleeps by day and plays at night.",
         "① 강아지 (puppy): wrong animal. ③ sleeps at night: the text says it plays at night.",
         "④ the cat's name is my name: never said.",
-        "② sleeps a lot during the day: the same as 낮에는 잡니다."
+        "② says that 나비 sleeps during the day, which the passage states directly."
       ]
     }
   },
@@ -39,12 +39,12 @@
       "explain": "산에 올라가면 기분이 좋습니다 is the same as ③. This weekend it will rain and the writer stays home, and they climb with a friend, not alone.", "vocab": [{ "ko": "등산", "en": "hiking" }, { "ko": "올라가다", "en": "to go up" }] },
     { "id": "tk-t1rm-02", "type": "choice", "skillTag": "topik1-reading-match", "points": 3, "prompt": "다음의 내용과 같은 것을 고르십시오.", "promptEn": "Choose the statement that matches the text.",
       "passage": "우리 집 근처에 새 빵집이 생겼습니다. 빵이 맛있고 값도 쌉니다. 그래서 아침마다 사람들이 많습니다.",
-      "options": ["아침에 빵집에 손님이 많습니다.", "빵집은 오래되었습니다.", "빵 값이 비쌉니다.", "빵집은 우리 집에서 멉니다."], "answer": 0,
+      "options": ["아침에 빵집에 손님이 많습니다.", "빵집은 오래되었습니다.", "빵값이 비쌉니다.", "빵집은 우리 집에서 멉니다."], "answer": 0,
       "explain": "아침마다 사람들이 많습니다: there are many customers every morning. The shop is new (새), cheap (쌉니다) and near (근처).", "vocab": [{ "ko": "생기다", "en": "to open, appear" }, { "ko": "근처", "en": "nearby" }, { "ko": "값", "en": "price" }] },
     { "id": "tk-t1rm-03", "type": "choice", "skillTag": "topik1-reading-match", "points": 3, "prompt": "다음의 내용과 같은 것을 고르십시오.", "promptEn": "Choose the statement that matches the text.",
-      "passage": "저는 한국에 온 지 일 년이 되었습니다. 처음에는 한국 음식이 매웠습니다. 지금은 김치찌개를 제일 좋아합니다.",
+      "passage": "저는 한국에 온 지 일 년이 되었습니다. 처음에는 한국 음식이 너무 매워서 먹기 힘들었습니다. 지금은 김치찌개를 제일 좋아합니다.",
       "options": ["저는 한국에 온 지 이 년이 되었습니다.", "저는 지금 매운 음식을 못 먹습니다.", "저는 김치찌개를 싫어합니다.", "처음에는 한국 음식을 먹기 힘들었습니다."], "answer": 3,
-      "explain": "처음에는 한국 음식이 매웠습니다 (spicy at first) is paraphrased as 먹기 힘들었습니다 (hard to eat). Now the writer's favourite is kimchi stew.", "vocab": [{ "ko": "-(으)ㄴ 지 일 년이 되다", "en": "it has been a year since" }, { "ko": "맵다", "en": "spicy" }] },
+      "explain": "The writer explicitly says the food was once too spicy to eat comfortably. Now the writer's favourite is kimchi stew.", "vocab": [{ "ko": "-(으)ㄴ 지 일 년이 되다", "en": "it has been a year since" }, { "ko": "맵다", "en": "spicy" }] },
     { "id": "tk-t1rm-04", "type": "choice", "skillTag": "topik1-reading-match", "points": 3, "prompt": "다음의 내용과 같은 것을 고르십시오.", "promptEn": "Choose the statement that matches the text.",
       "passage": "제 동생은 고등학생입니다. 동생은 학교가 끝나면 태권도를 배웁니다. 다음 달에 태권도 대회에 나갑니다.",
       "options": ["동생은 대학생입니다.", "동생은 다음 달에 대회에 참가합니다.", "동생은 학교에 가기 전에 태권도를 배웁니다.", "동생은 대회에서 상을 받았습니다."], "answer": 1,

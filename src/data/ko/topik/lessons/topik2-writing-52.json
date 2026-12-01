@@ -1,14 +1,14 @@
 {
   "teach": {
-    "tests": "Q52 is a short explanatory paragraph with two blanks. It is written in the plain -다 style, so your answers must be too. Each blank is one clause that completes the argument; the words around it (그러나, 따라서, 오히려, -면) tell you exactly what kind of idea is missing.",
+    "tests": "Q52 asks you to fill two gaps in a short explanation. Read the complete sentence around each gap. A sentence-final answer follows the text's plain written style. A gap in mid-sentence can require a connective that links to the printed words that follow.",
     "method": [
       "Find the paragraph's point: what is it explaining or arguing?",
       "Read the connector or ending around each blank: 그러나 needs a contrast, 따라서 a conclusion, -면 a result, 오히려 the opposite of what people expect.",
-      "Write the idea in the -다 style, using some of the paragraph's own key words so the answer fits.",
-      "Check the ending: no -요, no -습니다."
+      "Use the surrounding ideas to choose the missing content, then read your words as part of the complete sentence.",
+      "Check the end of the gap. Use a plain ending for a complete statement or a linking form if the sentence continues."
     ],
     "traps": [
-      "Answering in -요 or -습니다 (the most common lost point).",
+      "A polite sentence ending can break the register of a plain explanation. A full stop in a mid-sentence gap can also leave the printed ending disconnected.",
       "A true statement that does not follow from the connector.",
       "Repeating the sentence before the blank instead of moving the argument forward."
     ],

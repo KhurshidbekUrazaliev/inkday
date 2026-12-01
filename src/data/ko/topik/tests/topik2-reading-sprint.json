@@ -48,7 +48,7 @@
           },
           "options": [
             "보온병",
-            "즉석 식품",
+            "즉석식품",
             "정수기",
             "전기 주전자"
           ],
@@ -90,7 +90,7 @@
             "나이가 많을수록 수면 시간이 길다."
           ],
           "answer": 2,
-          "explain": "Teens sleep 9 hours, the longest bar. 30s and 40s are equal, and sleep falls with age."
+          "explain": "At 9 hours, teenagers have the highest weekend average. The other groups average 8, 7 and 7 hours respectively."
         },
         {
           "id": "tk-spr-05",
@@ -162,7 +162,7 @@
           "skillTag": "topik2-reading-insert",
           "points": 2,
           "prompt": "주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오.",
-          "given": "이런 이유로 최근에는 종이책 대신 전자책을 읽는 사람이 늘고 있다.",
+          "given": "이 두 가지 장점 덕분에 최근에는 종이책 대신 전자책을 읽는 사람이 늘고 있다.",
           "passage": "전자책은 여러 권의 책을 기기 하나에 담을 수 있다. ( ㉠ ) 그래서 무거운 책을 들고 다닐 필요가 없다. ( ㉡ ) 또한 글자 크기를 조절할 수 있어 눈이 편하다. ( ㉢ ) 하지만 종이책의 냄새와 종이를 넘기는 느낌을 좋아하는 사람들도 여전히 많다. ( ㉣ )",
           "options": [
             "㉠",
@@ -171,7 +171,7 @@
             "㉣"
           ],
           "answer": 2,
-          "explain": "이런 이유로 needs the reasons before it: both advantages are listed by ㉢, and 하지만 then turns to paper books."
+          "explain": "이 두 가지 장점 refers to portability and adjustable text. Both have been introduced at ㉢, just before 하지만 shifts the focus to paper books."
         },
         {
           "id": "tk-spr-10",

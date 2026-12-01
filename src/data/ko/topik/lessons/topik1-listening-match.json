@@ -60,7 +60,7 @@
       "options": ["남자는 가게에서 가방을 샀습니다.", "남자는 인터넷에서 가방을 싸게 샀습니다.", "여자는 벌써 같은 가방이 있습니다.", "남자는 여자에게 가방을 선물할 겁니다."], "answer": 1,
       "explain": "He bought it online because it was cheaper than in a shop. He will send her the website, not the bag.", "vocab": [{ "ko": "싸다", "en": "cheap" }, { "ko": "주소", "en": "address" }] },
     { "id": "tk-t1lm-08", "type": "choice", "skillTag": "topik1-listening-match", "points": 3, "prompt": "다음을 듣고 대화 내용과 같은 것을 고르십시오.", "promptEn": "Listen and choose the statement that matches the dialogue.",
-      "audio": { "script": [{ "who": "남", "text": "지난 주말에 이사했다면서요? 새 집은 어때요?" }, { "who": "여", "text": "전에 살던 집보다 조금 작지만 지하철역이 가까워서 좋아요." }, { "who": "남", "text": "집들이는 언제 해요?" }, { "who": "여", "text": "짐 정리가 끝나면 다음 달에 할 거예요." }] },
+      "audio": { "script": [{ "who": "남", "text": "지난 주말에 이사했다면서요? 새 집은 어때요?" }, { "who": "여", "text": "전에 살던 집보다 조금 작지만 지하철역이 가까워서 좋아요." }, { "who": "남", "text": "집들이는 언제 해요?" }, { "who": "여", "text": "이삿짐을 다 풀고 나서 다음 달에 할 거예요." }] },
       "options": ["여자는 다음 주에 이사할 겁니다.", "새 집은 전에 살던 집보다 큽니다.", "새 집은 지하철역에서 가깝습니다.", "여자는 이번 주에 집들이를 합니다."], "answer": 2,
       "explain": "지하철역이 가까워서 좋아요: the station is close. The new place is a little smaller, and the party is next month.", "vocab": [{ "ko": "이사하다", "en": "to move house" }, { "ko": "짐 정리", "en": "unpacking" }] }
   ]

@@ -40,7 +40,7 @@
       "passage": "친구가 도와준 (   ) 일을 일찍 끝낼 수 있었다.", "options": ["탓에", "덕분에", "대신에", "김에"], "answer": 1,
       "explain": "Help that led to a good result: 덕분에 (thanks to). 탓에 is for bad results.", "vocab": [{ "ko": "끝내다", "en": "to finish" }] },
     { "id": "tk-t2rg-03", "type": "choice", "skillTag": "topik2-reading-grammar", "points": 2, "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the best expression for the blank.",
-      "passage": "비가 많이 (   ) 경기는 예정대로 진행되었다.", "options": ["오느라고", "오고 나서", "오도록", "왔는데도"], "answer": 3,
+      "passage": "모두 경기가 취소될 줄 알았지만 비가 많이 (   ) 경기는 예정대로 진행되었다.", "options": ["오느라고", "올 테니까", "오도록", "왔는데도"], "answer": 3,
       "explain": "Despite the rain, the match went ahead: -는데도 (even though), in the past to match the sentence.", "vocab": [{ "ko": "예정대로", "en": "as planned" }, { "ko": "진행되다", "en": "to go ahead" }] },
     { "id": "tk-t2rg-04", "type": "choice", "skillTag": "topik2-reading-grammar", "points": 2, "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the best expression for the blank.",
       "passage": "다음 주에 발표가 있어서 요즘 자료를 (   ) 정신이 없다.", "options": ["준비하느라고", "준비하더라도", "준비할수록", "준비하자마자"], "answer": 0,

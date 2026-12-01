@@ -20,13 +20,13 @@
       "item": {
         "id": "tk-t1ri-ex", "type": "choice", "prompt": "다음을 읽고 중심 생각을 고르십시오.", "promptEn": "Choose the writer's main thought.",
         "passage": "저는 매일 아침 일찍 일어나서 운동을 합니다. 운동을 하면 하루 종일 힘이 납니다. 그래서 바빠도 아침 운동은 꼭 합니다.",
-        "options": ["아침 운동을 계속하고 싶습니다.", "저는 늦게 일어납니다.", "운동은 저녁에 하는 게 좋습니다.", "바쁘면 운동을 쉬어야 합니다."], "answer": 0,
-        "explain": "The last sentence says the writer always exercises in the morning, even when busy: they want to keep it up."
+        "options": ["바빠도 아침 운동을 빼놓지 않습니다.", "저는 늦게 일어납니다.", "운동은 저녁에 하는 게 좋습니다.", "바쁘면 운동을 쉬어야 합니다."], "answer": 0,
+        "explain": "The writer makes time for morning exercise even on busy days. 빼놓지 않습니다 means they do not skip it."
       },
       "walkthrough": [
         "Situation: morning exercise gives energy all day.",
         "Last sentence: 바빠도 아침 운동은 꼭 합니다, I always do it even when busy.",
-        "① restates this as wanting to keep doing it. ② and ③ contradict the text; ④ is the opposite of 바빠도."
+        "① restates the writer's habit. ② says they get up late, ③ recommends evening exercise and ④ says to skip exercise on busy days."
       ]
     }
   },
