@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { topikStates, visitTopik } from './topik-states.js';
+import { uzbekStates, visitUzbek } from './uzbek-states.js';
 
 const courses = await Promise.all(['ko', 'ar'].map(async lang => {
   const day = JSON.parse(await readFile(new URL(`../src/data/${lang}/day01.json`, import.meta.url)));
@@ -16,7 +17,7 @@ const courseStates = [
 
 export const expectedStates = [
   'landing', 'ar-landing', 'welcome', 'welcome-error',
-  ...courseStates, ...courseStates.map(state => `ar-${state}`), ...topikStates, 'profile-edit', 'progress-restore', '404',
+  ...courseStates, ...courseStates.map(state => `ar-${state}`), ...topikStates, 'profile-edit', 'progress-restore', '404', ...uzbekStates,
 ];
 
 function typingTarget(button) {
@@ -227,4 +228,5 @@ export async function visitStates(page, baseURL, { theme, mobile }, scan) {
   await open('a11y-missing-page', '.not-found', 404);
   assert.match(await page.getByRole('heading', { level: 1 }).innerText(), /doesn’t exist/);
   await scan('404');
+  await visitUzbek(page, open, scan);
 }
