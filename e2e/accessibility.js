@@ -5,6 +5,7 @@ import { chromium, devices } from 'playwright';
 import { servePages } from './pages-server.js';
 import { expectedStates, visitStates } from './lesson-states.js';
 import { renderedFonts } from './rendered-fonts.js';
+import { checkSitemap } from './sitemap.js';
 
 const require = createRequire(import.meta.url);
 const reports = new URL('results/', import.meta.url);
@@ -125,6 +126,8 @@ await mkdir(reports, { recursive: true });
 const server = await servePages();
 let browser;
 try {
+  summary.sitemapPairs = await checkSitemap();
+  console.log(`Verified ${summary.sitemapPairs} English–Uzbek sitemap pairs.`);
   browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : {});
   // Run two contexts at a time so a hosted runner has headroom for contrast checks.
   for (const profile of Object.keys(profiles)) {
