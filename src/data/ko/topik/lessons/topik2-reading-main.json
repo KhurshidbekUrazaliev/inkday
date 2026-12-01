@@ -52,7 +52,7 @@
       "options": ["여행은 유명한 곳 위주로 해야 한다.", "여행지에서 사진을 많이 찍어야 한다.", "한곳에 머물며 그 지역의 생활을 경험하는 여행도 가치가 있다.", "시장은 관광지보다 싸다."], "answer": 2,
       "explain": "After 하지만 the writer argues that staying in one place and living like a local is worthwhile.", "vocab": [{ "ko": "머물다", "en": "to stay" }, { "ko": "발견하다", "en": "to discover" }] },
     { "id": "tk-t2ri-06", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
-      "passage": "요즘 많은 사람들이 바쁘다는 이유로 가족과 함께 식사하는 시간이 줄었다. 그러나 함께 밥을 먹는 시간은 단순히 배를 채우는 시간이 아니다. 하루 동안 있었던 일을 나누며 서로를 이해하게 되는 소중한 시간이다. 일주일에 한 번이라도 가족이 함께 식사하는 시간을 만들 필요가 있다.",
+      "passage": "요즘은 바쁜 생활 때문에 가족과 함께 식사하는 시간이 줄었다. 그러나 함께 밥을 먹는 시간은 단순히 배를 채우는 시간이 아니다. 하루 동안 있었던 일을 나누며 서로를 이해하게 되는 소중한 시간이다. 일주일에 한 번이라도 가족이 함께 식사하는 시간을 만들 필요가 있다.",
       "options": ["가족이 함께 식사하는 시간을 만들 필요가 있다.", "바쁠 때는 혼자 먹는 것이 편하다.", "식사는 빨리 하는 것이 좋다.", "가족과 매일 대화해야 한다."], "answer": 0,
       "explain": "The last sentence states the claim. ④ goes further than the text (매일).", "vocab": [{ "ko": "배를 채우다", "en": "to fill one's stomach" }, { "ko": "소중하다", "en": "precious" }] }
   ]

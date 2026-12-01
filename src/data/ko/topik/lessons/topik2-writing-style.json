@@ -1,6 +1,6 @@
 {
   "teach": {
-    "tests": "TOPIK II writing Q52–54 must be written in the plain written style that ends in -다, the style of newspapers and essays. Answers in -요 or -습니다 lose points even when the content is good, and spoken words such as 근데 or 되게 sound wrong in a written answer. Q51 is the exception: it completes a notice or message, so it follows that text's style.",
+    "tests": "Use plain written Korean for the extended Q53 and Q54 responses. A Q52 completion follows the explanatory prose around the gap and may end in a connective if the sentence continues. Q51 follows the register appropriate to the recipient of the message.",
     "method": [
       "Verbs in the present take -ㄴ다 / -는다: 가요 → 간다, 먹어요 → 먹는다.",
       "Adjectives and 이다 take only -다: 좋아요 → 좋다, 학생이에요 → 학생이다, 효과적이에요 → 효과적이다.",
@@ -10,7 +10,7 @@
     "traps": [
       "Dictionary forms are not the written style for verbs: 줄어들다 is wrong in a sentence; write 줄어든다.",
       "Adjectives never take -는다: 효과적인다 and 좋는다 do not exist.",
-      "Mixing styles in one answer: keep every sentence in -다."
+      "Keep the register consistent in a written response. In a Q52 gap, first check whether you are supplying the end of the sentence."
     ],
     "phrases": [
       { "ko": "간다 · 먹는다", "en": "goes · eats (verbs, present)" }, { "ko": "좋다 · 많다", "en": "is good · is many (adjectives)" },
@@ -37,7 +37,7 @@
       "explain": "줄어들다 is a verb, so the present written form adds -ㄴ다: 줄어든다. The dictionary form is not a sentence ending." },
     { "id": "tk-t2ws-02", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
       "passage": "이 방법이 더 효과적이에요.", "options": ["이 방법이 더 효과적입니다.", "이 방법이 더 효과적인다.", "이 방법이 더 효과적이다.", "이 방법이 더 효과적이야."], "answer": 2,
-      "explain": "효과적이에요 is noun + 이다, so it becomes 효과적이다. -인다 does not exist." },
+      "explain": "효과적이에요 is noun + 이다, so it becomes 효과적이다. Adding the verb ending -ㄴ다 to the copula here would produce the incorrect 효과적인다." },
     { "id": "tk-t2ws-03", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
       "passage": "작년보다 가격이 많이 올랐어요.", "options": ["작년보다 가격이 많이 오른다.", "작년보다 가격이 많이 올랐습니다.", "작년보다 가격이 많이 올라.", "작년보다 가격이 많이 올랐다."], "answer": 3,
       "explain": "Keep the past tense and end in -다: 올랐다." },

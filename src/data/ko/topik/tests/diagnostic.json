@@ -77,7 +77,7 @@
           },
           "options": [
             "시험은 여덟 시 반에 시작합니다.",
-            "남자는 시험 시간을 압니다.",
+            "시험은 오후에 시작합니다.",
             "시험은 오늘입니다.",
             "여덟 시 반까지 교실에 가야 합니다."
           ],
@@ -187,7 +187,7 @@
           "prompt": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
           "passage": "저는 커피를 마십니다. 친구는 주스를 마십니다.",
           "options": [
-            "음식",
+            "옷",
             "음료",
             "과일",
             "식당"
@@ -202,7 +202,7 @@
           "skillTag": "topik1-reading-blank",
           "points": 2,
           "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.",
-          "passage": "저는 매일 아침 일곱 시에 (   ).",
+          "passage": "저는 매일 아침 일곱 시에 알람 소리를 듣고 자리에서 (   ). 그러고 나서 옷을 입고 학교에 갑니다.",
           "options": [
             "잡니다",
             "일어납니다",
@@ -210,7 +210,7 @@
             "만납니다"
           ],
           "answer": 1,
-          "explain": "Seven in the morning, every day: you get up."
+          "explain": "The alarm wakes the speaker, who gets out of bed. The time alone would allow several actions."
         },
         {
           "id": "tk-dg-r3",
