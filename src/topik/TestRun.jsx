@@ -306,7 +306,7 @@ export default function TestRun() {
         <ol className="review-list" role="list">
           {tasks.map((t) => (
             <li key={t.id}>
-              <ItemView item={t} number={t.no} mode="score" writing={writing[t.id] ?? {}} onWriting={(v) => setWriting((w) => ({ ...w, [t.id]: v }))} />
+              <ItemView item={t} number={t.no} mode="score" headingLevel={2} writing={writing[t.id] ?? {}} onWriting={(v) => setWriting((w) => ({ ...w, [t.id]: v }))} />
             </li>
           ))}
         </ol>
@@ -335,7 +335,7 @@ export default function TestRun() {
       <header className="exam__bar">
         <div className="wrap exam__inner">
           <span className="exam__title">
-            <b>{meta.title}</b>
+            <h1 className="exam__h1">{meta.title}</h1>
             <span className="muted">{SKILL[skill]} · section {section + 1} of {test.sections.length}</span>
           </span>
           <span className="exam__time num" data-low={left <= 300} role="timer" aria-label={`Time left in this section: ${clock(left)}`}>{clock(left)}</span>
@@ -381,6 +381,7 @@ export default function TestRun() {
           item={item}
           number={item.no ?? offset + index + 1}
           mode="exam"
+          headingLevel={2}
           answer={answers[item.id]}
           onAnswer={(i) => setAnswers((a) => ({ ...a, [item.id]: i }))}
           plays={plays[item.audio?.clip ?? item.id] ?? 0}

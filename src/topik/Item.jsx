@@ -142,7 +142,8 @@ export function Explain({ item, answer, example = false }) {
  * One TOPIK question. `mode`: 'practice' shows the answer as soon as one is chosen; 'exam' records
  * the choice silently; 'review' shows the result. Writing items render the writing task instead.
  */
-export function ItemView({ item, number, mode = 'practice', answer, onAnswer, plays, onPlay, playLimit, writing, onWriting, children }) {
+export function ItemView({ item, number, mode = 'practice', answer, onAnswer, plays, onPlay, playLimit, writing, onWriting, children, headingLevel = 3 }) {
+  const Heading = `h${headingLevel}`;
   const example = mode === 'example';
   if (example) mode = 'review';
   const revealed = mode === 'review' || (mode === 'practice' && answer != null);
@@ -155,10 +156,10 @@ export function ItemView({ item, number, mode = 'practice', answer, onAnswer, pl
       <header className="item__head">
         {number != null && <span className="item__num num" aria-hidden="true">{number}</span>}
         <div>
-          <h3 className="item__prompt" id={`q-${item.id}`} lang="ko">
+          <Heading className="item__prompt" id={`q-${item.id}`} lang="ko">
             {number != null && <span className="visually-hidden">Question {number}. </span>}
             {item.prompt}
-          </h3>
+          </Heading>
           {item.promptEn && <p className="item__prompt-en muted">{item.promptEn}</p>}
         </div>
         {mode !== 'practice' && item.points && <span className="item__points muted">{item.points} pts</span>}

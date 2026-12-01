@@ -1967,3 +1967,37 @@
 .notice__body {
   white-space: pre-line;
 }
+
+/* Score rows: label on the left, the choice on the right, on every width. */
+label.selfscore__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+@media (max-width: 520px) {
+  .wongoji {
+    padding: var(--s-2);
+  }
+  .wongoji__row {
+    min-width: 300px;
+    margin-right: 36px;
+  }
+  .wongoji__mark {
+    right: -34px;
+  }
+}
+.exam__h1 {
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: var(--fs-16);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.table-scroll:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.choices--visual {
+  max-width: 760px;
+}

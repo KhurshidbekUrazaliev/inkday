@@ -94,7 +94,7 @@ export default function Guide() {
 
       <section className="tsection" id="schedule" aria-labelledby="schedule-title">
         <h2 className="h2" id="schedule-title">2027 test dates in Korea</h2>
-        <div className="table-scroll">
+        <div className="table-scroll" tabIndex={0} role="region" aria-label="2027 test dates (scrolls sideways)">
           <table className="ttable">
             <caption className="visually-hidden">TOPIK 2027 schedule in Korea</caption>
             <thead><tr><th scope="col">Test</th><th scope="col">Korea registration</th><th scope="col">Test date</th><th scope="col">Results</th></tr></thead>
@@ -144,7 +144,7 @@ export default function Guide() {
 
       <section className="tsection" id="materials" aria-labelledby="materials-title">
         <h2 className="h2" id="materials-title">Which materials are real</h2>
-        <div className="table-scroll">
+        <div className="table-scroll" tabIndex={0} role="region" aria-label="Which materials are real (scrolls sideways)">
           <table className="ttable">
             <caption className="visually-hidden">How to read practice material labels</caption>
             <thead><tr><th scope="col">Material</th><th scope="col">Where</th><th scope="col">What it is</th></tr></thead>

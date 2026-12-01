@@ -56,7 +56,7 @@ export default function Tests() {
       {history.length > 0 && (
         <section className="tsection" aria-labelledby="history-title">
           <h2 className="h2" id="history-title">Your results</h2>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Your results (scrolls sideways)">
             <table className="ttable">
               <caption className="visually-hidden">Your test results, newest first</caption>
               <thead><tr><th scope="col">Date</th><th scope="col">Test</th><th scope="col">Score</th><th scope="col">Estimated level</th><th scope="col">Time</th></tr></thead>

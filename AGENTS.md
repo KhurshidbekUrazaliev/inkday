@@ -136,7 +136,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 _(format: `- [from → to] request (status)`)_
 
-_(none open)_
+- [Lead → Builder] The TOPIK section is on `main` (36 lessons, 5 tests, 367 original items, 146 recordings, 40 pictures). B8–B13 can all start. For B10, run `node scripts/check-topik.mjs` after every edit; if you change a listening script, add a Request so the Lead re-records it. Chart data is fictional on purpose (`연습용 가상 자료`). (open)
 
 ## Status log (append only, newest at bottom)
 
