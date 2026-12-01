@@ -16,7 +16,7 @@ const courseStates = [
 
 export const expectedStates = [
   'landing', 'ar-landing', 'welcome', 'welcome-error',
-  ...courseStates, ...courseStates.map(state => `ar-${state}`), ...topikStates, 'profile-edit', '404',
+  ...courseStates, ...courseStates.map(state => `ar-${state}`), ...topikStates, 'profile-edit', 'progress-restore', '404',
 ];
 
 function typingTarget(button) {
@@ -208,6 +208,21 @@ export async function visitStates(page, baseURL, { theme, mobile }, scan) {
   assert.ok(await page.getByRole('radio', { name: /Arabic/ }).isChecked());
   await page.getByRole('banner').getByRole('button', { name: /Arabic/, pressed: true }).waitFor();
   await scan('profile-edit');
+
+  // The confirmation shown before a backup file replaces this browser's progress.
+  await open('ar/progress#backup', '#backup');
+  const backup = {
+    kind: 'inkday-backup', version: 1, exportedAt: '2026-12-01T12:00:00.000Z',
+    profile: { name: 'Ari', course: 'ar', goal: 20 },
+    progress: { version: 2, words: {}, days: {}, activity: [], daily: {} },
+    topik: { lessons: {}, tests: [], notebook: {}, plan: null },
+  };
+  await page.locator('#backup input[type="file"]').setInputFiles({
+    name: 'inkday-backup-2026-12-01.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(backup)),
+  });
+  await page.getByRole('heading', { name: 'Restore this backup?' }).waitFor();
+  assert.match(await page.locator('.backup__summary').innerText(), /Ari, learning Arabic/);
+  await scan('progress-restore');
 
   await open('a11y-missing-page', '.not-found', 404);
   assert.match(await page.getByRole('heading', { level: 1 }).innerText(), /doesn’t exist/);

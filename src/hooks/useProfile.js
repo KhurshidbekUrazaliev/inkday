@@ -42,6 +42,16 @@ export const profileStore = {
     emit();
     return next;
   },
+  /** Restore a whole profile from a backup. Returns false if the browser would not store it. */
+  replace(profile) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(profile));
+    } catch {
+      return false;
+    }
+    emit();
+    return true;
+  },
   setCourse(course) {
     const p = profileStore.get();
     if (p && p.course !== course) profileStore.save({ course });

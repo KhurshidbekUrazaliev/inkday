@@ -141,15 +141,36 @@ export function loadProgress(storage = browserStorage()) {
 }
 
 // Explicit snapshot replacement for callers importing or restoring progress.
+// Returns false when the browser would not store it (private mode, full storage).
 export function saveProgress(progress, storage = browserStorage()) {
   try {
-    if (!storage) return;
+    if (!storage) return false;
     const view = readProgress(storage);
     if (view.sequence || storage.getItem(CHECKPOINT_KEY)) {
       const op = operationWriter()({ kind: 'replace', progress }, new Date(), view.sequence);
       storage.setItem(op.key, JSON.stringify(op.value));
     } else storage.setItem(PROGRESS_KEY, JSON.stringify(progress));
-  } catch { /* The caller can still use the supplied snapshot in memory. */ }
+    return true;
+  } catch {
+    return false; /* The caller can still use the supplied snapshot in memory. */
+  }
+}
+
+/**
+ * A progress snapshot from outside the app (a backup file), reduced to entries the app can use.
+ * Returns null when it is not a version 2 snapshot at all.
+ */
+export function normalizeProgress(value) {
+  if (!isRecord(value) || value.version !== 2) return null;
+  const entries = (record) => (isRecord(record) ? Object.entries(record) : []);
+  const words = {};
+  for (const [id, word] of entries(value.words)) if (id.length <= 80 && validWord(word)) words[id] = word;
+  const days = {};
+  for (const [id, day] of entries(value.days)) if (id.length <= 80 && validDay(day)) days[id] = day;
+  const daily = {};
+  for (const [date, count] of entries(value.daily)) if (isDayKey(date) && isCount(count)) daily[date] = count;
+  const activity = Array.isArray(value.activity) ? [...new Set(value.activity.filter(isDayKey))].sort() : [];
+  return { version: 2, words, days, activity, daily };
 }
 
 export const localDateKey = (d = new Date()) =>

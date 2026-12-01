@@ -22,12 +22,14 @@ function read() {
 
 function write(next) {
   cached = next;
+  let saved = true;
   try {
     localStorage.setItem(KEY, JSON.stringify(next));
   } catch {
-    /* Private mode or full storage: keep it for this visit. */
+    saved = false; /* Private mode or full storage: keep it for this visit. */
   }
   listeners.forEach((l) => l());
+  return saved;
 }
 
 const get = () => (cached === undefined ? (cached = read()) : cached);
@@ -70,6 +72,10 @@ export const topikStore = {
     const s = get();
     const { [itemId]: _gone, ...notebook } = s.notebook;
     write({ ...s, notebook });
+  },
+  /** Replace the whole record with one from a backup. Returns false if the browser would not store it. */
+  replace(data) {
+    return write({ ...EMPTY, ...data });
   },
   setPlan(plan) {
     const s = get();

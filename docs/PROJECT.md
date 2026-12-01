@@ -116,6 +116,8 @@ schedule(state, correct, now) -> { box, dueAt, seen, correctCount } // boxes 1-5
                                                   // correct before dueAt keeps box and dueAt; miss -> box 1
 getDueWords(progress, allWords, now) -> word[]
 loadProgress() / saveProgress(p)                  // imports existing v1/v2 data, with per-grade writes and periodic checkpoints
+createBackup({ profile, progress, topik }) / parseBackup(text)   // src/lib/backup.js: the backup file (kind "inkday-backup", version 1);
+                                                  // parseBackup keeps only valid entries and returns { ok, backup } or { ok, error }
 getStreak(progress, now) -> { current, best, practicedToday }
 speak(text, { rate })                             // recorded clip public/audio/<id>.mp3, else best ko-KR device voice
 warm(text)                                        // preload a clip (hover, next card)
@@ -156,6 +158,7 @@ See `docs/DESIGN-CRITIQUE.md`: it explains why v1 looked like a template and wha
 | 2026-11-27 | One data file per day + one shared lesson UI instead of per-day components |
 | 2026-11-27 | Move off Create React App (deprecated) to Vite; pre-render every route |
 | 2026-11-27 | Progress kept in localStorage; no paid/permission state on the client |
+| 2026-12-01 | Progress backup is a JSON file made and read in the browser (Progress page, sign-in screen, footer link). Restoring replaces this browser's profile, word progress and TOPIK record after a confirmation; word progress goes through the journal's replace operation so other open tabs stay consistent. iPhone and iPad use the share sheet because their web apps cannot download files |
 | 2026-11-27 | Plain CSS + tokens instead of Tailwind (fewer deps, design needs custom motion styles) |
 | 2026-11-27 | Days 16-50 drafted so the course is complete; marked draft until checked |
 | 2026-11-27 | No background video. Motion, the WebGL hero and the illustrations carry the visual weight |

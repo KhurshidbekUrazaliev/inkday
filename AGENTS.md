@@ -128,6 +128,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | 2026-12-01 | TOPIK section in the Korean course (owner's request). All items are original in the official formats; official and commercial materials are linked, never copied |
 | 2026-12-01 | Writing is self-scored with the published rubric plus an automatic checker for length, register and Q53 opinions. AI essay scoring would need a server and a key, which a static site must not ship |
 | 2026-12-01 | Mock tests are shorter than the real exam; results are scaled to the official maximum and the level is shown as an estimate |
+| 2026-12-01 | Progress backup and restore as a file (owner's request): profile, both courses and the TOPIK record. Nothing is uploaded. Format in `src/lib/backup.js`; restore asks before it replaces anything |
 
 ## Open questions for the owner
 
@@ -190,3 +191,4 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 04:45 UTC | Builder | B9 | Fixed polite-ending feedback across missing sentence separators and wrapped opening brackets with their text at the right margin. Added 21 regression cases, including noun headings, quoted speech and closing punctuation. All 151 unit and component tests passed.
 - 2026-12-01 04:58 UTC | Builder | B10 | Reopened the content review for the 49 L15 practice questions, four worked examples and five shared recordings.
 - 2026-12-01 05:03 UTC | Builder | B10 | Completed the L15 review of 49 practice items, four worked examples and five shared recordings. Corrected Korean wording, keyed choices and passages that exposed earlier answers. Re-recorded the pilot and village-bus dialogues. Findings and audio checks are in `docs/TOPIK-REVIEW.md`.
+- 2026-12-01 | Lead | backup | Added progress backup and restore: "Back up your progress" on the Progress page, "Restore from a backup file" on the sign-in screen for a new install, and a footer link. Covered by `src/lib/__tests__/backup.test.js`, `src/components/__tests__/Backup.test.jsx` and a new `progress-restore` accessibility state (452 scans clean). The Builder's e2e file gained that one state.

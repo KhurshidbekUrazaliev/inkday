@@ -1,6 +1,8 @@
 import { useEffect, useId, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight } from '../components/Icons.jsx';
+import { Backup } from '../components/Backup.jsx';
+import { TLink } from '../components/Motion.jsx';
 import { COURSES, COURSE_LIST } from '../data/index.js';
 import { BRAND } from '../data/brand.js';
 import { GOALS, profileStore, useProfile } from '../hooks/useProfile.js';
@@ -103,6 +105,16 @@ export default function Welcome() {
         </button>
         <p className="muted signin__note">No password and no email. Your profile and progress are saved on this device only.</p>
       </form>
+      {profile ? (
+        <p className="signin__restore">
+          <TLink className="link" to={`${course.path('/progress')}#backup`}>Back up or restore your progress</TLink>
+        </p>
+      ) : (
+        <div className="signin__restore">
+          <p className="muted">Moving from another phone or browser? Restore the backup file you downloaded there.</p>
+          <Backup restoreOnly headingLevel={2} onRestored={(backup) => navigate(COURSES[backup.profile?.course ?? courseId].path('/'))} />
+        </div>
+      )}
     </div>
   );
 

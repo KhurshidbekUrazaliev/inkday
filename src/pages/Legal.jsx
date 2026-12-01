@@ -5,9 +5,11 @@ export function Privacy() {
     <article className="prose-page wrap">
       <div className="prose">
         <h1 className="display">Privacy</h1>
-        <p>Last updated 28 November 2026.</p>
+        <p>Last updated 1 December 2026.</p>
         <h2>What is stored</h2>
-        <p>Your profile (the name you enter, the language you are learning and your daily goal), your practice progress (which words you answered, when they are due for review, your streak), your light or dark theme choice and whether practice sound effects are on. All of it is saved in your browser’s local storage on your device. They are never sent to us or anyone else.</p>
+        <p>Your profile (the name you enter, the language you are learning and your daily goal), your practice progress (which words you answered, when they are due for review, your streak), your TOPIK practice (lesson scores, mock test answers and results, including anything you write, and the review notebook), your light or dark theme choice and whether practice sound effects are on. All of it is saved in your browser’s local storage on your device. They are never sent to us or anyone else.</p>
+        <h2>Backup files</h2>
+        <p>If you download a backup, the file holds your profile, your practice progress and your TOPIK practice. It is made on your device and saved wherever you choose; it is not sent to us. Anyone with the file can read what is in it, so keep it as you would any personal file. Restoring a backup reads the file on your device and replaces what is saved in that browser.</p>
         <h2>No accounts, no tracking</h2>
         <p>Signing in only saves a name on your own device: there is no account, password or email. The site has no analytics, no advertising and no tracking cookies.</p>
         <h2>Third parties</h2>

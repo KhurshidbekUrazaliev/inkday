@@ -29,7 +29,10 @@ export function Footer() {
           <span>
             Developed by Khurshidbek · <a href="mailto:ummahfaris@gmail.com">ummahfaris@gmail.com</a>
           </span>
-          <span>No account needed. Your profile and progress stay on this device.</span>
+          <span>
+            No account needed. Your profile and progress stay on this device.{' '}
+            <TLink to={`${course.path('/progress')}#backup`}>Back up your progress</TLink>
+          </span>
         </div>
       </div>
     </footer>

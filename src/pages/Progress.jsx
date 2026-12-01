@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import { TLink } from '../components/Motion.jsx';
 import { ArrowRight } from '../components/Icons.jsx';
+import { Backup } from '../components/Backup.jsx';
 import { pad } from '../data/index.js';
 import { useCourse } from '../hooks/useCourse.js';
 import { useProgress } from '../hooks/useProgress.js';
@@ -108,6 +109,18 @@ export default function Progress() {
             );
           })}
         </ol>
+      </section>
+
+      <section className="card panel" id="backup" aria-labelledby="backup-title">
+        <div className="tile__head">
+          <h2 className="h3" id="backup-title">Back up your progress</h2>
+          <span className="muted">Both courses and TOPIK</span>
+        </div>
+        <p className="backup__intro">
+          Your progress is saved in this browser only. Download a backup file to keep a copy, or to move to another phone or browser and
+          restore it there. The file holds your profile, the words you have practised and your TOPIK results, and it is never uploaded.
+        </p>
+        <Backup />
       </section>
     </div>
   );
