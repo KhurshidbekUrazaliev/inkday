@@ -7,8 +7,8 @@
     },
     "II-PBT": {
       "levels": "3–6-darajalar",
-      "for": "Oʻrta va yuqori daraja",
-      "sessions": "1-sessiya: tinglab tushunish va yozish (110 daqiqa). Tanaffus. 2-sessiya: oʻqib tushunish (70 daqiqa)."
+      "for": "Oʻrta va yuqori darajadagilar uchun",
+      "sessions": "1-qismda tinglab tushunish va yozish uchun 110 daqiqa beriladi. Tanaffusdan keyin 2-qismda oʻqib tushunish uchun 70 daqiqa beriladi."
     },
     "I-IBT": {
       "levels": "1–2-darajalar",
@@ -16,46 +16,47 @@
     },
     "II-IBT": {
       "levels": "3–6-darajalar",
-      "for": "Oʻrta va yuqori daraja"
+      "for": "Oʻrta va yuqori darajadagilar uchun"
     },
     "Speaking": {
       "levels": "1–6-darajalar",
-      "for": "Barcha darajalar, alohida imtihon"
+      "for": "Barcha darajalar uchun alohida imtihon",
+      "name": "TOPIK Speaking (gapirish)"
     }
   },
   "facts": [
-    "Tinglab va oʻqib tushunish boʻlimlaridagi barcha savollar toʻrt variantli test. Yozish boʻlimida ikkita gapni toʻldirish topshirigʻi (51–52-savollar), 200–300 belgilik diagramma tavsifi (53-savol) va 600–700 belgilik insho (54-savol) bor.",
+    "Tinglab tushunish va oʻqib tushunish boʻlimlaridagi har bir savolda toʻrtta variantdan birini tanlaysiz. Yozish boʻlimida ikkita gap toʻldirish topshirigʻi (51–52-savollar), 200–300 belgili diagramma tavsifi (53-savol) va 600–700 belgili insho (54-savol) bor.",
     "Darajangiz umumiy ball asosida belgilanadi. Har bir boʻlim uchun alohida minimal ball yoʻq.",
-    "Qogʻozdagi va kompyuterdagi imtihon ballari turli shkalada hisoblanadi. 230 ball qogʻozda 6-daraja, kompyuterda esa atigi 3-daraja, shuning uchun turli formatlardagi ballarni hech qachon solishtirmang.",
-    "Natijalar eʼlon qilingan kundan boshlab ikki yil amal qiladi. Sertifikatlar topik.go.kr saytidan chop etiladi.",
-    "Kompyuterdagi imtihon (IBT) 2025-yil fevralida oʻzgardi: savollar kamaydi va daraja chegaralari yangilandi. Eski blog maqolalarida hali ham eski chegaralar koʻrsatilgan.",
-    "NIIED rasmiy oʻtgan yillar savollari sifatida 12 ta qogʻozdagi imtihonni eʼlon qilgan. Kompyuterdagi imtihon savollari eʼlon qilinmagan."
+    "Qogʻozda va kompyuterda topshiriladigan imtihonlar turli shkalalarda baholanadi. Masalan, 230 ball qogʻozdagi imtihonda 6-darajaga, kompyuterdagi imtihonda esa 3-darajaga toʻgʻri keladi. Shu sababli ikki formatdagi ballarni bevosita solishtirmang.",
+    "Natijalar eʼlon qilingan kundan boshlab ikki yil amal qiladi. Sertifikatni topik.go.kr saytidan chop etishingiz mumkin.",
+    "2025-yil fevralida kompyuterda topshiriladigan imtihon (IBT) oʻzgardi. Savollar soni kamaydi va har bir daraja uchun zarur ball yangilandi. Avval yozilgan blog maqolalarida eski ball chegaralari uchraydi.",
+    "NIIED oʻtgan yillarda qogʻozda oʻtkazilgan 12 ta imtihon savollarini rasman eʼlon qilgan. Kompyuterda oʻtkazilgan imtihonlarning savollari eʼlon qilinmagan."
   ],
   "writingRubric": {
-    "note": "Ballar taqsimoti NIIEDga tayangan bir nechta tayyorlov saytlarida keltirilgan; mezonlar rasmiy yozish qoʻllanmasida tushuntirilgan.",
+    "note": "Ballar taqsimotini NIIED maʼlumotlariga tayangan bir nechta tayyorlov sayti keltirgan. Baholash mezonlari rasmiy yozish qoʻllanmasida tushuntirilgan.",
     "q53": {
       "parts": [
         {
-          "name": "Mazmun va topshiriq"
+          "name": "Mazmun va topshiriqning bajarilishi"
         },
         {
           "name": "Tuzilish"
         },
         {
-          "name": "Til ishlatilishi"
+          "name": "Tildan foydalanish"
         }
       ]
     },
     "q54": {
       "parts": [
         {
-          "name": "Mazmun va topshiriq"
+          "name": "Mazmun va topshiriqning bajarilishi"
         },
         {
           "name": "Tuzilish"
         },
         {
-          "name": "Til ishlatilishi"
+          "name": "Tildan foydalanish"
         }
       ]
     }
@@ -63,86 +64,86 @@
   "pastPapers": [
     "35-imtihon",
     "36-imtihon",
-    "37-imtihon (2014)",
-    "41-imtihon (2015)",
-    "47-imtihon (2016)",
-    "52-imtihon (2017)",
-    "60-imtihon (2018)",
-    "64-imtihon (2019)",
-    "83-imtihon (2022)",
-    "91-imtihon (2023)",
-    "96-imtihon (2024)",
-    "102-imtihon (2025)"
+    "37-imtihon (2014-yil)",
+    "41-imtihon (2015-yil)",
+    "47-imtihon (2016-yil)",
+    "52-imtihon (2017-yil)",
+    "60-imtihon (2018-yil)",
+    "64-imtihon (2019-yil)",
+    "83-imtihon (2022-yil)",
+    "91-imtihon (2023-yil)",
+    "96-imtihon (2024-yil)",
+    "102-imtihon (2025-yil)"
   ],
   "schedule": {
-    "note": "Koreyadagi sanalar Taʼlim vazirligi va NIIEDning 2026-yil 29-sentabrdagi rejasidan olingan. Xorijdagi sanalar, roʻyxatdan oʻtish va toʻlovlarni mahalliy tashkilotchilar belgilaydi. Toʻlashdan oldin topik.go.kr saytida tekshiring.",
+    "note": "Koreyadagi imtihon sanalari Taʼlim vazirligi va NIIEDning 2026-yil 29-sentabrdagi rejasidan olingan. Boshqa mamlakatlarda sanalar, roʻyxatdan oʻtish tartibi va toʻlovlarni mahalliy tashkilotchilar belgilaydi. Toʻlashdan oldin maʼlumotni topik.go.kr saytida tekshiring.",
     "sittings": {
       "pbt-110": {
-        "register": "8–14-dekabr, 2026",
-        "results": "4-fevral, 2027",
+        "register": "8–14-dekabr, 2026-yil",
+        "results": "4-fevral, 2027-yil",
         "note": "Faqat Koreyada"
       },
       "ibt-17": {
-        "register": "15–21-dekabr, 2026",
-        "results": "12-mart, 2027",
+        "register": "15–21-dekabr, 2026-yil",
+        "results": "12-mart, 2027-yil",
         "note": "Faqat Koreyada"
       },
       "ibt-18": {
-        "register": "12–18-yanvar, 2027",
-        "results": "9-aprel, 2027"
+        "register": "12–18-yanvar, 2027-yil",
+        "results": "9-aprel, 2027-yil"
       },
       "spk-13": {
-        "register": "12–18-yanvar, 2027",
-        "results": "12-aprel, 2027"
+        "register": "12–18-yanvar, 2027-yil",
+        "results": "12-aprel, 2027-yil"
       },
       "pbt-111": {
-        "register": "26-yanvar – 1-fevral, 2027",
-        "results": "31-may, 2027"
+        "register": "26-yanvar – 1-fevral, 2027-yil",
+        "results": "31-may, 2027-yil"
       },
       "pbt-112": {
-        "register": "9–15-mart, 2027",
-        "results": "24-iyun, 2027"
+        "register": "9–15-mart, 2027-yil",
+        "results": "24-iyun, 2027-yil"
       },
       "ibt-19": {
-        "register": "6–12-aprel, 2027",
-        "results": "2-iyul, 2027"
+        "register": "6–12-aprel, 2027-yil",
+        "results": "2-iyul, 2027-yil"
       },
       "spk-14": {
-        "register": "6–12-aprel, 2027",
-        "results": "5-iyul, 2027"
+        "register": "6–12-aprel, 2027-yil",
+        "results": "5-iyul, 2027-yil"
       },
       "pbt-113": {
-        "register": "20–26-aprel, 2027",
-        "results": "12-avgust, 2027"
+        "register": "20–26-aprel, 2027-yil",
+        "results": "12-avgust, 2027-yil"
       },
       "ibt-20": {
-        "register": "6–12-iyul, 2027",
-        "results": "17-sentabr, 2027"
+        "register": "6–12-iyul, 2027-yil",
+        "results": "17-sentabr, 2027-yil"
       },
       "pbt-114": {
-        "register": "3–9-avgust, 2027",
-        "results": "9-dekabr, 2027"
+        "register": "3–9-avgust, 2027-yil",
+        "results": "9-dekabr, 2027-yil"
       },
       "ibt-21": {
-        "register": "17–23-avgust, 2027",
-        "results": "12-noyabr, 2027"
+        "register": "17–23-avgust, 2027-yil",
+        "results": "12-noyabr, 2027-yil"
       },
       "spk-15": {
-        "register": "17–23-avgust, 2027",
-        "results": "15-noyabr, 2027"
+        "register": "17–23-avgust, 2027-yil",
+        "results": "15-noyabr, 2027-yil"
       },
       "pbt-115": {
-        "register": "31-avgust – 6-sentabr, 2027",
-        "results": "23-dekabr, 2027"
+        "register": "31-avgust – 6-sentabr, 2027-yil",
+        "results": "23-dekabr, 2027-yil"
       },
       "ibt-22": {
-        "register": "21–27-sentabr, 2027",
-        "results": "17-dekabr, 2027"
+        "register": "21–27-sentabr, 2027-yil",
+        "results": "17-dekabr, 2027-yil"
       }
     }
   },
   "fees": {
-    "note": "Koreyadagi toʻlovlar (2026-yil narxlari). Xorijda toʻlovlar mahalliy belgilanadi, masalan 2026-yilda Vashington hududida 40 va 55 AQSh dollari, Buyuk Britaniyada 55 va 65 funt sterling.",
+    "note": "Jadvalda Koreya uchun 2026-yilgi toʻlovlar berilgan. Xorijda narxlar joyiga qarab belgilanadi. Masalan, 2026-yilda Vashington hududida toʻlovlar 40 va 55 AQSH dollarini, Buyuk Britaniyada esa 55 va 65 funt sterlingni tashkil etgan.",
     "korea": [
       {
         "test": "TOPIK I, qogʻozda"
@@ -157,54 +158,54 @@
         "test": "TOPIK II, kompyuterda"
       },
       {
-        "test": "TOPIK Speaking"
+        "test": "TOPIK Speaking (gapirish)"
       }
     ]
   },
   "registration": [
-    "Koreyada: topik.go.kr saytida hisob oching, imtihon va darajani tanlang, imtihon joyini belgilang, surat yuklang va toʻlovni amalga oshiring. Joylar tez tugaydi, shuning uchun roʻyxatdan oʻtish ochilganda onlayn boʻling.",
-    "Koreyadan tashqarida: mamlakatingizdagi Koreya elchixonasi, konsulligi yoki Koreya taʼlim markaziga murojaat qiling. Sanalar, toʻlovlar va hujjatlar mamlakatga qarab farq qiladi, har bir imtihon ham hamma joyda oʻtkazilmaydi.",
-    "Imtihon markazingiz soʻragan shaxsni tasdiqlovchi hujjatni olib keling. NIIED rejasi haqidagi xabarlarga koʻra, 2027-yilda Koreyada faqat asl pasport yoki chet el fuqarosining roʻyxat kartasi qabul qilinadi."
+    "Koreyada topik.go.kr saytida hisob oching, imtihon va darajani tanlang, imtihon joyini belgilang, suratingizni yuklang va toʻlovni amalga oshiring. Joylar tez toʻladi, shuning uchun roʻyxatdan oʻtish boshlanishi bilan saytga kiring.",
+    "Koreyadan tashqarida mamlakatingizdagi Koreya elchixonasi, konsulligi yoki Koreya taʼlim markaziga murojaat qiling. Sanalar, toʻlovlar va talab qilinadigan hujjatlar mamlakatga qarab farq qiladi. Ayrim mamlakatlarda imtihon barcha belgilangan sanalarda oʻtkazilmaydi.",
+    "Imtihon markazi talab qiladigan shaxsni tasdiqlovchi hujjatni olib keling. NIIED rejasi haqidagi xabarlarga koʻra, 2027-yilda Koreyada faqat pasportning yoki chet el fuqarosining roʻyxatga olish kartasining asl nusxasi qabul qilinadi."
   ],
   "uses": [
     "Koreya universitetlariga kirish va ularni bitirish talablari",
     "Koreyada va koreys kompaniyalarida ishga joylashish",
-    "Baʼzi viza va yashash uchun ball tizimlari",
+    "Ayrim vizalar va yashash uchun ruxsat berishda qoʻllanadigan ball tizimlari",
     "Global Korea Scholarship (GKS) stipendiyasi tanlovi",
     "Xorijdagi universitetlarda koreys tili yoʻnalishi talablari"
   ],
   "related": [
     {
-      "text": "TOPIK I darajasidan pastdagi oʻrganuvchilar uchun 40 savollik bepul diagnostika (20 ta tinglab, 20 ta oʻqib tushunish). Uning bali rasmiy kuchga ega emas."
+      "text": "Hali TOPIK I darajasiga yetmaganlar uchun darajani aniqlash testi bepul. Undagi 40 ta savolning 20 tasi tinglab tushunishga, 20 tasi oʻqib tushunishga oid. Bu testda olingan ball rasmiy kuchga ega emas."
     },
     {
-      "text": "Boshqa imtihon: uni Ish ruxsatnomasi tizimi (EPS) uchun HRD Korea oʻtkazadi. 50 daqiqada 40 ta savol (20 ta oʻqib, 20 ta tinglab tushunish), 100 ballik shkalada baholanadi. U TOPIK I yoki II oʻrnida hisoblanmaydi."
+      "text": "EPS-TOPIK imtihonini Koreyada ishlashga ruxsat berish tizimi uchun HRD Korea oʻtkazadi. 50 daqiqada 40 ta savolga javob beriladi. Ulardan 20 tasi oʻqib tushunishga, 20 tasi tinglab tushunishga oid. Eng yuqori ball 100. Bu natija TOPIK I yoki TOPIK II oʻrniga oʻtmaydi."
     },
     {
-      "name": "2029-yildan islohot",
-      "text": "2026-yil 29-sentabrda Taʼlim vazirligi va NIIED islohotni eʼlon qildi: kompyuterda yaratilgan savollar, baholashda yordam va uydan topshiriladigan imtihon. Islohot 2028-yilda sinovdan oʻtkaziladi va 2029-yildan qoʻllanadi. 2027-yilda hech narsa oʻzgarmaydi."
+      "name": "2029-yildan joriy etiladigan islohot",
+      "text": "2026-yil 29-sentabrda Taʼlim vazirligi va NIIED islohot rejasini eʼlon qildi. Rejada savollarni kompyuter yordamida yaratish, javoblarni baholashda yordam beradigan vositalar va imtihonni uydan topshirish imkoniyati koʻzda tutilgan. Islohotni 2028-yilda sinab koʻrish va 2029-yildan joriy etish rejalashtirilgan. 2027-yildagi tartib oʻzgarmaydi."
     }
   ],
   "legitimate": [
     {
-      "kind": "Rasmiy oʻtgan yil savollari",
-      "where": "topik.go.kr dagi oʻtgan yillar arxivi",
-      "verdict": "Haqiqiy, eʼlon qilingan TOPIK imtihoni. Oʻzingizni oʻlchash uchun foydalaning."
+      "kind": "Oʻtgan yillar savollari (rasmiy)",
+      "where": "topik.go.kr saytidagi oʻtgan yillar savollari arxivi",
+      "verdict": "Avval oʻtkazilgan TOPIK imtihonining rasman eʼlon qilingan savollari. Tayyorligingizni tekshirish uchun ularni yechib koʻring."
     },
     {
       "kind": "Rasmiy namunaviy savol",
       "where": "TOPIK IBT qoʻllanmalari",
-      "verdict": "Kompyuter interfeysi uchun rasmiy mashq, oʻtgan haqiqiy imtihon emas."
+      "verdict": "Kompyuterda topshiriladigan imtihon interfeysiga oʻrganish uchun tayyorlangan rasmiy mashq. U oʻtgan yillar savollariga kirmaydi."
     },
     {
-      "kind": "Original sinov testi",
+      "kind": "Mustaqil tuzilgan sinov testi",
       "where": "Practice TOPIK, tayyorlov kitoblari, shu ilova",
-      "verdict": "TOPIK formatida yangidan yozilgan mashq. Koʻp mashq qilish uchun foydali, lekin haqiqiy imtihon emas."
+      "verdict": "Mashqlar TOPIK formatida yangidan tuzilgan. Koʻproq savol yechib mashq qilishingiz mumkin. Ular haqiqiy imtihonda berilmagan."
     },
     {
-      "kind": "«Sizib chiqqan» yangi savollar",
+      "kind": "Yaqindagi imtihondan «sizib chiqqan» deb tarqatilayotgan savollar",
       "where": "Ijtimoiy tarmoqlar",
-      "verdict": "Foydalanmang. NIIED savollarni tarqatish va koʻpaytirishni taqiqlaydi hamda firibgarlik haqida ogohlantiradi."
+      "verdict": "Ulardan foydalanmang. NIIED imtihon savollarini oshkor qilish va nusxalashni taqiqlaydi, shuningdek, firibgarlikdan ogohlantiradi."
     }
   ]
 }

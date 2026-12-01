@@ -15,7 +15,7 @@
       "term": "외식",
       "romanization": "oesik",
       "english": "dining out",
-      "uzbek": "tashqarida ovqatlanish"
+      "uzbek": "uydan tashqarida ovqatlanish"
     },
     {
       "id": "day01-02",
@@ -43,7 +43,7 @@
       "term": "후식",
       "romanization": "husik",
       "english": "dessert",
-      "uzbek": "shirinlik (desert)"
+      "uzbek": "shirinlik, desert"
     },
     {
       "id": "day01-06",
