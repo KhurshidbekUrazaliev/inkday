@@ -18,27 +18,29 @@ function Notice({ notice }) {
           {notice.lines.map((line, i) => {
             const [term, ...rest] = line.split(':');
             return rest.length ? (
-              <div key={i}><dt>{term.trim()}</dt><dd>{rest.join(':').trim()}</dd></div>
+              <div key={i}><dt>{term.trim()}</dt><dd><Rich text={rest.join(':').trim()} /></dd></div>
             ) : (
-              <div key={i} className="notice__plain"><dd>{line}</dd></div>
+              <div key={i} className="notice__plain"><dd><Rich text={line} /></dd></div>
             );
           })}
         </dl>
       )}
-      {notice.body && <p className="notice__body">{notice.body}</p>}
+      {notice.body && <p className="notice__body"><Rich text={notice.body} /></p>}
       {notice.footer && <p className="notice__footer">{notice.footer}</p>}
     </div>
   );
 }
 
-/** Text with the blank "(   )" and gap markers ㉠–㉣ drawn as visible slots. */
+/** Text with the blank "(   )", gap markers ㉠–㉣, sentence tags (가)–(라) and __underlined__ parts. */
 function Rich({ text }) {
-  const parts = text.split(/(\(\s*\)|㉠|㉡|㉢|㉣|\(가\)|\(나\)|\(다\)|\(라\))/);
+  const parts = text.split(/(\(\s*\)|\(\s*[㉠㉡㉢㉣]\s*\)|㉠|㉡|㉢|㉣|\(가\)|\(나\)|\(다\)|\(라\)|__[^_]+__)/);
   return parts.map((p, i) =>
     /^\(\s*\)$/.test(p) ? <span key={i} className="blank" aria-label="blank">(&emsp;&emsp;)</span>
-      : /^[㉠㉡㉢㉣]$/.test(p) ? <span key={i} className="gap">{p}</span>
-        : /^\([가나다라]\)$/.test(p) ? <b key={i} className="tag">{p}</b>
-          : p,
+      : /^\(\s*[㉠㉡㉢㉣]\s*\)$/.test(p) ? <span key={i} className="blank blank--gap">( {p.replace(/[()\s]/g, '')} )</span>
+        : /^[㉠㉡㉢㉣]$/.test(p) ? <span key={i} className="gap">{p}</span>
+          : /^\([가나다라]\)$/.test(p) ? <b key={i} className="tag">{p}</b>
+            : /^__[^_]+__$/.test(p) ? <u key={i} className="under">{p.slice(2, -2)}</u>
+              : p,
   );
 }
 
@@ -56,13 +58,16 @@ export function Script({ script }) {
 }
 
 function Passage({ item }) {
-  if (item.notice) return <Notice notice={item.notice} />;
-  if (item.chart && item.type !== 'chart-choice') return <Chart spec={item.chart} />;
-  if (!item.passage) return null;
   return (
-    <div className={`passage passage--${item.passageKind ?? 'text'}`} lang="ko">
-      {item.passage.split('\n').map((p, i) => <p key={i}><Rich text={p} /></p>)}
-    </div>
+    <>
+      {item.notice && <Notice notice={item.notice} />}
+      {item.chart && item.type !== 'chart-choice' && <Chart spec={item.chart} />}
+      {item.passage && (
+        <div className={`passage passage--${item.passageKind ?? 'text'}`} lang="ko">
+          {item.passage.split('\n').map((p, i) => <p key={i}><Rich text={p} /></p>)}
+        </div>
+      )}
+    </>
   );
 }
 

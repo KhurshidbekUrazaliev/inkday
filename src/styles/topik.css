@@ -1956,3 +1956,14 @@
 .tsection[id] {
   scroll-margin-top: calc(var(--bar-h) + var(--s-5));
 }
+.blank--gap {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.under {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.notice__body {
+  white-space: pre-line;
+}

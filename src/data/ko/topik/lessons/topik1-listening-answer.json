@@ -1,0 +1,67 @@
+{
+  "teach": {
+    "tests": "The first listening questions (Q1–4) play one short question. You choose the answer that fits it. Two kinds come up: yes or no questions (있어요?, 좋아해요?) and questions with a question word (뭐, 어디, 언제, 누구, 어떻게, 몇).",
+    "method": [
+      "Before the audio, glance at the options: if they start with 네 and 아니요, expect a yes or no question.",
+      "For yes or no: 네 must keep the same verb (있어요 → 네, 있어요), 아니요 must deny it (아니요, 없어요 or 안 ...).",
+      "For a question word, the answer must give that kind of information: 언제 a time, 어디 a place, 어떻게 a way.",
+      "Ignore options that only repeat a word from the question."
+    ],
+    "traps": [
+      "네 with the opposite verb: 네, 없어요 answers 있어요? the wrong way.",
+      "Answers that repeat the noun from the question but say nothing about it (네, 가방이에요 for 가방이 있어요?).",
+      "Mixing question words: 어떻게 (how) answered with a time."
+    ],
+    "phrases": [
+      { "ko": "뭐", "en": "what" }, { "ko": "어디", "en": "where" }, { "ko": "언제", "en": "when" }, { "ko": "누구", "en": "who" },
+      { "ko": "어떻게", "en": "how" }, { "ko": "몇", "en": "how many" }, { "ko": "있어요 · 없어요", "en": "there is · there is not" }, { "ko": "안 + verb", "en": "not" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t1la-ex", "type": "choice", "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+        "audio": { "script": [{ "who": "남", "text": "가방이 있어요?" }] },
+        "options": ["네, 가방이 있어요.", "네, 가방이 아니에요.", "아니요, 가방이 좋아요.", "아니요, 가방이 커요."], "answer": 0,
+        "explain": "있어요? is a yes or no question. 네 keeps the verb: 네, 가방이 있어요."
+      },
+      "walkthrough": [
+        "The options start with 네 and 아니요: a yes or no question is coming.",
+        "You hear 가방이 있어요? Do you have a bag?",
+        "네 must be followed by 있어요; 아니요 would need 없어요. Only ① fits."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t1la-01", "type": "choice", "skillTag": "topik1-listening-answer", "points": 4, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "남", "text": "동생이 있어요?" }] },
+      "options": ["네, 동생이 없어요.", "네, 동생이 있어요.", "아니요, 동생이에요.", "아니요, 동생이 많아요."], "answer": 1,
+      "explain": "Yes keeps the verb: 네, 동생이 있어요. 네, 없어요 contradicts itself.", "vocab": [{ "ko": "동생", "en": "younger sibling" }] },
+    { "id": "tk-t1la-02", "type": "choice", "skillTag": "topik1-listening-answer", "points": 4, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "여", "text": "지금 배고파요?" }] },
+      "options": ["네, 배고파요.", "네, 배가 아니에요.", "아니요, 배를 먹어요.", "아니요, 배가 많아요."], "answer": 0,
+      "explain": "배고프다 is to be hungry. 배 also means pear, which is how ③ and ④ try to trick you.", "vocab": [{ "ko": "배고프다", "en": "to be hungry" }] },
+    { "id": "tk-t1la-03", "type": "choice", "skillTag": "topik1-listening-answer", "points": 3, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "남", "text": "이 우산은 누구 거예요?" }] },
+      "options": ["어제 샀어요.", "우산이 커요.", "제 거예요.", "비가 와요."], "answer": 2,
+      "explain": "누구 거예요? asks whose it is. 제 거예요 means it is mine.", "vocab": [{ "ko": "누구 거", "en": "whose (thing)" }, { "ko": "제 거", "en": "mine" }] },
+    { "id": "tk-t1la-04", "type": "choice", "skillTag": "topik1-listening-answer", "points": 3, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "여", "text": "주말에 뭐 했어요?" }] },
+      "options": ["주말이에요.", "친구를 만났어요.", "토요일에 가요.", "재미있어요."], "answer": 1,
+      "explain": "뭐 했어요? asks what you did, in the past. 친구를 만났어요 answers with an action in the past tense.", "vocab": [{ "ko": "주말", "en": "weekend" }, { "ko": "만나다", "en": "to meet" }] },
+    { "id": "tk-t1la-05", "type": "choice", "skillTag": "topik1-listening-answer", "points": 3, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "남", "text": "학교에 어떻게 가요?" }] },
+      "options": ["학교에 가요.", "아홉 시에 가요.", "버스로 가요.", "친구하고 가요."], "answer": 2,
+      "explain": "어떻게 asks how: by what means. 버스로 (by bus) answers it; 아홉 시에 would answer 언제.", "vocab": [{ "ko": "어떻게", "en": "how" }, { "ko": "-(으)로", "en": "by (means)" }] },
+    { "id": "tk-t1la-06", "type": "choice", "skillTag": "topik1-listening-answer", "points": 3, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "여", "text": "언제 한국에 왔어요?" }] },
+      "options": ["비행기로 왔어요.", "혼자 왔어요.", "중국에서 왔어요.", "작년에 왔어요."], "answer": 3,
+      "explain": "언제 asks when, so the answer is a time: 작년에 (last year).", "vocab": [{ "ko": "언제", "en": "when" }, { "ko": "작년", "en": "last year" }] },
+    { "id": "tk-t1la-07", "type": "choice", "skillTag": "topik1-listening-answer", "points": 4, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "남", "text": "커피 좋아해요?" }] },
+      "options": ["네, 커피가 아니에요.", "아니요, 커피를 안 좋아해요.", "네, 커피가 비싸요.", "아니요, 커피를 마셔요."], "answer": 1,
+      "explain": "아니요 has to deny the same verb: 안 좋아해요. ④ says no but then talks about drinking.", "vocab": [{ "ko": "좋아하다", "en": "to like" }, { "ko": "안", "en": "not" }] },
+    { "id": "tk-t1la-08", "type": "choice", "skillTag": "topik1-listening-answer", "points": 3, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "promptEn": "Listen and choose the right answer.",
+      "audio": { "script": [{ "who": "여", "text": "사과가 몇 개 있어요?" }] },
+      "options": ["시장에 있어요.", "맛있어요.", "세 개 있어요.", "사과예요."], "answer": 2,
+      "explain": "몇 개 asks how many, so answer with a number and the counter: 세 개.", "vocab": [{ "ko": "몇 개", "en": "how many (things)" }] }
+  ]
+}

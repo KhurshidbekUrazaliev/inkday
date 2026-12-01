@@ -1,0 +1,59 @@
+{
+  "teach": {
+    "tests": "Q22–24 play a short conversation and ask for the woman's main thought (여자의 중심 생각). The man often suggests something; the woman gives her view, usually as advice or a judgement, and often in her last line.",
+    "method": [
+      "Note who the question is about: 여자의 중심 생각 means only the woman's view counts.",
+      "Listen for her endings that carry an opinion: -는 게 좋겠어요, -아야 해요, -다고 생각해요, -는 것보다 ... 나아요.",
+      "Choose the option that states her general view, not one example she gives."
+    ],
+    "traps": [
+      "The man's idea presented as the answer.",
+      "An option that is true in the conversation but is a detail, not her opinion.",
+      "An option that goes further than she does (always, never)."
+    ],
+    "phrases": [
+      { "ko": "-는 게 좋겠어요", "en": "it would be better to" }, { "ko": "-아/어야 해요", "en": "you must, should" },
+      { "ko": "-다고 생각해요", "en": "I think that" }, { "ko": "-는 것보다 ... 나아요", "en": "better than" },
+      { "ko": "미리", "en": "in advance" }, { "ko": "챙겨 먹다", "en": "to make sure to eat" }, { "ko": "정성", "en": "care, sincerity" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t1lh-ex", "type": "choice", "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "promptEn": "Listen and choose the woman's main thought.",
+        "audio": { "script": [{ "who": "남", "text": "날씨가 좋아서 오늘은 걸어서 가려고요." }, { "who": "여", "text": "거기까지 걸어가면 한 시간쯤 걸려요. 약속에 늦을 수도 있으니까 지하철을 타는 게 좋겠어요." }, { "who": "남", "text": "그래요? 그럼 지하철을 타야겠네요." }] },
+        "options": ["걸어가면 건강에 좋습니다.", "늦지 않으려면 지하철을 타는 게 좋습니다.", "날씨가 좋으면 산책을 해야 합니다.", "약속 시간을 바꾸는 게 좋습니다."], "answer": 1,
+        "explain": "Her opinion is in -는 게 좋겠어요: take the subway so as not to be late."
+      },
+      "walkthrough": [
+        "The man wants to walk because the weather is nice: that is his idea.",
+        "The woman: it takes an hour, you might be late, 지하철을 타는 게 좋겠어요.",
+        "② restates her advice. ① and ③ are about the man's plan, ④ is never said."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t1lh-01", "type": "choice", "skillTag": "topik1-listening-thought", "points": 3, "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "promptEn": "Listen and choose the woman's main thought.",
+      "audio": { "script": [{ "who": "남", "text": "이번 휴가에 어디에 갈지 아직 못 정했어요." }, { "who": "여", "text": "휴가철에는 사람이 많으니까 미리 예약해야 돼요. 늦게 예약하면 좋은 숙소가 없어요." }, { "who": "남", "text": "맞아요. 오늘 찾아볼게요." }] },
+      "options": ["휴가 숙소는 미리 예약해야 합니다.", "휴가 때는 집에서 쉬는 게 좋습니다.", "휴가철에는 여행을 가지 않는 게 좋습니다.", "좋은 숙소는 비쌉니다."], "answer": 0,
+      "explain": "미리 예약해야 돼요: book in advance. That is her point; the rest is never said.", "vocab": [{ "ko": "휴가철", "en": "holiday season" }, { "ko": "숙소", "en": "accommodation" }] },
+    { "id": "tk-t1lh-02", "type": "choice", "skillTag": "topik1-listening-thought", "points": 3, "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "promptEn": "Listen and choose the woman's main thought.",
+      "audio": { "script": [{ "who": "여", "text": "민수 씨, 점심 안 먹어요?" }, { "who": "남", "text": "일이 많아서 그냥 안 먹으려고요." }, { "who": "여", "text": "그러면 오후에 더 힘들어요. 바빠도 밥은 꼭 챙겨 먹어야 해요." }] },
+      "options": ["일을 빨리 끝내야 합니다.", "점심은 간단히 먹는 게 좋습니다.", "바빠도 식사는 꼭 해야 합니다.", "오후에 쉬어야 합니다."], "answer": 2,
+      "explain": "바빠도 밥은 꼭 챙겨 먹어야 해요: even when busy, you must eat.", "vocab": [{ "ko": "챙겨 먹다", "en": "to make sure to eat" }] },
+    { "id": "tk-t1lh-03", "type": "choice", "skillTag": "topik1-listening-thought", "points": 3, "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "promptEn": "Listen and choose the woman's main thought.",
+      "audio": { "script": [{ "who": "남", "text": "이 옷 어때요? 세일해서 싸게 샀어요." }, { "who": "여", "text": "예쁘네요. 그런데 저는 세일한다고 필요 없는 물건을 사는 건 안 좋다고 생각해요." }, { "who": "남", "text": "그래도 이건 필요했어요." }] },
+      "options": ["세일할 때 옷을 많이 사야 합니다.", "옷은 비싼 게 좋습니다.", "세일 기간이 너무 짧습니다.", "필요 없는 물건은 싸도 사지 않는 게 좋습니다."], "answer": 3,
+      "explain": "-다고 생각해요 marks her opinion: buying what you don't need just because it's on sale is not good.", "vocab": [{ "ko": "세일하다", "en": "to be on sale" }, { "ko": "필요 없다", "en": "unnecessary" }] },
+    { "id": "tk-t1lh-04", "type": "choice", "skillTag": "topik1-listening-thought", "points": 3, "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "promptEn": "Listen and choose the woman's main thought.",
+      "audio": { "script": [{ "who": "남", "text": "한국어 공부가 너무 어려워요. 단어를 외워도 자꾸 잊어버려요." }, { "who": "여", "text": "처음에는 다 그래요. 한 번에 많이 외우는 것보다 매일 조금씩 복습하는 게 나아요." }] },
+      "options": ["매일 조금씩 복습하는 것이 좋습니다.", "단어를 한 번에 많이 외워야 합니다.", "한국어는 어렵습니다.", "공부할 때 쉬어야 합니다."], "answer": 0,
+      "explain": "-는 것보다 ... 나아요: reviewing a little every day is better than memorising a lot at once.", "vocab": [{ "ko": "외우다", "en": "to memorise" }, { "ko": "복습하다", "en": "to review" }] },
+    { "id": "tk-t1lh-05", "type": "choice", "skillTag": "topik1-listening-thought", "points": 3, "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "promptEn": "Listen and choose the woman's main thought.",
+      "audio": { "script": [{ "who": "여", "text": "내일 친구 결혼식이 있어서 선물을 사려고 해요." }, { "who": "남", "text": "현금으로 주는 게 어때요?" }, { "who": "여", "text": "저는 직접 고른 선물이 더 의미가 있다고 생각해요." }] },
+      "options": ["결혼 선물은 현금이 좋습니다.", "직접 고른 선물이 더 의미가 있습니다.", "결혼식에 꼭 가야 합니다.", "선물은 비싸야 합니다."], "answer": 1,
+      "explain": "The man suggests cash; she thinks a gift you choose yourself means more.", "vocab": [{ "ko": "현금", "en": "cash" }, { "ko": "의미가 있다", "en": "to be meaningful" }] },
+    { "id": "tk-t1lh-06", "type": "choice", "skillTag": "topik1-listening-thought", "points": 3, "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "promptEn": "Listen and choose the woman's main thought.",
+      "audio": { "script": [{ "who": "남", "text": "요즘 잠을 잘 못 자요. 밤에 휴대 전화를 보다가 늦게 자요." }, { "who": "여", "text": "자기 전에는 휴대 전화를 안 보는 게 좋아요. 그 대신 가벼운 책을 읽어 보세요." }] },
+      "options": ["밤에 책을 많이 읽어야 합니다.", "휴대 전화를 새로 사는 게 좋습니다.", "잠을 많이 자면 안 됩니다.", "자기 전에는 휴대 전화를 보지 않는 게 좋습니다."], "answer": 3,
+      "explain": "자기 전에는 휴대 전화를 안 보는 게 좋아요: her main advice. Reading a light book is her suggestion instead, not the main point.", "vocab": [{ "ko": "그 대신", "en": "instead" }, { "ko": "가볍다", "en": "light" }] }
+  ]
+}

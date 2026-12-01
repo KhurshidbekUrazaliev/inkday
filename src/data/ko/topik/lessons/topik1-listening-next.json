@@ -1,0 +1,67 @@
+{
+  "teach": {
+    "tests": "Q5–6 play one line, often a set phrase, and ask what comes next. These are the polite formulas Koreans use every day: thanks, apologies, greetings, phone openings, leaving and arriving home, and before and after a meal.",
+    "method": [
+      "Recognise the situation: is someone thanking, apologising, leaving, eating, meeting for the first time?",
+      "Recall the pair: 감사합니다 → 아니에요 or 별말씀을요; 죄송합니다 → 괜찮습니다; 다녀오겠습니다 → 다녀오세요.",
+      "Reject formulas from a different situation even if they are polite."
+    ],
+    "traps": [
+      "Two farewells: 안녕히 가세요 is said to someone leaving; 안녕히 계세요 by the one who leaves.",
+      "Meal phrases: 잘 먹겠습니다 before eating, 잘 먹었습니다 after.",
+      "First meeting: 처음 뵙겠습니다 is answered with 반갑습니다, not 오래간만이에요."
+    ],
+    "phrases": [
+      { "ko": "고마워요 · 감사합니다", "en": "thank you" }, { "ko": "괜찮아요", "en": "it's fine" }, { "ko": "잘 먹겠습니다", "en": "thank you for the food (before)" },
+      { "ko": "다녀오겠습니다", "en": "I'm off (leaving home)" }, { "ko": "다녀오세요", "en": "see you later (to someone leaving)" },
+      { "ko": "처음 뵙겠습니다", "en": "nice to meet you (first meeting)" }, { "ko": "오래간만이에요", "en": "long time no see" }, { "ko": "별말씀을요", "en": "don't mention it" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t1ln-ex", "type": "choice", "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+        "audio": { "script": [{ "who": "여", "text": "도와주셔서 감사합니다." }] },
+        "options": ["별말씀을요.", "축하합니다.", "잘 먹겠습니다.", "어서 오세요."], "answer": 0,
+        "explain": "Thanks are answered with 별말씀을요 (don't mention it) or 아니에요."
+      },
+      "walkthrough": [
+        "Situation: someone thanks you for your help.",
+        "The usual reply is 아니에요 or 별말씀을요.",
+        "축하합니다 is congratulations, 잘 먹겠습니다 is for meals, 어서 오세요 welcomes someone in."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t1ln-01", "type": "choice", "skillTag": "topik1-listening-next", "points": 4, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "남", "text": "생일 축하해요." }] },
+      "options": ["고마워요.", "괜찮아요.", "미안해요.", "잘 먹겠습니다."], "answer": 0,
+      "explain": "Congratulations are answered with thanks: 고마워요.", "vocab": [{ "ko": "축하하다", "en": "to congratulate" }] },
+    { "id": "tk-t1ln-02", "type": "choice", "skillTag": "topik1-listening-next", "points": 4, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "여", "text": "늦어서 죄송합니다." }] },
+      "options": ["반갑습니다.", "괜찮습니다.", "축하합니다.", "잘 지냈어요."], "answer": 1,
+      "explain": "An apology is answered with 괜찮습니다 (that's all right).", "vocab": [{ "ko": "늦다", "en": "to be late" }, { "ko": "죄송합니다", "en": "I'm sorry (polite)" }] },
+    { "id": "tk-t1ln-03", "type": "choice", "skillTag": "topik1-listening-next", "points": 3, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "남", "text": "여보세요. 거기 김민수 씨 댁이지요?" }] },
+      "options": ["네, 안녕히 가세요.", "네, 처음 뵙겠습니다.", "네, 맞습니다.", "네, 다녀오겠습니다."], "answer": 2,
+      "explain": "On the phone, 거기 ... 댁이지요? checks the number. Confirm with 네, 맞습니다.", "vocab": [{ "ko": "여보세요", "en": "hello (on the phone)" }, { "ko": "댁", "en": "home (honorific)" }] },
+    { "id": "tk-t1ln-04", "type": "choice", "skillTag": "topik1-listening-next", "points": 3, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "여", "text": "맛있게 드세요." }] },
+      "options": ["어서 오세요.", "잘 부탁합니다.", "수고하셨습니다.", "잘 먹겠습니다."], "answer": 3,
+      "explain": "When food is served with 맛있게 드세요, you reply 잘 먹겠습니다 before eating.", "vocab": [{ "ko": "드세요", "en": "please eat (honorific)" }] },
+    { "id": "tk-t1ln-05", "type": "choice", "skillTag": "topik1-listening-next", "points": 3, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "남", "text": "다녀오겠습니다." }] },
+      "options": ["어서 오세요.", "다녀오세요.", "오래간만이에요.", "잘 먹었습니다."], "answer": 1,
+      "explain": "Someone leaving the house says 다녀오겠습니다; the family answers 다녀오세요.", "vocab": [{ "ko": "다녀오다", "en": "to go and come back" }] },
+    { "id": "tk-t1ln-06", "type": "choice", "skillTag": "topik1-listening-next", "points": 4, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "여", "text": "처음 뵙겠습니다. 저는 이수진입니다." }] },
+      "options": ["반갑습니다.", "고맙습니다.", "축하합니다.", "잘 다녀오세요."], "answer": 0,
+      "explain": "A first introduction is answered with 반갑습니다 (glad to meet you), usually followed by your own name.", "vocab": [{ "ko": "반갑다", "en": "glad (to see someone)" }] },
+    { "id": "tk-t1ln-07", "type": "choice", "skillTag": "topik1-listening-next", "points": 3, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "남", "text": "오래간만이에요. 잘 지냈어요?" }] },
+      "options": ["네, 다녀오세요.", "아니요, 괜찮아요.", "네, 잘 지냈어요.", "네, 잘 먹겠습니다."], "answer": 2,
+      "explain": "잘 지냈어요? asks how you have been. 네, 잘 지냈어요 answers it.", "vocab": [{ "ko": "지내다", "en": "to get along, live" }] },
+    { "id": "tk-t1ln-08", "type": "choice", "skillTag": "topik1-listening-next", "points": 3, "prompt": "다음을 듣고 이어지는 말을 고르십시오.", "promptEn": "Listen and choose what comes next.",
+      "audio": { "script": [{ "who": "여", "text": "실례지만 화장실이 어디에 있어요?" }] },
+      "options": ["화장실이에요.", "저쪽에 있어요.", "잘 지내요.", "별말씀을요."], "answer": 1,
+      "explain": "A question with 어디 needs a place: 저쪽에 있어요 (it's over there).", "vocab": [{ "ko": "실례지만", "en": "excuse me, but" }, { "ko": "저쪽", "en": "over there" }] }
+  ]
+}
