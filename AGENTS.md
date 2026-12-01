@@ -55,14 +55,15 @@ Sources (owner's research, 2026-11-30): the TOPIK deep-research guide (pasted in
 | `/topik/resources` | Directory of official and outside resources with honest labels | yes |
 | `/topik/wongoji` | 원고지 (manuscript paper) practice tool | yes |
 
-**Data** in `src/data/ko/topik/`:
+**Data** in `src/data/ko/topik/` (`node scripts/check-topik.mjs` validates all of it):
 
-- `exam.json`: formats (PBT/IBT, TOPIK I/II, Speaking), sections, question counts, minutes, points, level thresholds, 2027 schedule, fees, validity. Each block has `source` URLs and `checked: "2026-11-30"`.
-- `resources.json`: `{ id, name, url, kind, official, cost, skills[], levels, bestFor, note }`.
-- `lessons/<slug>.json`: `{ meta: { id, slug, level: "I"|"II", skill, types: "Q34–39", title, titleKo, minutes, summary, order }, teach: { tests, method[], traps[], phrases[{ ko, en }], example: { itemId, walkthrough[] } }, items: [Item] }`.
-- `tests/<slug>.json`: `{ meta: { id, slug, kind: "diagnostic"|"mock"|"section", level, title, minutes, plays }, sections: [{ skill, minutes, items: [Item] }] }`.
-- **Item**: `{ id, type, prompt, points, passage?, passageKind?: "text"|"notice"|"dialogue"|"chart", audio?: { script: [{ who: "남"|"여"|"안내", text }] }, chart?: ChartSpec, options?: string[] | ImageOption[], answer?: number (0-based), accept?: string[][], model?: string, rubric?: string, limits?: [min, max], explain, skillTag }`. Types: `choice`, `picture`, `chart-choice`, `order`, `insert`, `fill` (Q51–52, two blanks), `essay` (Q53–54).
-- Item ids are `tk-<lesson or test>-NN` and never change once published (progress and audio use them).
+- `exam.json`: formats (PBT/IBT, TOPIK I/II, Speaking), sections, question counts, minutes, points, level thresholds, 2027 schedule, fees, writing rubric, validity, legitimate-material table. Facts as of `checked: "2026-11-30"`, with official source URLs.
+- `resources.json`: `{ groups[], items: [{ id, group, name, url, official, cost, skills[], levels, bestFor, note }], searchTerms[] }`.
+- `catalog.json`: the single list of skills, lessons (`{ slug, level: "I"|"II", skill, types: "Q34–39", order, title, titleKo, minutes, summary }`) and tests (`{ slug, kind: "diagnostic"|"mock"|"section", level, title, minutes, plays, summary }`). Titles, page metadata and the static pages read it; lesson and test files load only when opened.
+- `lessons/<slug>.json`: `{ teach: { tests, method[], traps[], phrases[{ ko, en }], example: { item: Item, walkthrough[] } }, items: [Item] }`.
+- `tests/<slug>.json`: `{ sections: [{ skill, minutes, items: [Item] }] }`.
+- **Item**: `{ id, type, prompt, promptEn?, points, skillTag (the lesson slug of its question type), explain, vocab?[{ ko, en }], passage? ("(   )" blank, "( ㉠ )" gaps, "(가)" tags, "__underline__"), notice? { style: board|ticket|message|ad, title, lines[] ("label: value"), body, footer }, chart? { type: bar|line|pie, title, unit, labels[], series[{ name?, values[] }], source }, given? (insertion sentence), audio? { clip? (shared recording id), script[{ who: 남|여|안내, text }] }, options[] (strings, picture `{ img, alt }` or chart specs), answer (0-based) }`. Types: `choice`, `picture`, `chart-choice`, `order`, `insert`, `fill` (Q51–52: `kind`, `model[2]`), `essay` (Q53–54: `kind`, `limits`, `model`, `outline[]`). Tests add `no` (writing question number), `plays` (replays allowed) and, in the diagnostic, `band` (`I-1` … `II-5`).
+- Item ids are `tk-<lesson or test>-NN` and never change once published (progress, notebook and audio use them). Chart data in practice items is fictional and labelled `연습용 가상 자료`.
 
 **Engine** `src/lib/topik.js` (pure functions, Lead writes v1 in L7, Builder owns tests):
 
@@ -75,7 +76,7 @@ Sources (owner's research, 2026-11-30): the TOPIK deep-research guide (pasted in
 
 **Storage**: `localStorage["kv.topik"] = { lessons: { [id]: { best, attempts, doneAt } }, tests: [{ id, at, answers, result }], notebook: { [itemId]: { box, dueAt, misses, lastAt } }, plan: { current, target, examId } }`.
 
-**Assets**: listening audio `public/audio/topik/<item id>.mp3` (Lead, `scripts/make-topik-audio.py`, two voices per dialogue). Picture-choice images `public/images/topik/<item id>-<1..4>.webp` (Lead). TOPIK sharing cards `public/og/topik/<page>.jpg` (Builder).
+**Assets**: listening audio `public/audio/topik/<item id>.mp3` (Lead, `scripts/make-topik-audio.py`: Supertonic voices M1 for 남, F1 for 여, F2 for 안내; one file per recording, shared by paired questions). Picture-choice images `public/images/topik/<item id>-<1..4>.webp`, 640×480 (Lead, drawn with an image model from each option's alt text; the owner's key stays outside the repo). TOPIK sharing cards `public/og/topik/<page>.jpg` (Builder).
 
 ## Task board
 
@@ -83,14 +84,14 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 | ID | Task | Role | Depends on | Status |
 |----|------|------|-----------|--------|
-| L7 | TOPIK data schema, `exam.json`, `resources.json`, engine v1 `src/lib/topik.js`, store hook `useTopik` | Lead | | doing |
-| L8 | Hub, exam guide, study plan, resources directory, 원고지 tool; nav entry for TOPIK in the Korean course | Lead | L7 | todo |
-| L9 | Lesson player and question renderers: text, notice cards, dialogue audio with play limits, picture and chart choices, order and insertion, fill and essay with the writing checker | Lead | L7 | todo |
-| L10 | TOPIK I listening and reading lessons (about 14 lessons, 100+ original items) | Lead | L9 | todo |
-| L11 | TOPIK II listening and reading lessons (about 13 lessons, 80+ original items) | Lead | L9 | todo |
-| L12 | Writing lessons: Q51, Q52, Q53 chart description, Q54 essay, written style (-다), 원고지 rules, with model answers and self-scoring by the published rubric | Lead | L9 | todo |
-| L13 | Mock tests: diagnostic, TOPIK I mocks, TOPIK II mock with writing; runner with timer, answer sheet, flags; results with estimated level and type breakdown; wrong-answer notebook | Lead | L9 | todo |
-| L14 | Listening audio for every item and picture sets for picture questions; static pages, sitemap, llms.txt; QA and deploy | Lead | L10–L13 | todo |
+| L7 | TOPIK data schema, `exam.json`, `resources.json`, engine v1 `src/lib/topik.js`, store hook `useTopik` | Lead | | done |
+| L8 | Hub, exam guide, study plan, resources directory, 원고지 tool; nav entry for TOPIK in the Korean course | Lead | L7 | done |
+| L9 | Lesson player and question renderers: text, notice cards, dialogue audio with play limits, picture and chart choices, order and insertion, fill and essay with the writing checker | Lead | L7 | done |
+| L10 | TOPIK I listening and reading lessons (about 14 lessons, 100+ original items) | Lead | L9 | done |
+| L11 | TOPIK II listening and reading lessons (about 13 lessons, 80+ original items) | Lead | L9 | done |
+| L12 | Writing lessons: Q51, Q52, Q53 chart description, Q54 essay, written style (-다), 원고지 rules, with model answers and self-scoring by the published rubric | Lead | L9 | done |
+| L13 | Mock tests: diagnostic, TOPIK I mocks, TOPIK II mock with writing; runner with timer, answer sheet, flags; results with estimated level and type breakdown; wrong-answer notebook | Lead | L9 | done |
+| L14 | Listening audio for every item and picture sets for picture questions; static pages, sitemap, llms.txt; QA and deploy | Lead | L10–L13 | doing |
 | B8 | **Verify the question-type map** before content lands: compare the lesson list in the "Lesson plan" below with released official papers on topik.go.kr (for example the 91st, 96th and 102nd) and the official TOPIK II writing guide. Record per question number what it tests in `docs/TOPIK-QUESTION-TYPES.md`, with the paper you checked. Add a Request for every mismatch. Do not copy question text into the repo | Builder | | todo |
 | B9 | **Engine tests** for `src/lib/topik.js`: every threshold boundary for the four formats, section scaling, `checkWriting` cases, each 원고지 rule, notebook scheduling | Builder | L7 | todo |
 | B10 | **Korean and answer-key review** of every TOPIK item: natural Korean at the stated level, exactly one correct option, explanation matches the answer, script matches the recorded audio, model answers in plain written style. Correct in place, log each change in `docs/TOPIK-REVIEW.md` | Builder | L10–L13 | todo |
@@ -135,10 +136,11 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 _(format: `- [from → to] request (status)`)_
 
-_(none open)_
+- [Lead → Builder] The TOPIK section is on `main` (36 lessons, 5 tests, 367 original items, 146 recordings, 40 pictures). B8–B13 can all start. For B10, run `node scripts/check-topik.mjs` after every edit; if you change a listening script, add a Request so the Lead re-records it. Chart data is fictional on purpose (`연습용 가상 자료`). (open)
 
 ## Status log (append only, newest at bottom)
 
 _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/history/](docs/history/))_
 
 - 2026-12-01 | Lead | setup | New phase: TOPIK preparation in the Korean course. Plan, contract and lesson plan written; previous phase archived in `docs/history/phase-2-arabic.md`. B8 can start now; L7 started.
+- 2026-12-01 | Lead | L7–L13 | TOPIK section built on `ui/L7-topik`: engine, data, 10 routes, 36 lessons (233 original items), 5 tests (134 items), notebook, plan, guide, resources, 원고지 tool. `node scripts/check-topik.mjs` reports 0 problems. Images and listening audio in progress (L14).

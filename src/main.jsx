@@ -35,6 +35,20 @@ const coursePages = (prefix) => {
   ];
 };
 
+// The TOPIK section (Korean course) loads only when one of its pages is opened.
+const topik = (load) => async () => ({ Component: (await load()).default });
+const TOPIK_PAGES = [
+  { path: '/topik', lazy: topik(() => import('./topik/Hub.jsx')) },
+  { path: '/topik/guide', lazy: topik(() => import('./topik/Guide.jsx')) },
+  { path: '/topik/tests', lazy: topik(() => import('./topik/Tests.jsx')) },
+  { path: '/topik/notebook', lazy: topik(() => import('./topik/Notebook.jsx')) },
+  { path: '/topik/plan', lazy: topik(() => import('./topik/Plan.jsx')) },
+  { path: '/topik/resources', lazy: topik(() => import('./topik/Resources.jsx')) },
+  { path: '/topik/wongoji', lazy: topik(() => import('./topik/WongojiPage.jsx')) },
+  { path: '/topik/lesson/:slug', lazy: topik(() => import('./topik/Lesson.jsx')) },
+  { path: '/topik/:skill', lazy: topik(() => import('./topik/Track.jsx')) },
+];
+
 const router = createBrowserRouter(
   [
     {
@@ -42,6 +56,7 @@ const router = createBrowserRouter(
       children: [
         ...coursePages(''),
         ...coursePages('/ar'),
+        ...TOPIK_PAGES,
         { path: '/install', element: <Install /> },
         { path: '/privacy', element: <Privacy /> },
         { path: '/terms', element: <Terms /> },
@@ -53,6 +68,7 @@ const router = createBrowserRouter(
       children: [
         { path: '/day/:n/practice/:mode', element: <Practice key="ko" /> },
         { path: '/ar/day/:n/practice/:mode', element: <Practice key="ar" /> },
+        { path: '/topik/test/:slug', lazy: topik(() => import('./topik/TestRun.jsx')) },
       ],
     },
   ],

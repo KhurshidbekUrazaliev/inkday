@@ -50,6 +50,9 @@ export const Play = (p) => (
 export const Download = (p) => (
   <svg {...base} {...p}><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" /></svg>
 );
+export const Exam = (p) => (
+  <svg {...base} {...p}><path d="M6 3.5h9l3 3V20.5H6z" /><path d="M9 9.5h6M9 13h6M9 16.5h3.5" /></svg>
+);
 export const Share = (p) => (
   <svg {...base} {...p}><path d="M12 3.5v11M8 7l4-3.5L16 7M7 11H5.5v9.5h13V11H17" /></svg>
 );

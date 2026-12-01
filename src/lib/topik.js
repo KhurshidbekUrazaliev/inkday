@@ -1,0 +1,199 @@
+// TOPIK practice engine: level thresholds, scoring, the writing checker, 원고지 layout
+// and the wrong-answer notebook schedule. Pure functions; the UI and storage live elsewhere.
+// Thresholds are the official ones (NIIED, as of 2026-11-30; see src/data/ko/topik/exam.json).
+
+export const THRESHOLDS = {
+  'I-PBT': { max: 200, sectionMax: 100, levels: [[1, 80], [2, 140]] },
+  'II-PBT': { max: 300, sectionMax: 100, levels: [[3, 120], [4, 150], [5, 190], [6, 230]] },
+  'I-IBT': { max: 400, sectionMax: 200, levels: [[1, 121], [2, 236]] },
+  'II-IBT': { max: 600, sectionMax: 200, levels: [[3, 191], [4, 291], [5, 361], [6, 431]] },
+};
+
+/** The level a total score reaches, or 0 when it is below Level 1 (TOPIK I) or Level 3 (TOPIK II). */
+export function levelFor(score, exam) {
+  const table = THRESHOLDS[exam];
+  if (!table) throw new Error(`Unknown TOPIK format: ${exam}`);
+  let level = 0;
+  for (const [l, min] of table.levels) if (score >= min) level = l;
+  return level;
+}
+
+/** Points needed for the next level, or null at the top. */
+export function nextLevelGap(score, exam) {
+  const next = THRESHOLDS[exam].levels.find(([, min]) => score < min);
+  return next ? { level: next[0], points: next[1] - score } : null;
+}
+
+const SELF_SCORED = new Set(['fill', 'essay']);
+export const isSelfScored = (item) => SELF_SCORED.has(item.type);
+export const pointsOf = (item) => item.points ?? 2;
+
+/** Whether a chosen option is right. Self-scored items are never "right" here. */
+export const isCorrect = (item, answer) => !isSelfScored(item) && answer != null && answer === item.answer;
+
+/**
+ * Score one section. `answers` maps item id to the chosen option index;
+ * `selfScores` maps a writing item id to the points the learner gave it.
+ * `scaled` is the section on its official scale (100 on paper).
+ */
+export function scoreSection(items, answers = {}, selfScores = {}, sectionMax = 100) {
+  let correct = 0;
+  let points = 0;
+  let maxPoints = 0;
+  for (const item of items) {
+    const p = pointsOf(item);
+    maxPoints += p;
+    if (isSelfScored(item)) {
+      points += Math.max(0, Math.min(p, Number(selfScores[item.id]) || 0));
+    } else if (isCorrect(item, answers[item.id])) {
+      correct += 1;
+      points += p;
+    }
+  }
+  const choiceTotal = items.filter((i) => !isSelfScored(i)).length;
+  return { correct, total: choiceTotal, points, maxPoints, scaled: maxPoints ? Math.round((points / maxPoints) * sectionMax) : 0 };
+}
+
+/**
+ * Score a test. Mocks are shorter than the real exam, so each section is scaled to its official
+ * maximum. If a TOPIK II mock leaves out a section, the total is projected to the full 300.
+ */
+export function scoreTest(test, answers = {}, selfScores = {}) {
+  const exam = `${test.meta.level}-PBT`;
+  const { max: fullMax, sectionMax } = THRESHOLDS[exam];
+  const sections = test.sections.map((s) => ({ skill: s.skill, ...scoreSection(s.items, answers, selfScores, sectionMax) }));
+  const total = sections.reduce((n, s) => n + s.scaled, 0);
+  const max = sections.length * sectionMax;
+  const projected = max === fullMax ? total : Math.round((total / max) * fullMax);
+  const byType = {};
+  for (const s of test.sections) {
+    for (const item of s.items) {
+      if (isSelfScored(item)) continue;
+      const key = item.skillTag || s.skill;
+      byType[key] ??= { skill: s.skill, correct: 0, total: 0 };
+      byType[key].total += 1;
+      if (isCorrect(item, answers[item.id])) byType[key].correct += 1;
+    }
+  }
+  return { exam, sections, total, max, projected, fullMax, level: levelFor(projected, exam), byType };
+}
+
+/** Characters as they would fill 원고지 cells: spaces count, line breaks do not. */
+export const countChars = (text) => [...text.replace(/\r?\n/g, '')].length;
+
+const POLITE = /(요|니다)[.!?]?\s*$/;
+const OPINION = /(저는|제 생각|나는 .*생각|생각한다|생각합니다|바람직하다|바람직합니다)/;
+const SPOKEN = ['근데', '그치만', '되게', '진짜', '엄청', '너무너무', '그래서요'];
+
+/**
+ * Warnings for a writing answer. `task` is `{ kind: 'q51'|'q52'|'q53'|'q54', limits?: [min, max], prompt? }`.
+ * Returns `{ length, sentences, warnings: [{ code, text }] }`. It checks form, not quality.
+ */
+export function checkWriting(text, task) {
+  const value = text.trim();
+  const length = countChars(value);
+  const sentences = value.split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
+  const warnings = [];
+  const add = (code, message) => warnings.push({ code, text: message });
+  if (!value) return { length, sentences, warnings };
+
+  const [min, max] = task.limits ?? [];
+  if (min && length < min) add('short', `${length} characters. The answer needs at least ${min}.`);
+  if (max && length > max) add('long', `${length} characters. Keep it to ${max} or fewer.`);
+
+  const written = task.kind === 'q52' || task.kind === 'q53' || task.kind === 'q54';
+  if (written) {
+    const polite = sentences.filter((s) => POLITE.test(s));
+    if (polite.length) add('register', `${polite.length} sentence${polite.length > 1 ? 's end' : ' ends'} in -요 or -습니다. Use the plain written style (-다).`);
+    const spoken = SPOKEN.filter((w) => value.includes(w));
+    if (spoken.length) add('spoken', `Spoken words in a written answer: ${spoken.join(', ')}.`);
+  }
+  if (task.kind === 'q53' && OPINION.test(value)) add('opinion', 'Q53 describes the data only. Leave out your own opinion.');
+  if (task.kind === 'q54') {
+    const paragraphs = value.split(/\n\s*\n|\n/).filter((p) => p.trim()).length;
+    if (paragraphs < 3) add('paragraphs', `${paragraphs} paragraph${paragraphs === 1 ? '' : 's'}. Use an introduction, a body and a conclusion.`);
+  }
+  if (task.prompt) {
+    const source = task.prompt.replace(/\s+/g, '');
+    const plain = value.replace(/\s+/g, '');
+    for (let i = 0; i + 20 <= plain.length; i += 5) {
+      if (source.includes(plain.slice(i, i + 20))) {
+        add('copied', 'Part of the answer copies the question. Say it in your own words.');
+        break;
+      }
+    }
+  }
+  return { length, sentences, warnings };
+}
+
+const PUNCT = /[.,!?'"“”‘’·:;()]/;
+
+/**
+ * Lay text out on 원고지 (manuscript paper), following the rules in the official guide and wongoji.com:
+ * each paragraph starts with one empty cell; one character per cell and a space takes a cell;
+ * a line never starts with a space; two digits share a cell; punctuation takes its own cell,
+ * except that punctuation falling after the last cell of a line shares that cell.
+ * Returns rows of cells `{ text, kind: 'indent'|'char'|'space'|'digits'|'punct', shared? }`.
+ */
+export function wongoji(text, columns = 20) {
+  const rows = [];
+  let row = [];
+  const push = (cell) => {
+    if (row.length === columns) {
+      rows.push(row);
+      row = [];
+    }
+    row.push(cell);
+  };
+  const paragraphs = text.replace(/\r/g, '').split('\n').map((p) => p.trim()).filter(Boolean);
+  for (const para of paragraphs) {
+    if (row.length) {
+      rows.push(row);
+      row = [];
+    }
+    push({ text: '', kind: 'indent' });
+    const chars = [...para];
+    for (let i = 0; i < chars.length; i++) {
+      const ch = chars[i];
+      if (ch === ' ') {
+        if (row.length === columns) continue; // the next line would start with a space: drop it
+        push({ text: '', kind: 'space' });
+      } else if (/[0-9]/.test(ch) && /[0-9]/.test(chars[i + 1] ?? '')) {
+        push({ text: ch + chars[i + 1], kind: 'digits' });
+        i += 1;
+      } else if (PUNCT.test(ch)) {
+        if (row.length === columns) row[columns - 1] = { ...row[columns - 1], shared: ch };
+        else push({ text: ch, kind: 'punct' });
+      } else {
+        push({ text: ch, kind: 'char' });
+      }
+    }
+  }
+  if (row.length) rows.push(row);
+  return rows;
+}
+
+// Wrong-answer notebook: re-test a missed item after about 3 days, 1 week and 3 weeks.
+const DAY = 24 * 60 * 60 * 1000;
+export const NOTEBOOK_STEPS = [3, 7, 21];
+
+/** A new or repeated miss: back to the first step. */
+export function addMiss(entry, now = Date.now()) {
+  return { box: 0, dueAt: now + NOTEBOOK_STEPS[0] * DAY, misses: (entry?.misses ?? 0) + 1, lastAt: now, cleared: false };
+}
+
+/** After a re-test: a right answer moves to the next step (cleared after the last), a wrong one starts again. */
+export function nextReview(entry, correct, now = Date.now()) {
+  if (!correct) return addMiss(entry, now);
+  const box = entry.box + 1;
+  if (box >= NOTEBOOK_STEPS.length) return { ...entry, box, cleared: true, lastAt: now, dueAt: null };
+  return { ...entry, box, lastAt: now, dueAt: now + NOTEBOOK_STEPS[box] * DAY };
+}
+
+export const notebookDue = (entry, now = Date.now()) => !entry.cleared && entry.dueAt != null && entry.dueAt <= now;
+
+/** "12:05" from seconds. */
+export function clock(seconds) {
+  const s = Math.max(0, Math.round(seconds));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+}

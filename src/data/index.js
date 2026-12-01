@@ -85,7 +85,8 @@ export function courseFromPath(pathname = '/') {
 
 /** The same page in another course: /day/7 <-> /ar/day/7. Practice and day numbers carry over. */
 export function switchPath(pathname, to) {
-  if (pathname === '/privacy' || pathname === '/terms') return to.path('/');
+  // Pages that exist once, not per course (TOPIK is Korean only): go to the other course's home.
+  if (/^\/(privacy|terms|install|topik)(\/|$)/.test(pathname)) return to.path('/');
   const from = courseFromPath(pathname);
   const rest = from.base ? pathname.slice(from.base.length) || '/' : pathname;
   return to.path(rest);
