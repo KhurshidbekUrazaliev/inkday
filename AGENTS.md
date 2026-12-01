@@ -53,12 +53,12 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | L19 | Uzbek meanings for all 1,000 words, Uzbek day titles, letter pages; typed answers accept Uzbek | Lead | L17 | done |
 | L20 | TOPIK interface in Uzbek, plus the overlays for `catalog.json`, `exam.json` and `resources.json` and the writing checker's messages | Lead | L17 | done |
 | L21 | Uzbek static pages: titles, descriptions, `hreflang` alternates, `lang="uz"`, sitemap, `llms.txt`; QA and deploy | Lead | L18–L20 | done |
-| B14 | **Translate the TOPIK I lessons** (15 files, `src/data/ko/topik/uz/lessons/topik1-*.json`) following the contract and the glossary | Builder | L17 | todo |
-| B15 | **Translate the TOPIK II lessons** (25 files, `uz/lessons/topik2-*.json`), including the writing lessons | Builder | L17 | todo |
-| B16 | **Translate the five tests** (`uz/tests/*.json`), then the review requested below for the 35 new mock items | Builder | L17 | todo |
-| B17 | **Uzbek language review** of the Lead's work: `src/i18n/uz.js`, word meanings and day titles, the catalog, guide and resources overlays, legal pages. Correct in place and log changes in `docs/UZBEK-REVIEW.md` | Builder | L18–L20 | todo |
-| B18 | **Tests and accessibility in Uzbek**: extend `e2e/` to scan the main `/uz` routes in both themes and viewports, test that `/uz` pages render Uzbek with `lang="uz"`, and that the sitemap lists both languages | Builder | L21 | todo |
-| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles. Uzbek pages use the English cards until then; add a Request when they exist and the Lead points the Uzbek metadata at them | Builder | L21 | todo |
+| B14 | **Translate the TOPIK I lessons** (15 files, `src/data/ko/topik/uz/lessons/topik1-*.json`) following the contract and the glossary | Builder | L17 | doing |
+| B15 | **Translate the TOPIK II lessons** (25 files, `uz/lessons/topik2-*.json`), including the writing lessons | Builder | L17 | doing |
+| B16 | **Translate the five tests** (`uz/tests/*.json`), then the review requested below for the 35 new mock items | Builder | L17 | doing |
+| B17 | **Uzbek language review** of the Lead's work: `src/i18n/uz.js`, word meanings and day titles, the catalog, guide and resources overlays, legal pages. Correct in place and log changes in `docs/UZBEK-REVIEW.md` | Builder | L18–L20 | doing |
+| B18 | **Tests and accessibility in Uzbek**: extend `e2e/` to scan the main `/uz` routes in both themes and viewports, test that `/uz` pages render Uzbek with `lang="uz"`, and that the sitemap lists both languages | Builder | L21 | doing |
+| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles. Uzbek pages use the English cards until then; add a Request when they exist and the Lead points the Uzbek metadata at them | Builder | L21 | doing |
 
 ## File ownership
 
@@ -105,3 +105,9 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 | Lead | L19 | Uzbek meanings for all 1,000 words and Uzbek day titles; letter names and sounds in Uzbek; typed answers accept either apostrophe in oʻ and gʻ. To keep messages and labels translatable I also edited `src/lib/stats.js`, `quiz.js`, `match.js`, `backup.js` and `topik.js`: text only, apart from the apostrophe rule in `quiz.js`.
 - 2026-12-01 | Lead | L20 | TOPIK interface in Uzbek, plus the `catalog`, `exam` and `resources` overlays (question-number labels are in the catalog overlay's `types`). Lessons and tests are still English: B14–B16.
 - 2026-12-01 | Lead | L21 | Uzbek is live: `UZBEK_LIVE` is on, the header and footer link between languages, and the start address follows the chosen language. The build writes every page under `/uz` with Uzbek titles, descriptions, `lang="uz"`, `hreflang` alternates and `og:locale`; the sitemap lists both languages; `llms.txt` describes the Uzbek pages. English page metadata is unchanged. Checks: 179 unit tests, strict a11y 452 scans clean, plus an axe pass over 24 `/uz` pages in light and dark. B17–B19 can start.
+- 2026-12-01 | Builder | B14 | Translating the 15 TOPIK I lessons.
+- 2026-12-01 | Builder | B15 | Translating the 25 TOPIK II lessons, including writing.
+- 2026-12-01 | Builder | B16 | Translating all five tests and reviewing the 35 new mock items and five recordings.
+- 2026-12-01 | Builder | B17 | Reviewing the interface, vocabulary and TOPIK reference translations.
+- 2026-12-01 | Builder | B18 | Adding Uzbek route, language, sitemap and accessibility checks.
+- 2026-12-01 | Builder | B19 | Preparing Uzbek sharing cards for both courses and the TOPIK section.
