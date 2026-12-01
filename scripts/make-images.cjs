@@ -1,5 +1,5 @@
 // Run after changing lesson titles, artwork or the logo. --previews-only skips app icons;
-// --days=8,16-50 regenerates selected lesson cards; --topik-only renders the TOPIK set.
+// --days=8,16-50 selects lesson cards; --topik-only selects TOPIK; --locale=uz selects Uzbek.
 const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
@@ -9,18 +9,18 @@ const publicDir = path.join(root, 'public');
 const pad = n => String(n).padStart(2, '0');
 const esc = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const courses = [
-  { id: 'ko', name: 'Korean', native: '한국어', dir: 'ltr', hero: 'images/hero.webp', out: 'og' },
-  { id: 'ar', name: 'Arabic', native: 'الْعَرَبِيَّة', dir: 'rtl', hero: 'images/ar/hero.webp', out: 'og/ar' },
+  { id: 'ko', name: 'Korean', native: '한국어', dir: 'ltr', hero: 'images/hero.webp' },
+  { id: 'ar', name: 'Arabic', native: 'الْعَرَبِيَّة', dir: 'rtl', hero: 'images/ar/hero.webp' },
 ];
 const topikCards = [
-  ['home', '한국어능력시험', 'TOPIK preparation', 'day03', 'Lessons · Mock tests · Study plan'],
-  ['listening', '듣기', 'TOPIK listening', 'day17', 'Dialogues · Announcements · Lectures'],
-  ['reading', '읽기', 'TOPIK reading', 'day33', 'Notices · Headlines · Passages'],
-  ['writing', '쓰기', 'TOPIK writing', 'day10', 'Sentence completion · Data summaries · Essays'],
-  ['guide', '시험 안내', 'TOPIK exam guide', 'day50', 'Exam formats · Levels · Dates'],
-  ['tests', '모의고사', 'TOPIK mock tests', 'day14', 'Timed practice · Scores · Feedback'],
-  ['plan', '학습 계획', 'TOPIK study plan', 'day09', 'Target level · Daily routine · Exam countdown'],
-  ['resources', '학습 자료', 'TOPIK resources', 'day04', 'Past papers · Writing guides · Courses'],
+  ['home', '한국어능력시험', 'TOPIK preparation', 'day03', 'Lessons · Mock tests · Study plan', 'TOPIKka tayyorgarlik', 'Darslar · Sinov testlari · Oʻquv reja'],
+  ['listening', '듣기', 'TOPIK listening', 'day17', 'Dialogues · Announcements · Lectures', 'TOPIK: tinglab tushunish', 'Suhbatlar · Eʼlonlar · Maʼruzalar'],
+  ['reading', '읽기', 'TOPIK reading', 'day33', 'Notices · Headlines · Passages', 'TOPIK: oʻqib tushunish', 'Eʼlonlar · Sarlavhalar · Matnlar'],
+  ['writing', '쓰기', 'TOPIK writing', 'day10', 'Sentence completion · Data summaries · Essays', 'TOPIK: yozish', 'Gapni toʻldirish · Maʼlumotlar tahlili · Insho'],
+  ['guide', '시험 안내', 'TOPIK exam guide', 'day50', 'Exam formats · Levels · Dates', 'TOPIK imtihoni qoʻllanmasi', 'Imtihon shakllari · Darajalar · Sanalar'],
+  ['tests', '모의고사', 'TOPIK mock tests', 'day14', 'Timed practice · Scores · Feedback', 'TOPIK sinov testlari', 'Vaqtli mashq · Ballar · Izohlar'],
+  ['plan', '학습 계획', 'TOPIK study plan', 'day09', 'Target level · Daily routine · Exam countdown', 'TOPIK oʻquv rejasi', 'Maqsadli daraja · Kunlik mashqlar · Imtihongacha qolgan vaqt'],
+  ['resources', '학습 자료', 'TOPIK resources', 'day04', 'Past papers · Writing guides · Courses', 'TOPIK manbalari', 'Oʻtgan yillar savollari · Yozish boʻyicha qoʻllanmalar · Kurslar'],
 ];
 // App icons: [file, size, corner radius on the 512 grid]. iOS and maskable icons are full bleed
 // because the system rounds them itself.
@@ -86,17 +86,23 @@ function card({ native, label, cover, lang, kicker, samples, sampleLang = lang, 
     </div></footer></main>`;
 }
 
-function courseCard(course, days, day) {
+function courseCard(course, days, day, locale) {
   const cover = day ? day.cover : course.hero;
   if (!cover) throw Error('Missing artwork for ' + (day?.id || course.id));
   const count = day ? day.words.length : days.reduce((total, d) => total + d.words.length, 0);
+  const uzbek = locale === 'uz';
+  const name = uzbek ? (course.id === 'ar' ? 'Arab tili' : 'Koreys tili') : course.name;
+  const label = uzbek ? (day ? day.titleUz : name + 'ni oʻrganing') : (day ? day.title : 'Learn ' + name);
+  if (!label) throw Error('Missing ' + locale + ' card title for ' + day.id);
+  const dayLabel = day && (uzbek ? day.number + '-kun' : 'Day ' + pad(day.number));
+  const wordCount = count + (uzbek ? ' ta soʻz' : ' words');
   return card({
     cover, native: day ? day.titleNative : course.native,
-    label: day ? day.title : 'Learn ' + course.name,
+    label,
     lang: 'lang="' + course.id + '" dir="' + course.dir + '"',
-    kicker: day ? course.name + ' · Day ' + pad(day.number) : course.name + ' course',
+    kicker: day ? name + ' · ' + dayLabel : name + (uzbek ? ' kursi' : ' course'),
     samples: (day || days[0]).words.slice(0, 3).map(w => w.term),
-    detail: day ? count + ' words' : days.length + ' days · ' + count + ' words',
+    detail: day ? wordCount : days.length + (uzbek ? ' kun · ' : ' days · ') + wordCount,
   });
 }
 
@@ -165,32 +171,39 @@ async function generate() {
     let total = 0;
     const onlyTopik = process.argv.includes('--topik-only');
     const selectDays = process.argv.some(arg => arg.startsWith('--days='));
-    for (const course of onlyTopik ? [] : courses) {
-      const days = loadDays(course.id);
-      const selected = requestedDays(days);
-      const out = path.join(publicDir, course.out);
-      fs.mkdirSync(out, { recursive: true });
-      const cards = selected ? days.filter(day => selected.has(day.number)) : [null, ...days];
-      for (const day of cards) {
-        await draw(page, courseCard(course, days, day));
-        await saveJpeg(page, path.join(out, day ? 'day' + pad(day.number) + '.jpg' : 'home.jpg'));
-        total++;
+    const localeOption = process.argv.find(arg => arg.startsWith('--locale='));
+    const locales = localeOption ? [localeOption.slice(9)] : ['en', 'uz'];
+    if (locales.some(locale => !['en', 'uz'].includes(locale))) throw Error('Expected --locale=en or --locale=uz');
+    for (const locale of locales) {
+      const og = path.join(publicDir, 'og', locale === 'uz' ? 'uz' : '');
+      for (const course of onlyTopik ? [] : courses) {
+        const days = loadDays(course.id);
+        const selected = requestedDays(days);
+        const out = course.id === 'ar' ? path.join(og, 'ar') : og;
+        fs.mkdirSync(out, { recursive: true });
+        const cards = selected ? days.filter(day => selected.has(day.number)) : [null, ...days];
+        for (const day of cards) {
+          await draw(page, courseCard(course, days, day, locale));
+          await saveJpeg(page, path.join(out, day ? 'day' + pad(day.number) + '.jpg' : 'home.jpg'));
+          total++;
+        }
+      }
+      if (!selectDays) {
+        const out = path.join(og, 'topik');
+        fs.mkdirSync(out, { recursive: true });
+        for (const [slug, native, label, artwork, summary, uzLabel, uzSummary] of topikCards) {
+          await draw(page, card({
+            native, label: locale === 'uz' ? uzLabel : label, cover: 'images/days/' + artwork + '.webp', lang: 'lang="ko"',
+            kicker: locale === 'uz' ? 'Koreys tili kursi' : 'Korean course',
+            samples: [locale === 'uz' ? uzSummary : summary], sampleLang: 'lang="' + locale + '"',
+            detail: slug === 'writing' ? 'TOPIK II' : (locale === 'uz' ? 'TOPIK I va II' : 'TOPIK I & II'),
+          }));
+          await saveJpeg(page, path.join(out, slug + '.jpg'));
+          total++;
+        }
       }
     }
-    if (!selectDays) {
-      const out = path.join(publicDir, 'og/topik');
-      fs.mkdirSync(out, { recursive: true });
-      for (const [slug, native, label, artwork, summary] of topikCards) {
-        await draw(page, card({
-          native, label, cover: 'images/days/' + artwork + '.webp', lang: 'lang="ko"',
-          kicker: 'Korean course', samples: [summary], sampleLang: 'lang="en"',
-          detail: slug === 'writing' ? 'TOPIK II' : 'TOPIK I & II',
-        }));
-        await saveJpeg(page, path.join(out, slug + '.jpg'));
-        total++;
-      }
-    }
-    if (!onlyTopik && !selectDays && !process.argv.includes('--previews-only')) {
+    if (!localeOption && !onlyTopik && !selectDays && !process.argv.includes('--previews-only')) {
       fs.writeFileSync(path.join(publicDir, 'favicon.svg'), brand.markSvg({ size: 32, radius: 96 }) + '\n');
       for (const [file, size, radius] of ICONS) {
         await page.setViewportSize({ width: size, height: size });

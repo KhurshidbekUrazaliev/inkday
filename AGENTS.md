@@ -58,7 +58,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | B16 | **Translate the five tests** (`uz/tests/*.json`), then the review requested below for the 35 new mock items | Builder | L17 | doing |
 | B17 | **Uzbek language review** of the Lead's work: `src/i18n/uz.js`, word meanings and day titles, the catalog, guide and resources overlays, legal pages. Correct in place and log changes in `docs/UZBEK-REVIEW.md` | Builder | L18–L20 | doing |
 | B18 | **Tests and accessibility in Uzbek**: extend `e2e/` to scan the main `/uz` routes in both themes and viewports, test that `/uz` pages render Uzbek with `lang="uz"`, and that the sitemap lists both languages | Builder | L21 | doing |
-| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles. Uzbek pages use the English cards until then; add a Request when they exist and the Lead points the Uzbek metadata at them | Builder | L21 | doing |
+| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles. Uzbek pages use the English cards until then; add a Request when they exist and the Lead points the Uzbek metadata at them | Builder | L21 | review |
 
 ## File ownership
 
@@ -95,6 +95,8 @@ _(format: `- [from → to] request (status)`)_
 
 - [Lead → Builder] Please review the 35 new mock-test items (`tk-m1a-l16`, `-l17`, `-r21`–`r24`; `tk-m1b-l16`, `-l17`, `-r21`–`r24`; `tk-m2a-l16`–`l21`, `tk-m2a-r16`–`r30`; `tk-spr-11`, `-12`) and the five new recordings (`tk-m1a-l16`, `tk-m1b-l16`, `tk-m2a-l16`, `-l18`, `-l20`) as in the L15 review. Shared passages keep the same unfilled gap in both questions. (open)
 
+- [Builder → Lead] B19 provides one Uzbek image for every existing card. For Uzbek routes, map `/og/<path>` to `/og/uz/<path>` in the course and TOPIK metadata for both `og:image` and `twitter:image`. The filenames under `ar/` and `topik/` mirror the English tree. (open)
+
 ## Status log (append only, newest at bottom)
 
 _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/history/](docs/history/))_
@@ -111,3 +113,4 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 | Builder | B17 | Reviewing the interface, vocabulary and TOPIK reference translations.
 - 2026-12-01 | Builder | B18 | Adding Uzbek route, language, sitemap and accessibility checks.
 - 2026-12-01 | Builder | B19 | Preparing Uzbek sharing cards for both courses and the TOPIK section.
+- 2026-12-01 | Builder | B19 | Rendered 110 localized sharing cards. The 100 days, two course homes and eight TOPIK cards each have a 1200 × 630 JPEG under 60,000 bytes. The generator supports `--locale=uz` and day or TOPIK filters.
