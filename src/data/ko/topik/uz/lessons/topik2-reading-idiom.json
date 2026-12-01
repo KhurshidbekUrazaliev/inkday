@@ -1,0 +1,132 @@
+{
+  "teach": {
+    "tests": "21- va 22-savolga bitta matn beriladi. 21-savolda boʻsh joyga ibora tanlaysiz. Iboraning yaxlit maʼnosi uni tashkil qilgan soʻzlarning alohida maʼnosidan farq qiladi. U koʻpincha tana aʼzosi nomi (눈, 귀, 손, 발, 입) bilan keladi. 22-savolda matnda aytilgan tafsilot tekshiriladi.",
+    "method": [
+      "Variantlarga qarashdan oldin boʻsh joyda qanday maʼno kerakligini sodda qilib ayting. Juda bandmi, tanishi koʻpmi yoki birovning gapiga tez ishonadimi?",
+      "Keyin shu maʼnodagi iborani toping. Iborani shakli va maʼnosi bilan birga oʻrganing. 눈코 뜰 새 없다 «bosh qashishga ham vaqt yoʻq», 발이 넓다 «tanishi koʻp» degani.",
+      "22-savolda har bir variantni matndagi gap bilan tekshiring. Iboraning oʻziga ishonchingiz komil boʻlmasa ham, qolgan matndan tafsilotni topish mumkin."
+    ],
+    "traps": [
+      "Bir xil tana aʼzosi qatnashgan, lekin maʼnosi turlicha iboralar. 손이 크다 koʻp tayyorlash yoki saxiylik bilan ulashishni, 손을 놓다 esa ishni toʻxtatishni bildiradi.",
+      "Iborani soʻzma-soʻz oʻqish. 발이 넓다 odamning oyoqlarini tasvirlamaydi.",
+      "Kayfiyatga mosdek tuyulsa ham, vaziyatga mos kelmaydigan iboralar. 귀가 얇다 boshqalarning gapiga tez ishonish, 입이 무겁다 esa sir saqlay bilish degani."
+    ],
+    "phrases": [
+      {
+        "en": "turgʻun ibora"
+      },
+      {
+        "en": "bosh qashishga ham vaqti boʻlmaslik"
+      },
+      {
+        "en": "tanish-bilishi koʻp boʻlmoq"
+      },
+      {
+        "en": "koʻp tayyorlamoq yoki saxiylik bilan ulashmoq"
+      },
+      {
+        "en": "boshqalarning gapiga tez ishonmoq"
+      },
+      {
+        "en": "sir saqlay bilmoq"
+      },
+      {
+        "en": "talabi baland boʻlmoq"
+      },
+      {
+        "en": "qilayotgan ishini toʻxtatmoq"
+      },
+      {
+        "en": "yordamga shay boʻlib chiqmoq"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Boʻsh joyga mos iborani tanlang.",
+        "explain": "Boʻlim boshligʻi Kim boshqa boʻlimlarda va hamkor korxonalarda tanishlari borligi uchun kimdan soʻrashni biladi. 발이 넓다 ana shunday keng tanish-bilish doirasini bildiradi."
+      },
+      "walkthrough": [
+        "Kimning boshqa boʻlimlar va hamkor korxonalarda tanishlari bor. Shu sabab hamkasblari maslahat uchun Kimga murojaat qiladi.",
+        "Oddiy qilib aytganda, boʻsh joy «Kimning tanishi koʻp boʻlgani uchun» degan maʼnoni beradi.",
+        "발이 넓다 aynan shu maʼnoda, javob ①. 손이 크다 saxiylikni, 귀가 얇다 birovning gapiga tez ishonishni, 입이 무겁다 esa sir saqlashni bildiradi."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2rd-01": {
+      "promptEn": "Boʻsh joyga mos iborani tanlang.",
+      "explain": "Telefon ertalabdan kechgacha tinmaydi, tushlikka ham vaqt yoʻq. Bunday bandlik 눈코 뜰 새 없이 bilan ifodalanadi. 손을 놓다 esa ishni toʻxtatish degani.",
+      "vocab": [
+        {
+          "en": "Seollal yoki Chuseok kabi anʼanaviy bayram"
+        },
+        {
+          "en": "yopirilib kelmoq"
+        },
+        {
+          "en": "tinmaslik, uzilmaslik"
+        }
+      ]
+    },
+    "tk-t2rd-02": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "명절을 앞두고는 선물 세트를 사려는 손님들이 몰려든다 degani bayram arafasida sovgʻa toʻplami olgani koʻp xaridor kelishini anglatadi. Odatda doʻkon tinch. Oʻsha safar tushlikka vaqt yetmagan, telefon orqali buyurtmalar kelgan.",
+      "vocab": [
+        {
+          "en": "odatda, oddiy kunlarda"
+        },
+        {
+          "en": "arafasida boʻlmoq"
+        }
+      ]
+    },
+    "tk-t2rd-03": {
+      "promptEn": "Boʻsh joyga mos iborani tanlang.",
+      "explain": "Muallif birovning gapiga tez ishonib, doʻstining tavsiyasi bilan mashq uskunasini sotib olgan. 귀가 얇아서 mos keladi. 눈이 높다 esa talabi baland boʻlishni bildiradi va kishiga boshqalar qanchalik tez taʼsir qilishini ifodalamaydi.",
+      "vocab": [
+        {
+          "en": "jismoniy mashq uskunasi"
+        },
+        {
+          "en": "amalda sinab koʻrganda"
+        }
+      ]
+    },
+    "tk-t2rd-04": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "물건을 사기 전에 사용 후기를 꼼꼼히 읽고 deyiladi. Muallif bundan buyon avval xaridorlarning sharhlarini oʻqimoqchi. U uskunani oʻylamay sotib olgan va deyarli ishlatmagan. Doʻsti uni faqat tavsiya qilgan.",
+      "vocab": [
+        {
+          "en": "foydalanuvchi sharhi"
+        },
+        {
+          "en": "sinchiklab, puxta"
+        }
+      ]
+    },
+    "tk-t2rd-05": {
+      "promptEn": "Boʻsh joyga mos iborani tanlang.",
+      "explain": "Ona har safar qoʻshnilarga ham yetadigan darajada koʻp ovqat tayyorlaydi. Shuning uchun 손이 크셔서 mos. 발이 넓다 esa tanishlari koʻpligini ifodalaydi.",
+      "vocab": [
+        {
+          "en": "kimchi tayyorlamoq"
+        },
+        {
+          "en": "ortib qoladigan qilib, moʻl"
+        }
+      ]
+    },
+    "tk-t2rd-06": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "이웃에게 나누어 줄 것까지 생각해서 deyiladi. Ona qoʻshnilarga ulashishni ham hisobga olib koʻproq tayyorlaydi. Oilada toʻrt kishi (네 식구) bor, muallif endi onasini tushunadi.",
+      "vocab": [
+        {
+          "en": "xonadon aʼzosi"
+        },
+        {
+          "en": "shikoyat qilmoq"
+        }
+      ]
+    }
+  }
+}

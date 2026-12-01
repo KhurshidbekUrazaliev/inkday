@@ -1,0 +1,123 @@
+{
+  "teach": {
+    "tests": "17–20-savollarda erkakning asosiy fikri (남자의 중심 생각) soʻraladi. U fikrini koʻpincha boshqa tomonning gapiga qisman qoʻshilganidan keyin (편하긴 하지만, 이해는 하지만) yoki ayolning taklifiga javoban bildiradi.",
+    "method": [
+      "Qisman qoʻshilishdan keyin fikr qayerga burilishini tinglang. -긴 하지만, -는 건 이해하지만 va 그래도 bunga ishora qiladi.",
+      "Fikr bildiruvchi ifodalarga eʼtibor bering. Masalan, -다고 생각해요, -는 게 좋아요, -아/어야 해요 va -는 게 더 효과적이에요.",
+      "Erkakning umumiy qarashini tanlang. Uning misoli yoki vaziyat tasviri bilangina cheklanmang."
+    ],
+    "traps": [
+      "Erkak qisman tan olgan jihatni uning asosiy fikri deb qabul qilish.",
+      "Ayolning taklifini erkakniki deb oʻylash.",
+      "Uning fikrini boʻrttiruvchi 무조건, 절대 va 항상 kabi soʻzlar."
+    ],
+    "phrases": [
+      {
+        "en": "…ligi rost, lekin…"
+      },
+      {
+        "en": "chegara"
+      },
+      {
+        "en": "tayanmoq"
+      },
+      {
+        "en": "yaxshisi…, …gani maʼqul"
+      },
+      {
+        "en": "solishtirmoq"
+      },
+      {
+        "en": "shartsiz, har qanday holatda"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Tinglang va erkakning asosiy fikrini tanlang.",
+        "explain": "Erkak 편하긴 하지만 deb qulayligini tan olgach, ish va dam olish vaqtini ajratish kerakligini aytadi."
+      },
+      "walkthrough": [
+        "Ayol uydan ishlash qulay boʻlsa kerak deydi.",
+        "Erkak 편하긴 하지만 deb qisman qoʻshiladi, keyin ish va dam olish orasidagi chegara yoʻqligi sababli bu yanada qiyin kechishi mumkinligini tushuntiradi.",
+        "Xulosasida -아/어야 해요 shakli orqali ish va dam olishni ajratish kerakligini aytadi. Javob ②."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2lh-01": {
+      "promptEn": "Tinglang va erkakning asosiy fikrini tanlang.",
+      "explain": "Erkak qahvaga tayanishni maʼqullamaydi va uning oʻrniga sayr qilishni taklif etadi. ② da u aytmagan qoida qoʻshilgan.",
+      "vocab": [
+        {
+          "en": "tayanmoq"
+        },
+        {
+          "en": "…gani maʼqul"
+        }
+      ]
+    },
+    "tk-t2lh-02": {
+      "promptEn": "Tinglang va erkakning asosiy fikrini tanlang.",
+      "explain": "Uning yakuniy fikri 비교하지 말고 ... 즐겨야겠어요. Avvalgi ikkilanishini xulosa deb olmang.",
+      "vocab": [
+        {
+          "en": "sobiq sinfdoshlar uchrashuvi"
+        },
+        {
+          "en": "ikkilanmoq"
+        }
+      ]
+    },
+    "tk-t2lh-03": {
+      "promptEn": "Tinglang va erkakning asosiy fikrini tanlang.",
+      "explain": "Erkak ayolning butunlay taqiqlash taklifiga qoʻshilmaydi. -다고 생각해요 shakli orqali qoidalarni bola bilan birga belgilab, ularga oʻzi rioya qilishiga imkon berishni taklif etadi.",
+      "vocab": [
+        {
+          "en": "taqiqlamoq"
+        },
+        {
+          "en": "samarali"
+        }
+      ]
+    },
+    "tk-t2lh-04": {
+      "promptEn": "Tinglang va erkakning asosiy fikrini tanlang.",
+      "explain": "Erkak 편하긴 하지만 degach, kitobni avval oʻqib, tasavvur qilish zavqini his etish kerakligini aytadi.",
+      "vocab": [
+        {
+          "en": "sahna, lavha"
+        },
+        {
+          "en": "tasavvur qilmoq"
+        }
+      ]
+    },
+    "tk-t2lh-05": {
+      "promptEn": "Tinglang va erkakning asosiy fikrini tanlang.",
+      "explain": "Uning maslahatiga koʻra, yaxshi rahbar boʻlish uchun jamoaga quloq tutish kifoya. ① da u ayolga maqsad qilib olmaslikni aytgan narsa berilgan.",
+      "vocab": [
+        {
+          "en": "jamoa rahbari"
+        },
+        {
+          "en": "jamoa aʼzosi"
+        }
+      ]
+    },
+    "tk-t2lh-06": {
+      "promptEn": "Tinglang va erkakning asosiy fikrini tanlang.",
+      "explain": "Erkak 그렇게 생각할 수도 있지만 degach, muhim lahzalarni saqlash uchun fotostudiyalar hozir ham kerakligini aytadi.",
+      "vocab": [
+        {
+          "en": "fotostudiya"
+        },
+        {
+          "en": "hali ham"
+        },
+        {
+          "en": "qayd etmoq"
+        }
+      ]
+    }
+  }
+}

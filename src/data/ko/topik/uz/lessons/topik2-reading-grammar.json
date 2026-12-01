@@ -1,0 +1,142 @@
+{
+  "teach": {
+    "tests": "TOPIK II oʻqib tushunish boʻlimi gapdagi grammatikadan boshlanadi. 1–2-savollarda boʻsh joyga mos qoʻshimcha yoki bogʻlovchini tanlaysiz. 3–4-savollarda tagiga chizilgan qismga maʼnosi eng yaqin ifodani topasiz. Oʻrta darajadagi grammatik shakllarni maʼnodosh guruhlarda oʻrganish foydali.",
+    "method": [
+      "Butun gapni oʻqing va ikki qism qanday bogʻlanganini aniqlang. Sabab, maqsad, qarama-qarshilik, shart yoki vaqt ifodalanganmi?",
+      "Zamon va maylni tekshiring. Oʻtmishdagi noxush natijaning sababini -는 바람에 yoki -는 탓에, maqsadni esa -기 위해서 ifodalashi mumkin.",
+      "Maʼnodosh ifodani topish uchun avval tagiga chizilgan qismni sodda qilib ayting. U «kerak», «tabiiy ravishda sodir boʻladi» yoki «qilishga arziydi» degan maʼnoni bildiryaptimi? Keyin mos variantni toping.",
+      "Grammatik shakllarni guruhlab oʻrganing. Masalan, 바람에 · 탓에 · 덕분에, 기 마련이다 · 는 법이다 va ㄹ 만하다 · ㄹ 가치가 있다."
+    ],
+    "traps": [
+      "Sababni bildirsa ham, natijaga munosabati mos kelmagan ifoda. 덕분에 ijobiy, 탓에 va 바람에 salbiy natija bilan keladi.",
+      "Grammatik jihatdan mos koʻrinsa ham, gapning qolgan qismidagi zamonga toʻgʻri kelmaydigan variantlar.",
+      "Oʻxshash koʻringan shakllar. -ㄹ 뻔하다 voqea sodir boʻlishiga sal qolganini, -고 말다 esa oxir-oqibat sodir boʻlganini aytadi."
+    ],
+    "phrases": [
+      {
+        "en": "… tufayli (kutilmagan, salbiy natija)"
+      },
+      {
+        "en": "… sharofati bilan"
+      },
+      {
+        "en": "…ish uchun"
+      },
+      {
+        "en": "… boʻlsa ham"
+      },
+      {
+        "en": "tabiiy ravishda shunday boʻladi"
+      },
+      {
+        "en": "qilishga arziydi"
+      },
+      {
+        "en": "oxir-oqibat …ib qoʻymoq"
+      },
+      {
+        "en": "… bilan barobar"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Boʻsh joyga eng mos ifodani tanlang.",
+        "explain": "Kech turish kutilmagan, noxush oqibatga, yaʼni ishga kechikishga sabab boʻldi. Mos shakl -는 바람에."
+      },
+      "walkthrough": [
+        "Kech turish → ishga kechikish. Sababdan salbiy natija kelib chiqdi.",
+        "-도록 maqsad yoki darajani, -더니 oʻzingiz kuzatgan oʻzgarishni, -려고 esa niyatni bildiradi.",
+        "-는 바람에 salbiy natijaning kutilmagan sababini bildiradi. Javob ①."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2rg-01": {
+      "promptEn": "Boʻsh joyga eng mos ifodani tanlang.",
+      "explain": "Imtihondan oʻtish oʻqishning maqsadi. Shuning uchun -기 위해서 («…ish uchun») mos. -기 때문에 ishlatilsa, imtihondan oʻtish sababga aylanadi.",
+      "vocab": [
+        {
+          "en": "imtihondan oʻtmoq"
+        }
+      ]
+    },
+    "tk-t2rg-02": {
+      "promptEn": "Boʻsh joyga eng mos ifodani tanlang.",
+      "explain": "Yordam ijobiy natijaga olib kelgan, demak, 덕분에 («… sharofati bilan») mos. 탓에 salbiy natijaga xos.",
+      "vocab": [
+        {
+          "en": "tugatmoq"
+        }
+      ]
+    },
+    "tk-t2rg-03": {
+      "promptEn": "Boʻsh joyga eng mos ifodani tanlang.",
+      "explain": "Yomgʻirga qaramay, oʻyin oʻtkazildi. -는데도 («… boʻlsa ham») gapga mos oʻtgan zamon shaklida keladi.",
+      "vocab": [
+        {
+          "en": "rejadagidek"
+        },
+        {
+          "en": "amalga oshmoq, davom etmoq"
+        }
+      ]
+    },
+    "tk-t2rg-04": {
+      "promptEn": "Boʻsh joyga eng mos ifodani tanlang.",
+      "explain": "Boshqa ishni qilish bilan bandlikning sababini -느라고 bildiradi. Qolgan variantlar «hatto … boʻlsa ham», «qancha koʻp … boʻlsa» va «…ishi bilanoq» degani.",
+      "vocab": [
+        {
+          "en": "ishga koʻmilib ketmoq"
+        },
+        {
+          "en": "materiallar, maʼlumotlar"
+        }
+      ]
+    },
+    "tk-t2rg-05": {
+      "promptEn": "Tagiga chizilgan qismga maʼnosi eng yaqin ifodani tanlang.",
+      "explain": "-기 마련이다 hodisa tabiiy ravishda yuz berishini bildiradi. Bu 당연하다, yaʼni bunday boʻlishi tabiiy degani.",
+      "vocab": [
+        {
+          "en": "xato"
+        },
+        {
+          "en": "tabiiy, kutiladigan"
+        }
+      ]
+    },
+    "tk-t2rg-06": {
+      "promptEn": "Tagiga chizilgan qismga maʼnosi eng yaqin ifodani tanlang.",
+      "explain": "-(으)ㄹ 만하다 ishni qilishga arzishini bildiradi. Bu yerda 볼 가치가 있다 bilan maʼnodosh.",
+      "vocab": [
+        {
+          "en": "qiymat, qadr"
+        }
+      ]
+    },
+    "tk-t2rg-07": {
+      "promptEn": "Tagiga chizilgan qismga maʼnosi eng yaqin ifodani tanlang.",
+      "explain": "-고 말다 va -아/어 버리다 bu yerda voqea afsuski sodir boʻlganini bildiradi. -ㄹ 뻔하다 esa sodir boʻlishiga oz qolganida ishlatiladi.",
+      "vocab": [
+        {
+          "en": "oxir-oqibat"
+        },
+        {
+          "en": "imtihondan oʻta olmaslik"
+        }
+      ]
+    },
+    "tk-t2rg-08": {
+      "promptEn": "Tagiga chizilgan qismga maʼnosi eng yaqin ifodani tanlang.",
+      "explain": "-는 셈이다 bir narsaning boshqasiga teng kelishini anglatadi. Bu yerda 쉬는 것과 마찬가지이다.",
+      "vocab": [
+        {
+          "en": "oʻn kun"
+        },
+        {
+          "en": "bir xil"
+        }
+      ]
+    }
+  }
+}

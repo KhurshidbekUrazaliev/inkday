@@ -1,0 +1,121 @@
+{
+  "teach": {
+    "tests": "13–16-savollarda suhbat, eʼlon yoki qisqa yangilikni tinglab, unga mos bitta fikrni tanlaysiz. Yangilik va eʼlonlarda sonlar, sanalar, sabab va shartlar koʻp uchraydi. Notoʻgʻri variantlarda shu tafsilotlardan biri oʻzgaradi.",
+    "method": [
+      "Avval variantlarni oʻqing va har birini tekshirishga yordam beradigan tafsilotning tagiga chizing.",
+      "Eʼlonlarda shartlarga quloq soling. -까지 «…gacha», 이상 «yoki undan ortiq», -에서만 «faqat …da» degani.",
+      "Yangiliklarda hodisaning sababi va u aniqlangan-aniqlanmaganiga eʼtibor bering. 원인을 조사하고 있다 sabab hali oʻrganilayotganini bildiradi.",
+      "Mos kelmaydigan variantlarni tinglash davomida chiqarib tashlang."
+    ],
+    "traps": [
+      "오후 6시까지 «kechki soat 6 gacha» degani. Buni kun boʻyi deb tushunish.",
+      "모든 과일 «barcha mevalar» degani. Chegirma barcha mahsulotlarga tegishli deb oʻylash.",
+      "Sabab oʻrganilayotgani (조사하고 있다) bilan sabab aniqlanganini (밝혀졌다) chalkashtirish."
+    ],
+    "phrases": [
+      {
+        "en": "doʻkonning ochilishi"
+      },
+      {
+        "en": "xarid qilmoq"
+      },
+      {
+        "en": "sabab"
+      },
+      {
+        "en": "aniqlanmoq, oshkor boʻlmoq"
+      },
+      {
+        "en": "pulni qaytarish"
+      },
+      {
+        "en": "kitoblarni mustaqil qaytarish qutisi"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Tinglang va mazmunga mos fikrni tanlang.",
+        "explain": "Erkak oxirida 저도 신청해야겠어요 deydi. Mashgʻulot tushlik paytida oʻtadi va pulini kompaniya toʻlaydi."
+      },
+      "walkthrough": [
+        "Mashgʻulot qachon boʻladi (tushlikdami yoki ishdan keyinmi), kim toʻlaydi va erkak nima qilmoqchi? Shu tafsilotlarni tekshiring.",
+        "점심시간에 deyilgan, shuning uchun ① xato. 회사에서 내 준대요 degan gap ② va ④ ni ham rad etadi.",
+        "저도 신청해야겠어요 degan gapga ③ mos keladi."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2lm-01": {
+      "promptEn": "Tinglang va mazmunga mos fikrni tanlang.",
+      "explain": "5만 원 이상 구매하신 고객께는 장바구니를 드립니다. Chegirma faqat mevalarga, kechki soat 6 gacha amal qiladi. Xarid sumkasini maʼlumot burchagidan olish mumkin.",
+      "vocab": [
+        {
+          "en": "xarid sumkasi"
+        },
+        {
+          "en": "maʼlumot burchagi"
+        }
+      ]
+    },
+    "tk-t2lm-02": {
+      "promptEn": "Tinglang va mazmunga mos fikrni tanlang.",
+      "explain": "30분 만에 꺼졌으며 yongʻin 30 daqiqada oʻchirilganini anglatadi. Hodisa tushdan keyin boʻlgan, hech kim jarohatlanmagan, aniq sabab hali oʻrganilmoqda.",
+      "vocab": [
+        {
+          "en": "yongʻin chiqmoq"
+        },
+        {
+          "en": "oʻt oʻchirish boʻlimi"
+        }
+      ]
+    },
+    "tk-t2lm-03": {
+      "promptEn": "Tinglang va mazmunga mos fikrni tanlang.",
+      "explain": "같은 디자인은 큰 사이즈가 없는데 deyiladi. Xuddi shu bichimning kattaroq oʻlchami yoʻq, shuning uchun erkak pulini qaytarishni soʻraydi.",
+      "vocab": [
+        {
+          "en": "chek, xarid kvitansiyasi"
+        },
+        {
+          "en": "pulini qaytarmoq"
+        }
+      ]
+    },
+    "tk-t2lm-04": {
+      "promptEn": "Tinglang va mazmunga mos fikrni tanlang.",
+      "explain": "Erkak sababini tushuntiradi. Bitta taom tayyorlashgani uchun masalliqlar doim yangi boʻladi.",
+      "vocab": [
+        {
+          "en": "diqqatni qaratmoq"
+        },
+        {
+          "en": "yangi, barra"
+        }
+      ]
+    },
+    "tk-t2lm-05": {
+      "promptEn": "Tinglang va mazmunga mos fikrni tanlang.",
+      "explain": "책 반납은 ... 무인 반납기를 이용해 주시기 바랍니다. Taʼmirlash ishlari faqat dushanbadan chorshanbagacha davom etadi. Faqat birinchi qavatdagi oʻquv zali yopiladi.",
+      "vocab": [
+        {
+          "en": "qavat"
+        },
+        {
+          "en": "asosiy kirish eshigi"
+        }
+      ]
+    },
+    "tk-t2lm-06": {
+      "promptEn": "Tinglang va mazmunga mos fikrni tanlang.",
+      "explain": "조용해서 공부가 잘돼요 degani joy tinch boʻlgani uchun oʻqishga qulayligini bildiradi. Avtobusda yigirma daqiqalik yoʻl, erkak koʻpincha oʻquv yurti oshxonasida ovqatlanadi.",
+      "vocab": [
+        {
+          "en": "yotoqxona"
+        },
+        {
+          "en": "ogʻirlik qilmoq, yuk boʻlmoq"
+        }
+      ]
+    }
+  }
+}

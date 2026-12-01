@@ -1,0 +1,122 @@
+{
+  "teach": {
+    "tests": "13–15-savollarda izohli matn yoki qisqa yangilikdan olingan toʻrtta gap (가)–(라) beriladi. TOPIK I dagidek, variantlarda boshlanish uchun faqat ikki gap taklif etiladi. Bu darajada olmoshlar (이, 이러한, 그), natija bildiruvchi soʻzlar (그 결과, 이에 따라) va sabab shakllari (-기 때문이다) bogʻlanishni koʻrsatadi.",
+    "method": [
+      "Variantlarda birinchi oʻrinda kelgan ikkita gapni tekshiring. Boshlovchi gap fakt yoki mavzuni tanishtirib, oldingi gapga tayanmaydi.",
+      "Boshqa gapdan keyin kelishi shart boʻlgan gaplarni toping. 이 때문에, 이에 따라, 그 결과, 그러나 va -기 때문이다 shunday ishoralardir.",
+      "Avval gaplarni juftlang, keyin juftliklarni birlashtiring.",
+      "Gaplarni topgan tartibingizda oʻqing. Mavzudan tushuntirishga, undan natijaga izchil oʻtilganini tekshiring."
+    ],
+    "traps": [
+      "이, 이러한 yoki 그 oldin aytilgan narsaga ishora qilsa, bunday gap matnni boshlay olmaydi.",
+      "-기 때문이다 bevosita oldingi gapning sababini tushuntiradi.",
+      "Ikki variantda faqat soʻnggi ikki gap joy almashishi mumkin. 따라서 yoki 이처럼 bilan berilgan xulosa oxirida keladi."
+    ],
+    "phrases": [
+      {
+        "en": "shu sababli"
+      },
+      {
+        "en": "shunga muvofiq"
+      },
+      {
+        "en": "natijada"
+      },
+      {
+        "en": "chunki, buning sababi"
+      },
+      {
+        "en": "shu tarzda, shunday qilib"
+      },
+      {
+        "en": "buning oʻrniga"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+        "explain": "Avval oʻtmishdagi holat (나), keyin oʻzgarish (가, 그러나), uning sababi (다, -기 때문이다) va natijasi (라, 이에 따라)."
+      },
+      "walkthrough": [
+        "Birinchi gap (나) yoki (가) boʻlishi mumkin. (가) 그러나 bilan boshlanadi, shuning uchun avval (나) keladi.",
+        "(가) dagi 그러나 (나) bilan qarama-qarshilikni koʻrsatadi. Tartib (나)-(가).",
+        "(다) odamlar nima uchun yolgʻiz sayohat qilishini tushuntiradi, shuning uchun (가) dan keyin keladi.",
+        "(라) dagi 이에 따라 natijani bildiradi. Bu oxirgi gap. Javob ①."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2ro-01": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Fakt (나), uning sababi (다, 이 빛 ... 때문이다), shundan kelib chiqqan maslahat (가, 이 때문에) va muqobil yoʻl (라, 대신).",
+      "vocab": [
+        {
+          "en": "xalaqit bermoq"
+        },
+        {
+          "en": "maslahat bermoq"
+        }
+      ]
+    },
+    "tk-t2ro-02": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Avval janob Kim tanishtiriladi (나), keyin uning orzusi (라, 하지만), qarori (가, 그래서) va hozirgi natija (다, 지금은) keladi.",
+      "vocab": [
+        {
+          "en": "ishdan ketmoq, tashlamoq"
+        },
+        {
+          "en": "orzu"
+        }
+      ]
+    },
+    "tk-t2ro-03": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Avval hodisa (나), keyin buvining munosabati (다), buni koʻrganlar (라, 그 모습) va voqeadan chiqarilgan saboq (가, 이처럼).",
+      "vocab": [
+        {
+          "en": "joyini boʻshatib bermoq"
+        },
+        {
+          "en": "tabassum qilmoq"
+        }
+      ]
+    },
+    "tk-t2ro-04": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Avval oʻzgarish (나), keyin xabar tarqalishi (라), raqamlar bilan natija (가, 그 결과) va qishloq aholisining fikri (다).",
+      "vocab": [
+        {
+          "en": "tanilmoq, dongʻi tarqalmoq"
+        },
+        {
+          "en": "jonlilik, gavjumlik"
+        }
+      ]
+    },
+    "tk-t2ro-05": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Fakt (나), nima uchun muhimligi (라, 그래서), eʼtiborli bir cheklov (다, 그런데) va maslahat (가, 따라서).",
+      "vocab": [
+        {
+          "en": "…dan tashkil topmoq"
+        },
+        {
+          "en": "singdirmoq, shimmoq"
+        }
+      ]
+    },
+    "tk-t2ro-06": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Avval ommalashayotgan holat (나), misollar (라), unda kimlar koʻproq qatnashishi (가, 이러한 현상) va sababi (다, 이들 yosh avlodga ishora qiladi).",
+      "vocab": [
+        {
+          "en": "egalik qilmoq"
+        },
+        {
+          "en": "ajralib turmoq"
+        }
+      ]
+    }
+  }
+}

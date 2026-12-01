@@ -1,0 +1,158 @@
+{
+  "teach": {
+    "tests": "9–12-savollarda eʼlon, diagramma yoki qisqa yangilik va toʻrtta fikr beriladi. Bittasi mazmunga mos keladi. Eʼlon qilingan imtihonlarda 9-savol eʼlon, 10-savol diagramma, 11–12-savollar qisqa yangiliklar haqida. Diagrammali savollardagi xato variantlar oʻrinlar tartibi, oʻzgarish yoʻnalishi yoki farq miqdorini buzib koʻrsatadi.",
+    "method": [
+      "Avval sarlavha va oʻlchov birligini oʻqing. Nima oʻlchangan, qaysi birlikda va qaysi guruh uchun?",
+      "Har bir variantda nazarda tutilgan ustun yoki nuqtalarni topib, raqamlarni solishtiring.",
+      "Taqqoslovchi soʻzlarga eʼtibor bering. 가장 «eng», 보다 «…dan koʻra», 두 배 «ikki baravar», 절반 «yarmi», 꾸준히 «izchil ravishda» degani.",
+      "Eʼlon va yangiliklarda sanalar, narxlar va shartlarni birma-bir tekshiring."
+    ],
+    "traps": [
+      "Eng yuqori va eng past qiymatni chalkashtirish. 가장 많다 va 가장 적다 oʻrin almashgan boʻlishi mumkin.",
+      "50% aniq yarmi, yaʼni 절반. 절반이 넘는다 yarmidan koʻp degani.",
+      "Umumiy oʻsish davomida bir marta pasayish boʻlsa, uni 꾸준히, yaʼni uzluksiz oʻsgan deb boʻlmaydi."
+    ],
+    "phrases": [
+      {
+        "en": "eng koʻp"
+      },
+      {
+        "en": "ikki baravar"
+      },
+      {
+        "en": "yarmi"
+      },
+      {
+        "en": "izchil ravishda"
+      },
+      {
+        "en": "koʻpaymoq, ortmoq"
+      },
+      {
+        "en": "kamaymoq"
+      },
+      {
+        "en": "ulush, nisbat"
+      },
+      {
+        "en": "javob bermoq"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Diagrammaga mos fikrni tanlang.",
+        "explain": "Uyda dam olish 45% ni tashkil etadi. Eng baland ustun shu."
+      },
+      "walkthrough": [
+        "Sarlavha 20–29 yoshdagilar dam olish kunlari nima qilishini koʻrsatadi. Natijalar foizda berilgan.",
+        "① dagi kino 22%, eng yuqori qiymatga ega emas. ② dagi xarid qilish (15%) sport bilan shugʻullanishdan (18%) kam.",
+        "④ da eng past oʻringa sport qoʻyilgan. Aslida xarid qilish eng kam (15%).",
+        "③ da uyda dam olish 45% bilan birinchi oʻrinda. Javob ③."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2rc-01": {
+      "promptEn": "Eʼlonga mos fikrni tanlang.",
+      "explain": "5 km masofaga qatnashish 무료, yaʼni bepul. Musobaqa yakshanba kuni, toʻlovlar masofaga qarab farq qiladi. Roʻyxatdan oʻtish 30-aprelda yakunlanadi.",
+      "vocab": [
+        {
+          "en": "qatnashish toʻlovi"
+        },
+        {
+          "en": "tadbir kuni"
+        }
+      ]
+    },
+    "tk-t2rc-02": {
+      "promptEn": "Diagrammaga mos fikrni tanlang.",
+      "explain": "20 → 27 → 35. Yigirma yil davomida izchil oʻsish kuzatilgan. 35 soni 27 ning ikki baravariga teng emas.",
+      "vocab": [
+        {
+          "en": "bir kishilik xonadon"
+        }
+      ]
+    },
+    "tk-t2rc-03": {
+      "promptEn": "Diagrammaga mos fikrni tanlang.",
+      "explain": "Masofa 20%, sogʻliq esa 10%. Birinchisini ikki baravar koʻp kishi tanlagan. Narx va masofani qoʻshganda aniq 50%, yaʼni yarmi chiqadi.",
+      "vocab": [
+        {
+          "en": "mezon"
+        },
+        {
+          "en": "qoʻshib hisoblamoq"
+        }
+      ]
+    },
+    "tk-t2rc-04": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "시민들의 요청에 따른 것이다 degani bu ish aholi iltimosiga binoan amalga oshirilishini anglatadi. Qatnov keyingi oydan boshlab faqat juma va shanba kunlari har 30 daqiqada boʻladi.",
+      "vocab": [
+        {
+          "en": "qatnovni amalga oshirmoq"
+        },
+        {
+          "en": "oraliq"
+        },
+        {
+          "en": "iltimos, soʻrov"
+        }
+      ]
+    },
+    "tk-t2rc-05": {
+      "promptEn": "Diagrammaga mos fikrni tanlang.",
+      "explain": "Ilovalardan erkaklarning ham, ayollarning ham 30% i foydalanadi. Erkaklarda eng ommabop usul onlayn maʼruzalar (40%), ayollarda oʻquv markazlari (45%).",
+      "vocab": [
+        {
+          "en": "xususiy oʻquv markazi"
+        },
+        {
+          "en": "maʼruza"
+        }
+      ]
+    },
+    "tk-t2rc-06": {
+      "promptEn": "Eʼlonga mos fikrni tanlang.",
+      "explain": "Kirish bepul, materiallar uchun alohida (별도) 5 000 von toʻlanadi. Faqat boshlangʻich sinf oʻquvchilari qatnashadi, mashgʻulot ertalab, yozilish telefon orqali.",
+      "vocab": [
+        {
+          "en": "alohida, qoʻshimcha"
+        },
+        {
+          "en": "kelish tartibida"
+        }
+      ]
+    },
+    "tk-t2rc-07": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "살려 줘 kabi yordam chaqirigʻi markazga ogohlantirish yuborilishiga sabab boʻladi. Karnay aholiga dorini qachon ichish kerakligini ham eslatadi. Tuman bu oy dasturni boshladi, bu yil 200 ta uyga karnay oʻrnatishni rejalashtirmoqda.",
+      "vocab": [
+        {
+          "en": "sunʼiy intellekt"
+        },
+        {
+          "en": "oʻrnatmoq"
+        },
+        {
+          "en": "dastur moʻljallangan kishilar"
+        }
+      ]
+    },
+    "tk-t2rc-08": {
+      "promptEn": "Matn mazmuniga mos keladigan fikrni tanlang.",
+      "explain": "Ishlaydigan odamlar kutubxonadan kechqurun foydalanishni soʻragan. Keyingi oydan boshlab ish kunlari faqat birinchi qavatdagi oʻquv zali soat 22:00 gacha ochiq boʻladi. Dam olish kunlari kutubxona avvalgidek soat 18:00 da yopiladi.",
+      "vocab": [
+        {
+          "en": "ish vaqti"
+        },
+        {
+          "en": "biroq, faqat"
+        },
+        {
+          "en": "oʻquv zali"
+        }
+      ]
+    }
+  }
+}

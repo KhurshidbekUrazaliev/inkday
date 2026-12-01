@@ -1,0 +1,120 @@
+{
+  "teach": {
+    "tests": "4–8-savollarda qisqa suhbat oʻrtasida toʻxtaydi. Oxirgi gapga mos javobni topib, suhbatni tabiiy davom ettiradigan variantni tanlaysiz.",
+    "method": [
+      "Oxirgi gapga eʼtibor bering. Unda yangilik, muammo, taklif, savol yoki xavotir bildirilganmi?",
+      "Qanday javob tabiiy boʻlishini oʻylab koʻring. Muammoga yechim taklif qilish yoki hamdardlik bildirish, yangilikka munosabat bildirish, xavotirlangan kishiga dalda berish mumkin.",
+      "Zamon va soʻzlovchini tekshiring. Davomi gapirayotgan kishiga ham, shu paytgacha sodir boʻlgan voqealarga ham mos kelishi kerak."
+    ],
+    "traps": [
+      "Oxirgi gapga emas, birinchi gapga javob beradigan variantlar.",
+      "Zamoni mos kelmagan javoblar. Masalan, erkak hali tugatmaganini aytganida 벌써 다 썼어요? deb soʻrash.",
+      "Suhbatdagi soʻzni takrorlasa ham, mazmunan suhbatni davom ettirmaydigan javoblar."
+    ],
+    "phrases": [
+      {
+        "en": "unda, shunday boʻlsa"
+      },
+      {
+        "en": "sogʻayganingizdan keyin"
+      },
+      {
+        "en": "hayajonlanmoq, asabiylashmoq"
+      },
+      {
+        "en": "…asiz (dalda berish uchun)"
+      },
+      {
+        "en": "siz uchun …ib beraymi?"
+      },
+      {
+        "en": "qurilish yoki taʼmirlash ishlari ketmoqda"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Tinglang va suhbatning eng tabiiy davomini tanlang.",
+        "explain": "Erkak oyogʻini jarohatlagani uchun bora olmaydi. Ayol sogʻaygach borishni taklif qilishi suhbatga mos."
+      },
+      "walkthrough": [
+        "Oxirgi gapda erkak borishni istashi, lekin oyogʻini jarohatlaganini aytadi. Bu muammo.",
+        "Hamdardlik bildirish yoki yangi reja taklif qilish oʻrinli javob boʻladi.",
+        "① yangi reja taklif qiladi. ② va ③ muammoni eʼtiborsiz qoldiradi, ④ esa uni notoʻgʻri tushunadi."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2ln-01": {
+      "promptEn": "Tinglang va suhbatning eng tabiiy davomini tanlang.",
+      "explain": "Ayol yechim taklif qiladi. Erkak 지금 가 볼게요 deb taklifni qabul qiladi.",
+      "vocab": [
+        {
+          "en": "hujjat"
+        },
+        {
+          "en": "buzilmoq"
+        }
+      ]
+    },
+    "tk-t2ln-02": {
+      "promptEn": "Tinglang va suhbatning eng tabiiy davomini tanlang.",
+      "explain": "Erkakka film zerikarli tuyulgan, shuning uchun ayol boshqa film koʻrishga qaror qiladi. ④ da erkak filmni hali koʻrmagan deb taxmin qilingan.",
+      "vocab": [
+        {
+          "en": "umid, kutilma"
+        },
+        {
+          "en": "zerikarli"
+        }
+      ]
+    },
+    "tk-t2ln-03": {
+      "promptEn": "Tinglang va suhbatning eng tabiiy davomini tanlang.",
+      "explain": "Avtoturargoh taʼmirlash uchun yopilgan. Erkak boshqa joy izlashi kerak.",
+      "vocab": [
+        {
+          "en": "mashinani qoʻymoq"
+        },
+        {
+          "en": "yertoʻla, yer osti"
+        }
+      ]
+    },
+    "tk-t2ln-04": {
+      "promptEn": "Tinglang va suhbatning eng tabiiy davomini tanlang.",
+      "explain": "Erkakka ayrim maʼlumotlar yetishmaydi. Ayol -아/어 드릴까요? deb oʻzidagilarni berishni taklif qiladi.",
+      "vocab": [
+        {
+          "en": "hisobot"
+        },
+        {
+          "en": "yetarli boʻlmagan"
+        }
+      ]
+    },
+    "tk-t2ln-05": {
+      "promptEn": "Tinglang va suhbatning eng tabiiy davomini tanlang.",
+      "explain": "Ayol hayajonlanyapti, erkak unga dalda beradi. ② ning zamoni mos kelmaydi, chunki taqdimot ertaga.",
+      "vocab": [
+        {
+          "en": "taqdimot"
+        },
+        {
+          "en": "hayajonlanmoq, asabiylashmoq"
+        }
+      ]
+    },
+    "tk-t2ln-06": {
+      "promptEn": "Tinglang va suhbatning eng tabiiy davomini tanlang.",
+      "explain": "Uchrashuv kutubxonaning seminar xonasiga koʻchirilgan. Xona qayerdaligini soʻrash tabiiy. Uchrashuv oʻtkaziladi, faqat joyi oʻzgargan.",
+      "vocab": [
+        {
+          "en": "toʻgarak"
+        },
+        {
+          "en": "seminar xonasi"
+        }
+      ]
+    }
+  }
+}

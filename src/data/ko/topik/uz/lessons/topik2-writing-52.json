@@ -1,0 +1,69 @@
+{
+  "teach": {
+    "tests": "52-savolda qisqa tushuntirish matnidagi ikkita boʻsh joyni toʻldirasiz. Har bir boʻsh joy qatnashgan gapni toʻliq oʻqing. Gap tugasa, matnning oddiy yozma uslubiga mos qoʻshimcha kerak. Gap oʻrtasida esa keyingi bosma soʻzlarga ulovchi shakl kerak boʻlishi mumkin.",
+    "method": [
+      "Xatboshining asosiy fikrini toping. Unda nima tushuntirilgan yoki qaysi fikr asoslangan?",
+      "Boʻsh joy yonidagi bogʻlovchi yoki qoʻshimchani oʻqing. 그러나 qarama-qarshilik, 따라서 xulosa, -면 natija, 오히려 esa kutilganining aksini talab qiladi.",
+      "Atrofidagi fikrlarga tayanib yetishmayotgan mazmunni tanlang, keyin yozganingizni toʻliq gap ichida oʻqing.",
+      "Boʻsh joy qayerda tugashini tekshiring. Gap tugasa, oddiy yozma uslubdagi yakunlovchi shaklni, davom etsa, bogʻlovchi shaklni yozing."
+    ],
+    "traps": [
+      "Hurmat shaklidagi yakun oddiy tushuntirish matnining uslubini buzishi mumkin. Gap oʻrtasidagi boʻsh joyga nuqta qoʻyish esa undan keyingi bosma qismni uzib qoʻyadi.",
+      "Oʻzi toʻgʻri boʻlsa ham, bogʻlovchidan kelib chiqmaydigan fikr.",
+      "Fikrni davom ettirish oʻrniga boʻsh joydan oldingi gapni takrorlash."
+    ],
+    "phrases": [
+      {
+        "en": "…gan maʼqul"
+      },
+      {
+        "en": "…a olmoq, mumkin boʻlmoq"
+      },
+      {
+        "en": "natijada …adigan boʻlmoq"
+      },
+      {
+        "en": "…maydi"
+      },
+      {
+        "en": "…ishi kerak"
+      },
+      {
+        "en": "…ishi ehtimol"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "㉠ va ㉡ uchun -다 uslubida bittadan gap yozing.",
+        "explain": "오히려 ovozni koʻtarishning aksini, yaʼni uni pasaytirishni talab qiladi. ㉡ da vazmin gapirish oqibati aytiladi. Suhbatdosh ham tinchlanadi."
+      },
+      "walkthrough": [
+        "Asosiy fikr shuki, javoban ovozni koʻtarish janjalni kuchaytiradi.",
+        "㉠ 오히려 («aksincha») dan keyin keladi. Qarama-qarshi harakat ovozni pasaytirish, maslahat shakli esa -는 것이 좋다.",
+        "㉡ dagi gap «xotirjam gapirsangiz, suhbatdosh ham…» degan fikrni toʻldiradi. U ham tinchlanadi (-게 된다)."
+      ]
+    }
+  },
+  "items": {
+    "tk-t2w2-01": {
+      "promptEn": "㉠ va ㉡ uchun -다 uslubida bittadan gap yozing.",
+      "explain": "하지만 taʼsirning cheklanganini, yaʼni uzoq davom etmasligini bildiradi. 그래서 har safar shirinlikka qoʻl choʻzishning oqibatini keltiradi."
+    },
+    "tk-t2w2-02": {
+      "promptEn": "㉠ va ㉡ uchun -다 uslubida bittadan gap yozing.",
+      "explain": "㉠ 제대로 이해할 수 있다 bilan bogʻlanishi kerak. Sekin oʻqish shartligini -아/어야 ifodalaydi. 반면에 esa qarama-qarshi holatni kiritadi. Yengil romanlarni tez oʻqisa ham boʻladi."
+    },
+    "tk-t2w2-03": {
+      "promptEn": "㉠ va ㉡ uchun -다 uslubida bittadan gap yozing.",
+      "explain": "그러나 ortiqcha suvning zararini keltiradi. Ildiz chiriydi. 따라서 har bir oʻsimlikning ehtiyojiga qarab sugʻorish maslahatini boshlab beradi."
+    },
+    "tk-t2w2-04": {
+      "promptEn": "㉠ va ㉡ uchun -다 uslubida bittadan gap yozing.",
+      "explain": "㉠ zich jadvalning birinchi muammosini koʻrsatadi. 그러므로 xulosaga olib keladi. Rejada boʻsh vaqt qoldirish kerak."
+    },
+    "tk-t2w2-05": {
+      "promptEn": "㉠ va ㉡ uchun -다 uslubida bittadan gap yozing.",
+      "explain": "㉠ da qoʻllanmani oʻqimaslikning xavfi beriladi. Keyingi 그러나 esa odamlarning amalda nima qilishini bildiradi. Ular qoʻllanmani oʻqimaydi."
+    }
+  }
+}
