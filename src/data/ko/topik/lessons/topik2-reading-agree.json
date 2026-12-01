@@ -1,0 +1,59 @@
+{
+  "teach": {
+    "tests": "Q32–34 each give an informative passage, often on history, science, culture or society, and ask which statement agrees with it (내용이 같은 것). The texts are dense and use written vocabulary, but the task is checking facts, not judging opinions.",
+    "method": [
+      "Read the options first and mark the key word in each: a name, a number, a time or a cause.",
+      "Find the sentence that talks about each key word and compare the details: who, when, how many, and which way the cause runs.",
+      "Watch the words that change a meaning: 처음 (first), 오직 (only), 아직 (still), 더 이상 (no longer), 반드시 (always, without fail).",
+      "The right option usually says the same thing in other words: 늘었다 for 증가했다, 익숙하다 for 자주 하다."
+    ],
+    "traps": [
+      "Cause and effect swapped: \"A because of B\" rewritten as \"B because of A\".",
+      "Changed time or order words: 처음 for 마지막, 1446년 for 1443년.",
+      "Facts that are true in the world but not stated in this passage."
+    ],
+    "phrases": [
+      { "ko": "기록", "en": "record" }, { "ko": "널리", "en": "widely" }, { "ko": "오늘날", "en": "today, nowadays" },
+      { "ko": "처음", "en": "the first time" }, { "ko": "비롯되다", "en": "to originate" }, { "ko": "짐작하다", "en": "to estimate, guess" },
+      { "ko": "일치하다", "en": "to agree, match" }
+    ],
+    "example": {
+      "item":
+        { "id": "tk-t2re-ex", "type": "choice", "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.", "promptEn": "Choose the statement that agrees with the passage.",
+          "passage": "한글은 1443년 조선의 세종이 만들고 1446년에 '훈민정음'이라는 이름으로 널리 알렸다. 당시에는 한자를 배우기 어려워 글을 읽지 못하는 백성이 많았다. 세종은 백성들이 쉽게 배워 자신의 뜻을 글로 나타낼 수 있도록 새로운 글자를 만들었다. 오늘날 한국에서는 한글이 반포된 10월 9일을 한글날로 정해 기념하고 있다.",
+          "options": ["한글은 1446년에 처음 만들어졌다.", "세종 때에는 한자를 쉽게 배울 수 있었다.", "한글날은 한글이 반포된 날을 기념한다.", "한글은 한자를 더 잘 배우기 위해 만들어졌다."], "answer": 2,
+          "explain": "반포된 10월 9일을 한글날로 정해: Hangeul Day marks the day it was announced." },
+      "walkthrough": [
+        "Key words in the options: 1446년 처음, 한자를 쉽게, 한글날, 한자를 배우기 위해.",
+        "1443 is when it was made and 1446 when it was announced, so ① swaps the dates. Hanja was hard to learn, so ② is reversed, and ④ gets the purpose wrong.",
+        "10월 9일, the day it was announced (반포된), is Hangeul Day: ③."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t2re-01", "type": "choice", "skillTag": "topik2-reading-agree", "points": 2, "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.", "promptEn": "Choose the statement that agrees with the passage.",
+      "passage": "꿀벌은 꿀이 있는 곳을 찾으면 벌집으로 돌아와 독특한 춤을 춘다. 이 춤을 통해 다른 벌들에게 꿀이 있는 곳의 방향과 거리를 알려 준다. 꽃이 가까이 있을 때는 원을 그리며 돌고, 멀리 있을 때는 몸을 흔들며 8자 모양으로 움직인다. 이러한 사실은 오스트리아의 과학자 카를 폰 프리슈가 오랜 관찰을 통해 밝혀냈으며, 그는 이 연구로 1973년 노벨상을 받았다.",
+      "options": ["꿀벌은 꽃이 멀리 있을 때 원을 그리며 돈다.", "꿀벌은 춤으로 꿀이 있는 곳의 위치를 알린다.", "프리슈는 꿀벌의 춤을 짧은 시간에 밝혀냈다.", "꿀벌은 꿀을 찾으면 다른 벌집으로 옮겨 간다."], "answer": 1,
+      "explain": "다른 벌들에게 꿀이 있는 곳의 방향과 거리를 알려 준다: the dance tells the others where the food is. Circles are for nearby flowers, the discovery took long observation, and the bee returns to its own hive.", "vocab": [{ "ko": "벌집", "en": "beehive" }, { "ko": "관찰", "en": "observation" }, { "ko": "밝혀내다", "en": "to find out, reveal" }] },
+    { "id": "tk-t2re-02", "type": "choice", "skillTag": "topik2-reading-agree", "points": 2, "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.", "promptEn": "Choose the statement that agrees with the passage.",
+      "passage": "김장은 겨울 동안 먹을 김치를 한꺼번에 많이 담그는 일이다. 채소를 구하기 어려운 겨울을 준비하기 위해 주로 늦가을에 한다. 김장은 혼자 하기 힘든 일이어서 예로부터 가족과 이웃이 모여 함께 김치를 담그고 나누어 왔다. 이러한 나눔의 문화를 인정받아 김장 문화는 2013년 유네스코 인류무형문화유산으로 등재되었다.",
+      "options": ["김장은 주로 이른 봄에 한다.", "김장 문화는 2013년에 처음 시작되었다.", "김장은 이웃과 함께 하며 나누는 전통이 있다.", "겨울에는 채소를 쉽게 구할 수 있어서 김장을 한다."], "answer": 2,
+      "explain": "가족과 이웃이 모여 함께 김치를 담그고 나누어 왔다: families and neighbours make it and share it together. Kimjang is in late autumn, 2013 is the year of the UNESCO listing, and it exists because vegetables are scarce in winter.", "vocab": [{ "ko": "한꺼번에", "en": "all at once" }, { "ko": "등재되다", "en": "to be inscribed on a list" }, { "ko": "나눔", "en": "sharing" }] },
+    { "id": "tk-t2re-03", "type": "choice", "skillTag": "topik2-reading-agree", "points": 2, "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.", "promptEn": "Choose the statement that agrees with the passage.",
+      "passage": "점자는 손가락으로 만져서 읽을 수 있도록 종이 위에 작은 점을 볼록하게 찍어 만든 글자이다. 한글 점자는 교사였던 박두성이 시각 장애인 학생들을 위해 만들어 1926년에 '훈맹정음'이라는 이름으로 발표하였다. 한글 점자는 여섯 개의 점을 조합하여 자음과 모음을 나타낸다. 오늘날에는 엘리베이터 버튼이나 공공시설의 안내판 등 생활 곳곳에서 점자를 찾아볼 수 있다.",
+      "options": ["점자는 눈으로 보고 읽는 글자이다.", "한글 점자는 여덟 개의 점으로 이루어져 있다.", "점자는 아직 공공시설에서 찾아보기 어렵다.", "박두성은 시각 장애인 학생들을 위해 한글 점자를 만들었다."], "answer": 3,
+      "explain": "박두성이 시각 장애인 학생들을 위해 만들어: he made it for his blind students. Braille is read by touch, uses six dots, and is found in many public places today.", "vocab": [{ "ko": "볼록하다", "en": "raised, bulging" }, { "ko": "시각 장애인", "en": "blind person" }, { "ko": "조합하다", "en": "to combine" }] },
+    { "id": "tk-t2re-04", "type": "choice", "skillTag": "topik2-reading-agree", "points": 2, "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.", "promptEn": "Choose the statement that agrees with the passage.",
+      "passage": "나무를 가로로 자르면 둥근 고리 모양의 무늬를 볼 수 있는데 이것을 나이테라고 한다. 사계절이 뚜렷한 지역의 나무는 봄과 여름에 빨리 자라고 가을과 겨울에는 천천히 자라기 때문에 일 년에 하나씩 나이테가 생긴다. 그래서 나이테의 수를 세면 나무의 나이를 알 수 있다. 또한 나이테의 간격을 보면 그해의 날씨가 나무가 자라기에 좋았는지도 짐작할 수 있다. 반면에 일 년 내내 기온이 비슷한 열대 지역의 나무에는 나이테가 뚜렷하게 나타나지 않는 경우가 많다.",
+      "options": ["나이테의 간격으로 그해의 날씨를 짐작할 수 있다.", "나이테는 한 해에 두 개씩 생긴다.", "열대 지역의 나무는 나이테가 더 뚜렷하다.", "나무는 겨울에 가장 빨리 자란다."], "answer": 0,
+      "explain": "나이테의 간격을 보면 그해의 날씨가 ... 좋았는지도 짐작할 수 있다: ring spacing hints at that year's weather. One ring forms a year, tropical trees often lack clear rings, and growth is slow in winter.", "vocab": [{ "ko": "간격", "en": "spacing, interval" }, { "ko": "짐작하다", "en": "to estimate, guess" }, { "ko": "뚜렷하다", "en": "clear, distinct" }] },
+    { "id": "tk-t2re-05", "type": "choice", "skillTag": "topik2-reading-agree", "points": 2, "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.", "promptEn": "Choose the statement that agrees with the passage.",
+      "passage": "온돌은 아궁이에서 불을 때면 그 열기가 방바닥 아래의 길을 지나면서 바닥을 데우는 한국의 전통 난방 방식이다. 바닥이 한번 데워지면 불이 꺼진 뒤에도 오랫동안 따뜻함이 유지된다. 이 때문에 한국 사람들은 예로부터 바닥에 앉거나 누워서 생활하는 데 익숙하다. 오늘날 아파트에서는 아궁이 대신 바닥 아래에 설치한 관으로 따뜻한 물을 보내 같은 효과를 낸다.",
+      "options": ["온돌은 벽을 데워서 방을 따뜻하게 한다.", "온돌은 불이 꺼지면 바로 차가워진다.", "오늘날 아파트에서는 온돌을 쓸 수 없다.", "온돌은 한국 사람들이 바닥에서 생활하는 방식과 관련이 있다."], "answer": 3,
+      "explain": "이 때문에 ... 바닥에 앉거나 누워서 생활하는 데 익숙하다: the warm floor is why Koreans are used to living at floor level. The floor is heated, the warmth lasts, and apartments use hot-water pipes for the same effect.", "vocab": [{ "ko": "아궁이", "en": "fire hole of an ondol furnace" }, { "ko": "데우다", "en": "to heat, warm" }, { "ko": "관", "en": "pipe" }] },
+    { "id": "tk-t2re-06", "type": "choice", "skillTag": "topik2-reading-agree", "points": 2, "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.", "promptEn": "Choose the statement that agrees with the passage.",
+      "passage": "'사람 도서관'은 책 대신 사람을 빌려주는 도서관이다. 2000년 덴마크에서 처음 시작되어 지금은 여러 나라에서 열리고 있다. 이곳에서 독자는 목록을 보고 이야기를 듣고 싶은 '사람 책'을 골라 정해진 시간 동안 직접 대화를 나눈다. '사람 책'은 주로 편견이나 오해를 받기 쉬운 경험을 가진 사람들이다. 독자들은 대화를 통해 자신이 가지고 있던 편견을 돌아보게 된다.",
+      "options": ["사람 도서관에서는 책과 사람을 함께 빌려준다.", "사람 도서관은 한국에서 처음 시작되었다.", "독자는 '사람 책'과 직접 이야기를 나눈다.", "'사람 책'은 도서관 직원 중에서 정한다."], "answer": 2,
+      "explain": "정해진 시간 동안 직접 대화를 나눈다: readers talk with the person. It lends people instead of books, it began in Denmark, and the \"books\" are people whose experiences often meet prejudice.", "vocab": [{ "ko": "편견", "en": "prejudice" }, { "ko": "오해", "en": "misunderstanding" }, { "ko": "돌아보다", "en": "to look back on" }] }
+  ]
+}

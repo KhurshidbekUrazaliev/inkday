@@ -4,7 +4,8 @@
     "method": [
       "Circle the concrete nouns and verbs: 충전 (charging), 들고 다니다 (carry), 정수 (purified water).",
       "Ask what product or purpose all of them point to.",
-      "For notices, separate the purpose from the details: 점검 (inspection) or 안내 (guide), 모집 (recruiting) or 판매 (sale)."
+      "For notices, separate the purpose from the details: 점검 (inspection) or 안내 (guide), 모집 (recruiting) or 판매 (sale).",
+      "For a campaign (Q7), name the behaviour it asks for: sorting rubbish is 환경 보호, walking every day is 건강 관리. For a practical text (Q8), name the kind of text: booking steps (예약 방법), rules (관람 규칙, 주의 사항) or how to apply (신청 방법)."
     ],
     "traps": [
       "Options that match one word but not the whole slogan.",
@@ -61,6 +62,14 @@
     { "id": "tk-t2ra-08", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
       "notice": { "style": "ad", "body": "피곤한 하루 끝에\n누우면 바로 잠드는 편안함" },
       "options": ["침대", "의자", "커피", "운동화"], "answer": 0,
-      "explain": "Lying down at the end of a tiring day and falling asleep at once: a bed.", "vocab": [{ "ko": "눕다", "en": "to lie down" }, { "ko": "잠들다", "en": "to fall asleep" }] }
+      "explain": "Lying down at the end of a tiring day and falling asleep at once: a bed.", "vocab": [{ "ko": "눕다", "en": "to lie down" }, { "ko": "잠들다", "en": "to fall asleep" }] },
+    { "id": "tk-t2ra-09", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "body": "원하시는 날짜와 시간을 선택하신 후 인원을 입력해 주십시오.\n확인 문자를 받으시면 완료됩니다." },
+      "options": ["환불 안내", "행사 소개", "예약 방법", "이용 시간"], "answer": 2,
+      "explain": "Choose a date and time, enter the number of people, wait for the confirmation text: the steps for making a booking.", "vocab": [{ "ko": "인원", "en": "number of people" }, { "ko": "입력하다", "en": "to enter (data)" }, { "ko": "완료", "en": "completion" }] },
+    { "id": "tk-t2ra-10", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "body": "음식물은 가지고 들어오실 수 없습니다.\n휴대 전화는 진동으로 바꿔 주십시오.\n공연 중 사진 촬영은 하실 수 없습니다." },
+      "options": ["공연 일정", "할인 안내", "좌석 안내", "관람 규칙"], "answer": 3,
+      "explain": "No food, phones on vibrate, no photos: rules for the audience at a show.", "vocab": [{ "ko": "진동", "en": "vibrate mode" }, { "ko": "촬영", "en": "filming, taking photos" }, { "ko": "관람", "en": "watching a show or exhibition" }] }
   ]
 }

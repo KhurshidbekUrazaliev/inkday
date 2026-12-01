@@ -98,13 +98,14 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | B11 | **Tests and accessibility**: Testing Library tests for the lesson player, test runner (timer, submit, results) and notebook; extend `e2e/` scans to every TOPIK route, both themes and viewports | Builder | L9, L13 | done |
 | B12 | **Sharing cards** for `/topik`, the three skill tracks, guide, tests, plan and resources in `scripts/make-images.cjs`, JPEG under 60 KB | Builder | L8 | done |
 | B13 | **Performance**: TOPIK code and data load only on TOPIK pages; the main bundle must not grow by more than 5 KB gzip. Measure Home and `/topik` on mobile Lighthouse and report in `.github/PERFORMANCE.md` | Builder | L9 | done |
+| L15 | **Question types from B8**: TOPIK II reading Q19–24, Q32–34 and Q42–43 as four new lessons; more practice for TOPIK II reading Q5–12 and Q44–50, TOPIK I reading Q51–52 and Q69–70, TOPIK I listening Q27–28 and TOPIK II listening Q27–30 and Q39–40, with recordings | Lead | B8 | done |
 
 ### Lesson plan (L10–L12; B8 checks it)
 
 - **TOPIK I listening**: answer the question (Q1–4), next line (Q5–6), where are they (Q7–10), what are they talking about (Q11–14), choose the picture (Q15–16), same content (Q17–21), the speaker's main thought (Q22–24), longer talks: purpose, reason and details (Q25–30).
 - **TOPIK I reading**: what is it about (Q31–33), fill the blank (Q34–39), notices and ads: which is not true (Q40–42), same content (Q43–45), main idea (Q46–48), longer passages: blanks, order, insertion, purpose and details (Q49–70).
 - **TOPIK II listening**: pictures and graphs (Q1–3), next line (Q4–8), next action (Q9–12), same content (Q13–16), central thought (Q17–20), paired items: interviews, lectures, debates, documentaries (Q21–50).
-- **TOPIK II reading**: grammar in context and similar meaning (Q1–4), ads and notices (Q5–8), graphs and notices (Q9–12), sentence order (Q13–15), blanks (Q16–18, Q28–31), headlines (Q25–27), central idea (Q35–38), sentence insertion (Q39–41), long passages: attitude, purpose, details (Q42–50).
+- **TOPIK II reading**: grammar in context and similar meaning (Q1–4), ads and notices (Q5–8), graphs and notices (Q9–12), sentence order (Q13–15), blanks (Q16–18, Q28–31), linking words and topic (Q19–20), idioms (Q21–22), stories: feelings and conclusions (Q23–24, Q42–43), headlines (Q25–27), matching statements (Q32–34), central idea (Q35–38), sentence insertion (Q39–41), long passages: gap, topic, attitude, purpose, details (Q44–50).
 - **TOPIK II writing**: Q51 practical text, Q52 explanatory paragraph, Q53 describe a chart in 200–300 characters, Q54 argumentative essay in 600–700 characters, written style, 원고지 rules.
 
 ## File ownership
@@ -141,20 +142,20 @@ _(format: `- [from → to] request (status)`)_
 
 The [question-type map](docs/TOPIK-QUESTION-TYPES.md) gives the paper and question numbers behind these lesson requests.
 
-- [Builder → Lead] L10 listening Q27 asks for the conversation topic. Include it alongside purpose at Q25, reason at Q29 and detail checks at Q26, Q28 and Q30. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
-- [Builder → Lead] L10 reading Q52 asks for the topic of a shared passage. Include it in the Q49–70 lesson. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
-- [Builder → Lead] L10 reading Q57 and Q58 each present a separate set of sentences to order. Give each its own text when building the longer reading set. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
-- [Builder → Lead] L10 reading Q70 asks learners to draw a supported conclusion. Include inference alongside the stated-detail questions. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
-- [Builder → Lead] L11 listening Q21–50 pairs two different tasks on one recording. Use the per-question map for speaker intention, role, attitude, prior context and manner of speaking as well as topic and detail. Allow the observed variants at Q44 and Q50. (partly done: B10 added intention, attitude, prior context and manner of speaking to the guide; items cover topic, detail, attitude and activity. Items for intention, role and prior context are still open)
-- [Builder → Lead] L11 reading Q5–8 asks what the material is about. Include campaign themes at Q7 and the function of practical instructions at Q8 alongside the advertised product and place at Q5–6. (open)
-- [Builder → Lead] L11 reading Q11–12 matches claims against short prose passages. Use a notice for Q9 and a graph for Q10. (open)
-- [Builder → Lead] L11 reading Q19–20 is missing. Add a shared passage with a linking-expression gap and a main-topic question. (open)
-- [Builder → Lead] L11 reading Q21–22 is missing. Pair an idiom in context with a stated-detail question. (open)
-- [Builder → Lead] L11 reading Q23–24 is missing. Pair a character's feelings with a stated-detail question. (open)
-- [Builder → Lead] L11 reading Q32–34 is missing. Add passages that ask which statement agrees with the text. (open)
-- [Builder → Lead] L11 reading Q42–43 asks about a character's feelings and a supported conclusion. Distinguish these from the author's attitude at Q46 and stated details at Q47 and Q50. (open)
-- [Builder → Lead] L11 reading Q44 and Q49 require gap completion within a shared passage. Include those slots in the long-passage lesson. (open)
-- [Builder → Lead] L11 reading Q45 asks for the main topic of the same passage as Q44. Include that skill in the long-passage lesson. (open)
+- [Builder → Lead] L10 listening Q27 asks for the conversation topic. Include it alongside purpose at Q25, reason at Q29 and detail checks at Q26, Q28 and Q30. (done: `tk-t1ll-07` to `-10`, two recorded conversations)
+- [Builder → Lead] L10 reading Q52 asks for the topic of a shared passage. Include it in the Q49–70 lesson. (done: `tk-t1rl-07`, `-08`)
+- [Builder → Lead] L10 reading Q57 and Q58 each present a separate set of sentences to order. Give each its own text when building the longer reading set. (done: the order lesson and both TOPIK I mocks give each ordering task its own sentences)
+- [Builder → Lead] L10 reading Q70 asks learners to draw a supported conclusion. Include inference alongside the stated-detail questions. (done: `tk-t1rl-09`, `-10`)
+- [Builder → Lead] L11 listening Q21–50 pairs two different tasks on one recording. Use the per-question map for speaker intention, role, attitude, prior context and manner of speaking as well as topic and detail. Allow the observed variants at Q44 and Q50. (done: intention, role and prior context in `tk-t2lp-09` to `-14`, three recordings)
+- [Builder → Lead] L11 reading Q5–8 asks what the material is about. Include campaign themes at Q7 and the function of practical instructions at Q8 alongside the advertised product and place at Q5–6. (done: campaign and practical-text guidance, `tk-t2ra-09`, `-10`)
+- [Builder → Lead] L11 reading Q11–12 matches claims against short prose passages. Use a notice for Q9 and a graph for Q10. (done: `tk-t2rc-07`, `-08`)
+- [Builder → Lead] L11 reading Q19–20 is missing. Add a shared passage with a linking-expression gap and a main-topic question. (done: new lesson `topik2-reading-linking`)
+- [Builder → Lead] L11 reading Q21–22 is missing. Pair an idiom in context with a stated-detail question. (done: new lesson `topik2-reading-idiom`)
+- [Builder → Lead] L11 reading Q23–24 is missing. Pair a character's feelings with a stated-detail question. (done: new lesson `topik2-reading-story`)
+- [Builder → Lead] L11 reading Q32–34 is missing. Add passages that ask which statement agrees with the text. (done: new lesson `topik2-reading-agree`)
+- [Builder → Lead] L11 reading Q42–43 asks about a character's feelings and a supported conclusion. Distinguish these from the author's attitude at Q46 and stated details at Q47 and Q50. (done: feelings and conclusions in `topik2-reading-story`)
+- [Builder → Lead] L11 reading Q44 and Q49 require gap completion within a shared passage. Include those slots in the long-passage lesson. (done: `tk-t2rl-07`, `-10`)
+- [Builder → Lead] L11 reading Q45 asks for the main topic of the same passage as Q44. Include that skill in the long-passage lesson. (done: `tk-t2rl-08`)
 - [Builder → Lead] L12 writing needs task-specific register guidance. For Q51, teach the level of politeness appropriate to the recipient. Model plain expository endings in Q53–54. (done in B10)
 - [Builder → Lead] L12 writing Q53 also accepts a qualitative diagram as source material in the official guide. Teach how to report relationships as well as numerical trends. (done in B10)
 - [Builder → Lead] Update the manuscript-paper tool and lesson to distinguish paired lowercase Latin letters from full-cell capitals and to describe wide punctuation and spacing after question marks and exclamation marks. [Manuscript guide](https://exam.topik.go.kr/nasdata/webnas/raonkeditordata/uploadId/2024/02/20240227_175447974_51977.pdf) · [Letter case examples](https://wongoji.com/rules) (done: page rules and lesson steps updated)
@@ -184,5 +185,6 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 02:53 UTC | Builder | B9 | Started engine tests against the published TOPIK implementation while L7 is in progress.
 - 2026-12-01 02:56 UTC | Builder | B9 | Added 48 engine tests and corrected writing feedback and manuscript layout regressions. Submitted for review.
 - 2026-12-01 | Lead | B8, B9 | Merged PR #15 and PR #16. Closed the two B9 requests (원고지 rules for lowercase pairs, ?/! spacing and long marks; the essay copy check now reads the introduction and the guiding points). B8 content requests that need new items stay open: TOPIK II reading Q5–8, Q11–12, Q19–24, Q32–34, Q42–45 and Q49, plus practice items for TOPIK I Q27, Q52, Q57–58 and Q70.
+- 2026-12-01 | Lead | L15 | Built every question type B8 found missing: four TOPIK II reading lessons (linking words, idioms, stories, matching statements) and 49 new items in total, with five new recordings checked by Whisper. The bank is now 40 lessons and 416 items; `node scripts/check-topik.mjs` reports 0 problems. All B8 requests are closed.
 - 2026-12-01 04:41 UTC | Builder | B9 | Reopened writing feedback and manuscript layout to reproduce a missed polite ending and an opening bracket sharing the previous row’s last cell.
 - 2026-12-01 04:45 UTC | Builder | B9 | Fixed polite-ending feedback across missing sentence separators and wrapped opening brackets with their text at the right margin. Added 21 regression cases, including noun headings, quoted speech and closing punctuation. All 151 unit and component tests passed.
