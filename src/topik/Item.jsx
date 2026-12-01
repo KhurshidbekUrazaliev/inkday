@@ -1,0 +1,182 @@
+import { Check, Close } from '../components/Icons.jsx';
+import { isCorrect } from '../lib/topik.js';
+import { Chart } from './Chart.jsx';
+import { Clip } from './Clip.jsx';
+import { imageUrl } from './data.js';
+import { WritingTask } from './Writing.jsx';
+
+export const MARKS = ['①', '②', '③', '④'];
+const SPEAKER = { 남: 'Man', 여: 'Woman', 안내: 'Announcer' };
+
+/** A notice, ticket, message or ad, laid out like the printed ones in the test. */
+function Notice({ notice }) {
+  return (
+    <div className={`notice notice--${notice.style ?? 'board'}`} lang="ko">
+      {notice.title && <p className="notice__title">{notice.title}</p>}
+      {notice.lines?.length > 0 && (
+        <dl className="notice__lines">
+          {notice.lines.map((line, i) => {
+            const [term, ...rest] = line.split(':');
+            return rest.length ? (
+              <div key={i}><dt>{term.trim()}</dt><dd>{rest.join(':').trim()}</dd></div>
+            ) : (
+              <div key={i} className="notice__plain"><dd>{line}</dd></div>
+            );
+          })}
+        </dl>
+      )}
+      {notice.body && <p className="notice__body">{notice.body}</p>}
+      {notice.footer && <p className="notice__footer">{notice.footer}</p>}
+    </div>
+  );
+}
+
+/** Text with the blank "(   )" and gap markers ㉠–㉣ drawn as visible slots. */
+function Rich({ text }) {
+  const parts = text.split(/(\(\s*\)|㉠|㉡|㉢|㉣|\(가\)|\(나\)|\(다\)|\(라\))/);
+  return parts.map((p, i) =>
+    /^\(\s*\)$/.test(p) ? <span key={i} className="blank" aria-label="blank">(&emsp;&emsp;)</span>
+      : /^[㉠㉡㉢㉣]$/.test(p) ? <span key={i} className="gap">{p}</span>
+        : /^\([가나다라]\)$/.test(p) ? <b key={i} className="tag">{p}</b>
+          : p,
+  );
+}
+
+export function Script({ script }) {
+  return (
+    <ol className="script" lang="ko">
+      {script.map((line, i) => (
+        <li key={i}>
+          <span className="script__who" aria-label={SPEAKER[line.who] ?? line.who}>{line.who}</span>
+          <span>{line.text}</span>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function Passage({ item }) {
+  if (item.notice) return <Notice notice={item.notice} />;
+  if (item.chart && item.type !== 'chart-choice') return <Chart spec={item.chart} />;
+  if (!item.passage) return null;
+  return (
+    <div className={`passage passage--${item.passageKind ?? 'text'}`} lang="ko">
+      {item.passage.split('\n').map((p, i) => <p key={i}><Rich text={p} /></p>)}
+    </div>
+  );
+}
+
+function Options({ item, answer, onAnswer, revealed, disabled }) {
+  const stateOf = (i) => {
+    if (!revealed) return answer === i ? 'chosen' : undefined;
+    if (i === item.answer) return 'right';
+    if (i === answer) return 'wrong';
+    return 'dim';
+  };
+  const visual = item.type === 'picture' || item.type === 'chart-choice';
+  return (
+    <ul className={`choices${visual ? ' choices--visual' : ''}`} role="list">
+      {item.options.map((opt, i) => {
+        const state = stateOf(i);
+        return (
+          <li key={i}>
+            <button
+              type="button"
+              className="choice"
+              data-state={state}
+              aria-pressed={answer === i}
+              disabled={disabled}
+              onClick={() => onAnswer(i)}
+            >
+              <span className="choice__mark" aria-hidden="true">{MARKS[i]}</span>
+              <span className="visually-hidden">Option {i + 1}: </span>
+              {item.type === 'picture' ? (
+                <img src={imageUrl(opt.img)} alt={opt.alt} width="320" height="240" loading="lazy" className="choice__img" />
+              ) : item.type === 'chart-choice' ? (
+                <Chart spec={opt} compact />
+              ) : (
+                <span className="choice__text" lang="ko"><Rich text={opt} /></span>
+              )}
+              {state === 'right' && <Check className="choice__icon" role="img" aria-hidden={false} aria-label="Correct answer" />}
+              {state === 'wrong' && <Close className="choice__icon" role="img" aria-hidden={false} aria-label="Your answer" />}
+            </button>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/** Explanation shown after answering (practice) or in the review after a test. */
+export function Explain({ item, answer, example = false }) {
+  const right = isCorrect(item, answer);
+  return (
+    <div className="explain" data-correct={example ? undefined : right}>
+      <p className="explain__verdict">
+        {example ? `Answer ${MARKS[item.answer]}` : answer == null ? `Not answered. The answer is ${MARKS[item.answer]}.` : right ? 'Correct.' : `Not quite. The answer is ${MARKS[item.answer]}.`}
+      </p>
+      {item.explain && <p className="explain__text">{item.explain}</p>}
+      {item.vocab?.length > 0 && (
+        <dl className="explain__vocab">
+          {item.vocab.map((v) => (
+            <div key={v.ko}><dt lang="ko">{v.ko}</dt><dd>{v.en}</dd></div>
+          ))}
+        </dl>
+      )}
+      {item.audio && (
+        <details className="explain__script">
+          <summary>Read the script</summary>
+          <Script script={item.audio.script} />
+        </details>
+      )}
+    </div>
+  );
+}
+
+/**
+ * One TOPIK question. `mode`: 'practice' shows the answer as soon as one is chosen; 'exam' records
+ * the choice silently; 'review' shows the result. Writing items render the writing task instead.
+ */
+export function ItemView({ item, number, mode = 'practice', answer, onAnswer, plays, onPlay, playLimit, writing, onWriting, children }) {
+  const example = mode === 'example';
+  if (example) mode = 'review';
+  const revealed = mode === 'review' || (mode === 'practice' && answer != null);
+  const choose = (i) => {
+    if (mode === 'practice' && answer != null) return;
+    onAnswer?.(i);
+  };
+  return (
+    <article className="item" aria-labelledby={`q-${item.id}`}>
+      <header className="item__head">
+        {number != null && <span className="item__num num" aria-hidden="true">{number}</span>}
+        <div>
+          <h3 className="item__prompt" id={`q-${item.id}`} lang="ko">
+            {number != null && <span className="visually-hidden">Question {number}. </span>}
+            {item.prompt}
+          </h3>
+          {item.promptEn && <p className="item__prompt-en muted">{item.promptEn}</p>}
+        </div>
+        {mode !== 'practice' && item.points && <span className="item__points muted">{item.points} pts</span>}
+      </header>
+
+      {item.audio && (
+        <Clip item={item} limit={mode === 'exam' ? playLimit : Infinity} plays={plays} onPlay={onPlay} />
+      )}
+      {item.given && (
+        <div className="given" lang="ko">
+          <span className="given__label">보기</span>
+          <p>{item.given}</p>
+        </div>
+      )}
+      <Passage item={item} />
+
+      {item.type === 'fill' || item.type === 'essay' ? (
+        <WritingTask item={item} value={writing} onChange={onWriting} mode={mode} />
+      ) : (
+        <Options item={item} answer={answer} onAnswer={choose} revealed={revealed} disabled={mode === 'review' || (mode === 'practice' && answer != null)} />
+      )}
+      {revealed && item.type !== 'fill' && item.type !== 'essay' && <Explain item={item} answer={answer} example={example} />}
+      {children}
+    </article>
+  );
+}

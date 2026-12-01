@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { TLink } from './Motion.jsx';
-import { Logo, Moon, Sun, Today, Course, Repeat, Chart, Flame } from './Icons.jsx';
+import { Logo, Moon, Sun, Today, Course, Repeat, Chart, Flame, Exam } from './Icons.jsx';
 import { useProgress } from '../hooks/useProgress.js';
 import { useCourse } from '../hooks/useCourse.js';
 import { profileStore, useProfile } from '../hooks/useProfile.js';
@@ -15,6 +15,7 @@ const TABS = [
   { to: '/course', label: 'Course', Icon: Course },
   { to: '/review', label: 'Review', Icon: Repeat, due: true },
   { to: '/progress', label: 'Progress', Icon: Chart },
+  { to: '/topik', label: 'TOPIK', Icon: Exam, only: 'ko' },
 ];
 
 /** Korean | Arabic switch. Moves to the same page in the other course and remembers the choice. */
@@ -59,7 +60,7 @@ export function Header({ theme, onToggleTheme }) {
   }, []);
 
   const links = (cls) =>
-    TABS.map(({ to, label, Icon, end, due: showDue }) => (
+    TABS.filter((t) => !t.only || t.only === course.id).map(({ to, label, Icon, end, due: showDue }) => (
       <NavLink key={to} to={course.path(to)} end={end}>
         {cls === 'tab' && <Icon />}
         <span>{label}</span>
