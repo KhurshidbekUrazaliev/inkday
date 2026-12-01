@@ -45,7 +45,12 @@ export async function visitStates(page, baseURL, { theme, mobile }, scan) {
     const response = await page.goto(url, { waitUntil: 'domcontentloaded' });
     assert.equal(response.status(), status, url);
     assert.equal(page.url(), url);
-    await page.locator(`main#main ${selector}`).first().waitFor();
+    try {
+      await page.locator(`main#main ${selector}`).first().waitFor();
+    } catch (error) {
+      const visible = await page.locator('body').innerText({ timeout: 1000 }).catch(() => '');
+      throw new Error(`Missing ${selector} on ${url}. Visible text: ${visible.slice(0, 500)}`, { cause: error });
+    }
     await page.waitForFunction(expected =>
       document.documentElement.dataset.theme === expected &&
       matchMedia('(prefers-reduced-motion: reduce)').matches, theme);

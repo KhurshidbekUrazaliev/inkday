@@ -117,7 +117,11 @@ it('ends timed sections at zero, pauses between them and saves one result on exp
   expect(screen.getByRole('timer').textContent).toBe(`${listening.minutes}:00`);
   act(() => vi.advanceTimersByTime(1000));
   expect(screen.getByRole('timer').textContent).toBe(`${listening.minutes - 1}:59`);
-  act(() => vi.advanceTimersByTime((listening.minutes * 60 - 1) * 1000));
+  // A sleeping device can resume after the deadline with just one timer callback.
+  act(() => {
+    vi.setSystemTime(Date.now() + (listening.minutes * 60 - 2) * 1000);
+    vi.advanceTimersByTime(1000);
+  });
   screen.getByRole('heading', { name: 'Next: Reading' });
   act(() => vi.advanceTimersByTime(60_000));
   expect(screen.queryByRole('timer')).toBeNull();

@@ -23,10 +23,8 @@ export const topikStates = [
 ];
 
 export async function visitTopik(page, open, activate, scan) {
-  for (const [path, title] of [...pages, ...lessons, ...tests]) {
-    // Lesson metadata arrives before its example and test data is lazy-loaded.
-    const ready = path.startsWith('topik/lesson/') ? '.practice-start' : '.topik h1';
-    await open(path, ready);
+  for (const [path, title] of pages) {
+    await open(path, '.topik h1');
     const heading = await page.getByRole('heading', { level: 1 }).innerText();
     assert.ok(heading.includes(title), `${path} displayed "${heading}"`);
     if (path === 'topik/guide') {
@@ -38,6 +36,24 @@ export async function visitTopik(page, open, activate, scan) {
       }
     }
     await scan(path);
+    const skill = catalog.skills.find(({ id }) => path === `topik/${id}`);
+    const linkedPages = skill ? catalog.lessons.filter(lesson => lesson.skill === skill.id) :
+      path === 'topik/tests' ? catalog.tests : [];
+    for (const linked of linkedPages) {
+      const detailPath = `topik/${skill ? 'lesson' : 'test'}/${linked.slug}`;
+      const link = page.locator(`main a[href$="/${detailPath}"]`).first();
+      // Check the static deep link and exercise the learner's normal navigation path.
+      const url = new URL(await link.getAttribute('href'), page.url()).href;
+      const response = await page.request.get(url);
+      assert.equal(response.status(), 200, url);
+      await response.dispose();
+      await activate(link);
+      await page.waitForURL(url);
+      await page.locator(skill ? 'main .practice-start' : 'main .test-intro').waitFor();
+      assert.ok((await page.getByRole('heading', { level: 1 }).innerText()).includes(linked.title), detailPath);
+      await scan(detailPath);
+      await activate(page.getByRole('link', { name: skill ? `All ${skill.id} lessons` : 'All mock tests', exact: true }));
+    }
   }
 
   await open('topik/lesson/topik1-reading-topic', '.practice-start');
