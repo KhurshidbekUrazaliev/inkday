@@ -26,7 +26,7 @@ The owner tells each agent which role it has. Architecture, data format, design 
 - **Installable app**: `public/manifest.json` plus the generated `sw.js` (offline for opened pages). Install banner and `/install` page.
 - **Brand**: name and logo mark in `src/data/brand.js`. `CHROME_PATH=/path/to/chromium node scripts/make-images.cjs` redraws favicons, app icons and every sharing card.
 - **Audio**: `scripts/make-audio.py` (Supertonic 3 voices, Whisper check). Word clips in `public/audio/<word id>.mp3`.
-- **Local checks**: `npm test`; `npm run build`; `CHROME_PATH=/path/to/chromium A11Y_STRICT=1 npm run test:a11y` (192 scans today, all clean).
+- **Local checks**: `npm test`, `npm run build` and `CHROME_PATH=/path/to/chromium A11Y_STRICT=1 npm run test:a11y`. The accessibility suite runs 432 scans across both themes and viewports, including every TOPIK route and nine interactive states.
 - **Deploy**: every push to `main` runs CI (tests, build, accessibility) and publishes `dist` to `gh-pages`.
 - **Design rules**: one seal-red accent on warm paper, no gradients, glass, glow, emoji or sparkle icons; real `<a href>` links; every text pair meets WCAG AA; honour `prefers-reduced-motion`; button labels say what happens; few em dashes in copy.
 
