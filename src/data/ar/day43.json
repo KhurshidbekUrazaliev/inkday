@@ -4,6 +4,7 @@
   "number": 43,
   "slug": "beach-camping",
   "title": "Beach and camping",
+  "titleUz": "Plyaj va lager",
   "titleNative": "الشَّاطِئ وَالتَّخْيِيم",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day43-01",
       "term": "الشَّاطِئ",
       "romanization": "ash-shaati’",
-      "english": "beach"
+      "english": "beach",
+      "uzbek": "plyaj, sohil"
     },
     {
       "id": "ar-day43-02",
       "term": "الْبَحْر",
       "romanization": "al-bahr",
-      "english": "sea"
+      "english": "sea",
+      "uzbek": "dengiz"
     },
     {
       "id": "ar-day43-03",
       "term": "الرَّمْل",
       "romanization": "ar-raml",
-      "english": "sand"
+      "english": "sand",
+      "uzbek": "qum"
     },
     {
       "id": "ar-day43-04",
       "term": "الْأَمْوَاج",
       "romanization": "al-amwaaj",
-      "english": "waves"
+      "english": "waves",
+      "uzbek": "toʻlqinlar"
     },
     {
       "id": "ar-day43-05",
       "term": "السِّبَاحَة",
       "romanization": "as-sibaaha",
-      "english": "swimming"
+      "english": "swimming",
+      "uzbek": "suzish"
     },
     {
       "id": "ar-day43-06",
       "term": "سَبَحَ",
       "romanization": "sabaha",
-      "english": "to swim"
+      "english": "to swim",
+      "uzbek": "suzmoq"
     },
     {
       "id": "ar-day43-07",
       "term": "الْخَيْمَة",
       "romanization": "al-khayma",
-      "english": "tent"
+      "english": "tent",
+      "uzbek": "chodir"
     },
     {
       "id": "ar-day43-08",
       "term": "الْمُخَيَّم",
       "romanization": "al-mukhayyam",
-      "english": "campsite"
+      "english": "campsite",
+      "uzbek": "lager joyi"
     },
     {
       "id": "ar-day43-09",
       "term": "الشِّوَاء",
       "romanization": "ash-shiwaa’",
-      "english": "barbecue"
+      "english": "barbecue",
+      "uzbek": "barbekyu, kabob pishirish"
     },
     {
       "id": "ar-day43-10",
       "term": "وَاقِي الشَّمْس",
       "romanization": "waaqii ash-shams",
-      "english": "sunscreen"
+      "english": "sunscreen",
+      "uzbek": "quyoshdan himoya kremi"
     }
   ]
 }

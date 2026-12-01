@@ -4,6 +4,7 @@
   "number": 20,
   "slug": "at-the-post-office",
   "title": "At the post office",
+  "titleUz": "Pochtada",
   "titleNative": "우체국에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day20-01",
       "term": "우체국",
       "romanization": "ucheguk",
-      "english": "post office"
+      "english": "post office",
+      "uzbek": "pochta boʻlimi"
     },
     {
       "id": "day20-02",
       "term": "우표",
       "romanization": "upyo",
-      "english": "postage stamp"
+      "english": "postage stamp",
+      "uzbek": "pochta markasi"
     },
     {
       "id": "day20-03",
       "term": "봉투",
       "romanization": "bongtu",
-      "english": "envelope"
+      "english": "envelope",
+      "uzbek": "konvert"
     },
     {
       "id": "day20-04",
       "term": "편지",
       "romanization": "pyeonji",
-      "english": "letter"
+      "english": "letter",
+      "uzbek": "xat"
     },
     {
       "id": "day20-05",
       "term": "소포",
       "romanization": "sopo",
-      "english": "parcel"
+      "english": "parcel",
+      "uzbek": "posilka"
     },
     {
       "id": "day20-06",
       "term": "주소",
       "romanization": "juso",
-      "english": "address"
+      "english": "address",
+      "uzbek": "manzil"
     },
     {
       "id": "day20-07",
       "term": "우편 번호",
       "romanization": "upyeon beonho",
-      "english": "postal code"
+      "english": "postal code",
+      "uzbek": "pochta indeksi"
     },
     {
       "id": "day20-08",
       "term": "우체통",
       "romanization": "uchetong",
-      "english": "mailbox for outgoing mail"
+      "english": "mailbox for outgoing mail",
+      "uzbek": "pochta qutisi"
     },
     {
       "id": "day20-09",
       "term": "보내다",
       "romanization": "bonaeda",
-      "english": "to send"
+      "english": "to send",
+      "uzbek": "joʻnatmoq"
     },
     {
       "id": "day20-10",
       "term": "받는 사람",
       "romanization": "banneun saram",
-      "english": "recipient"
+      "english": "recipient",
+      "uzbek": "qabul qiluvchi"
     }
   ]
 }

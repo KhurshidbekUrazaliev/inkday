@@ -4,6 +4,7 @@
   "number": 33,
   "slug": "work",
   "title": "At work",
+  "titleUz": "Ishda",
   "titleNative": "فِي الْعَمَل",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day33-01",
       "term": "الْمُدِير",
       "romanization": "al-mudiir",
-      "english": "manager"
+      "english": "manager",
+      "uzbek": "rahbar, menejer"
     },
     {
       "id": "ar-day33-02",
       "term": "الشَّرِكَة",
       "romanization": "ash-sharika",
-      "english": "company"
+      "english": "company",
+      "uzbek": "kompaniya"
     },
     {
       "id": "ar-day33-03",
       "term": "الِاجْتِمَاع",
       "romanization": "al-ijtimaa‘",
-      "english": "meeting"
+      "english": "meeting",
+      "uzbek": "yigʻilish"
     },
     {
       "id": "ar-day33-04",
       "term": "الْمَكْتَب",
       "romanization": "al-maktab",
-      "english": "office, desk"
+      "english": "office, desk",
+      "uzbek": "ofis; ish stoli"
     },
     {
       "id": "ar-day33-05",
       "term": "التَّقْرِير",
       "romanization": "at-taqriir",
-      "english": "report"
+      "english": "report",
+      "uzbek": "hisobot"
     },
     {
       "id": "ar-day33-06",
       "term": "الزَّبُون",
       "romanization": "az-zabuun",
-      "english": "client, customer"
+      "english": "client, customer",
+      "uzbek": "mijoz"
     },
     {
       "id": "ar-day33-07",
       "term": "الْعَرْض",
       "romanization": "al-‘ard",
-      "english": "presentation"
+      "english": "presentation",
+      "uzbek": "taqdimot"
     },
     {
       "id": "ar-day33-08",
       "term": "الْحَاسُوب",
       "romanization": "al-haasuub",
-      "english": "computer"
+      "english": "computer",
+      "uzbek": "kompyuter"
     },
     {
       "id": "ar-day33-09",
       "term": "الطَّابِعَة",
       "romanization": "at-taabi‘a",
-      "english": "printer"
+      "english": "printer",
+      "uzbek": "printer"
     },
     {
       "id": "ar-day33-10",
       "term": "فَرِيقُ الْعَمَل",
       "romanization": "fariiq al-‘amal",
-      "english": "staff, team"
+      "english": "staff, team",
+      "uzbek": "xodimlar, jamoa"
     }
   ]
 }

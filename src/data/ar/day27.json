@@ -4,6 +4,7 @@
   "number": 27,
   "slug": "eating-out",
   "title": "Eating out",
+  "titleUz": "Tashqarida ovqatlanish",
   "titleNative": "فِي الْمَطْعَم",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day27-01",
       "term": "قَائِمَةُ الطَّعَام",
       "romanization": "qaa’imat at-ta‘aam",
-      "english": "menu"
+      "english": "menu",
+      "uzbek": "menyu"
     },
     {
       "id": "ar-day27-02",
       "term": "الْفَاتُورَة",
       "romanization": "al-faatuura",
-      "english": "bill"
+      "english": "bill",
+      "uzbek": "hisob (toʻlov uchun)"
     },
     {
       "id": "ar-day27-03",
       "term": "الْبَخْشِيش",
       "romanization": "al-bakhshiish",
-      "english": "tip"
+      "english": "tip",
+      "uzbek": "choychaqa"
     },
     {
       "id": "ar-day27-04",
       "term": "طَلَبَ",
       "romanization": "talaba",
-      "english": "to order"
+      "english": "to order",
+      "uzbek": "buyurtma bermoq"
     },
     {
       "id": "ar-day27-05",
       "term": "النَّادِل",
       "romanization": "an-naadil",
-      "english": "waiter"
+      "english": "waiter",
+      "uzbek": "ofitsiant"
     },
     {
       "id": "ar-day27-06",
       "term": "الْمِنْدِيل",
       "romanization": "al-mindiil",
-      "english": "napkin"
+      "english": "napkin",
+      "uzbek": "salfetka"
     },
     {
       "id": "ar-day27-07",
       "term": "جَائِع",
       "romanization": "jaa’i‘",
-      "english": "hungry"
+      "english": "hungry",
+      "uzbek": "och"
     },
     {
       "id": "ar-day27-08",
       "term": "عَطْشَان",
       "romanization": "‘atshaan",
-      "english": "thirsty"
+      "english": "thirsty",
+      "uzbek": "chanqagan"
     },
     {
       "id": "ar-day27-09",
       "term": "لَذِيذ",
       "romanization": "ladhiidh",
-      "english": "delicious"
+      "english": "delicious",
+      "uzbek": "mazali"
     },
     {
       "id": "ar-day27-10",
       "term": "نَبَاتِيّ",
       "romanization": "nabaatii",
-      "english": "vegetarian"
+      "english": "vegetarian",
+      "uzbek": "vegetarian"
     }
   ]
 }

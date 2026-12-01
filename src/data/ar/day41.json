@@ -4,6 +4,7 @@
   "number": 41,
   "slug": "free-time",
   "title": "Free time",
+  "titleUz": "Boʻsh vaqt",
   "titleNative": "وَقْتُ الْفَرَاغ",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day41-01",
       "term": "الْهِوَايَة",
       "romanization": "al-hiwaaya",
-      "english": "hobby"
+      "english": "hobby",
+      "uzbek": "sevimli mashgʻulot, xobbi"
     },
     {
       "id": "ar-day41-02",
       "term": "الْقِرَاءَة",
       "romanization": "al-qiraa’a",
-      "english": "reading"
+      "english": "reading",
+      "uzbek": "kitob oʻqish"
     },
     {
       "id": "ar-day41-03",
       "term": "السَّفَر",
       "romanization": "as-safar",
-      "english": "travelling"
+      "english": "travelling",
+      "uzbek": "sayohat qilish"
     },
     {
       "id": "ar-day41-04",
       "term": "الْمَشْي",
       "romanization": "al-mashy",
-      "english": "walking"
+      "english": "walking",
+      "uzbek": "piyoda sayr"
     },
     {
       "id": "ar-day41-05",
       "term": "الطَّبْخ",
       "romanization": "at-tabkh",
-      "english": "cooking"
+      "english": "cooking",
+      "uzbek": "ovqat pishirish"
     },
     {
       "id": "ar-day41-06",
       "term": "التَّسَوُّق",
       "romanization": "at-tasawwuq",
-      "english": "shopping"
+      "english": "shopping",
+      "uzbek": "xarid qilish"
     },
     {
       "id": "ar-day41-07",
       "term": "الْمُوسِيقَى",
       "romanization": "al-muusiiqaa",
-      "english": "music"
+      "english": "music",
+      "uzbek": "musiqa"
     },
     {
       "id": "ar-day41-08",
       "term": "الْفِيلْم",
       "romanization": "al-fiilm",
-      "english": "film"
+      "english": "film",
+      "uzbek": "film"
     },
     {
       "id": "ar-day41-09",
       "term": "السِّينَمَا",
       "romanization": "as-siinamaa",
-      "english": "cinema"
+      "english": "cinema",
+      "uzbek": "kinoteatr"
     },
     {
       "id": "ar-day41-10",
       "term": "الْإِجَازَة",
       "romanization": "al-ijaaza",
-      "english": "holiday"
+      "english": "holiday",
+      "uzbek": "taʼtil, dam olish kuni"
     }
   ]
 }

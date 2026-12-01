@@ -4,6 +4,7 @@
   "number": 10,
   "slug": "colours",
   "title": "Colours and sizes",
+  "titleUz": "Ranglar va oʻlchamlar",
   "titleNative": "الْأَلْوَان وَالْأَحْجَام",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day10-01",
       "term": "أَحْمَر",
       "romanization": "ahmar",
-      "english": "red"
+      "english": "red",
+      "uzbek": "qizil"
     },
     {
       "id": "ar-day10-02",
       "term": "أَزْرَق",
       "romanization": "azraq",
-      "english": "blue"
+      "english": "blue",
+      "uzbek": "koʻk"
     },
     {
       "id": "ar-day10-03",
       "term": "أَخْضَر",
       "romanization": "akhdar",
-      "english": "green"
+      "english": "green",
+      "uzbek": "yashil"
     },
     {
       "id": "ar-day10-04",
       "term": "أَصْفَر",
       "romanization": "asfar",
-      "english": "yellow"
+      "english": "yellow",
+      "uzbek": "sariq"
     },
     {
       "id": "ar-day10-05",
       "term": "أَبْيَض",
       "romanization": "abyad",
-      "english": "white"
+      "english": "white",
+      "uzbek": "oq"
     },
     {
       "id": "ar-day10-06",
       "term": "أَسْوَد",
       "romanization": "aswad",
-      "english": "black"
+      "english": "black",
+      "uzbek": "qora"
     },
     {
       "id": "ar-day10-07",
       "term": "كَبِير",
       "romanization": "kabiir",
-      "english": "big"
+      "english": "big",
+      "uzbek": "katta"
     },
     {
       "id": "ar-day10-08",
       "term": "صَغِير",
       "romanization": "saghiir",
-      "english": "small"
+      "english": "small",
+      "uzbek": "kichik"
     },
     {
       "id": "ar-day10-09",
       "term": "جَدِيد",
       "romanization": "jadiid",
-      "english": "new"
+      "english": "new",
+      "uzbek": "yangi"
     },
     {
       "id": "ar-day10-10",
       "term": "قَدِيم",
       "romanization": "qadiim",
-      "english": "old"
+      "english": "old",
+      "uzbek": "eski"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 46,
   "slug": "animals-farm",
   "title": "Pets and farm animals",
+  "titleUz": "Uy va xoʻjalik hayvonlari",
   "titleNative": "الْحَيَوَانَاتُ الْأَلِيفَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day46-01",
       "term": "الْقِطّ",
       "romanization": "al-qitt",
-      "english": "cat"
+      "english": "cat",
+      "uzbek": "mushuk"
     },
     {
       "id": "ar-day46-02",
       "term": "الْكَلْب",
       "romanization": "al-kalb",
-      "english": "dog"
+      "english": "dog",
+      "uzbek": "it"
     },
     {
       "id": "ar-day46-03",
       "term": "الْحِصَان",
       "romanization": "al-hisaan",
-      "english": "horse"
+      "english": "horse",
+      "uzbek": "ot"
     },
     {
       "id": "ar-day46-04",
       "term": "الْجَمَل",
       "romanization": "al-jamal",
-      "english": "camel"
+      "english": "camel",
+      "uzbek": "tuya"
     },
     {
       "id": "ar-day46-05",
       "term": "الْبَقَرَة",
       "romanization": "al-baqara",
-      "english": "cow"
+      "english": "cow",
+      "uzbek": "sigir"
     },
     {
       "id": "ar-day46-06",
       "term": "الْخَرُوف",
       "romanization": "al-kharuuf",
-      "english": "sheep"
+      "english": "sheep",
+      "uzbek": "qoʻy"
     },
     {
       "id": "ar-day46-07",
       "term": "الدَّجَاجَة",
       "romanization": "ad-dajaaja",
-      "english": "hen"
+      "english": "hen",
+      "uzbek": "tovuq"
     },
     {
       "id": "ar-day46-08",
       "term": "الْمَاعِز",
       "romanization": "al-maa‘iz",
-      "english": "goat"
+      "english": "goat",
+      "uzbek": "echki"
     },
     {
       "id": "ar-day46-09",
       "term": "الْحِمَار",
       "romanization": "al-himaar",
-      "english": "donkey"
+      "english": "donkey",
+      "uzbek": "eshak"
     },
     {
       "id": "ar-day46-10",
       "term": "الطَّائِر",
       "romanization": "at-taa’ir",
-      "english": "bird"
+      "english": "bird",
+      "uzbek": "qush"
     }
   ]
 }

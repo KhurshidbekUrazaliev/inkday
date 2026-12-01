@@ -4,6 +4,7 @@
   "number": 45,
   "slug": "sport",
   "title": "Sport",
+  "titleUz": "Sport",
   "titleNative": "الرِّيَاضَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day45-01",
       "term": "كُرَةُ الْقَدَم",
       "romanization": "kurat al-qadam",
-      "english": "football"
+      "english": "football",
+      "uzbek": "futbol"
     },
     {
       "id": "ar-day45-02",
       "term": "كُرَةُ السَّلَّة",
       "romanization": "kurat as-salla",
-      "english": "basketball"
+      "english": "basketball",
+      "uzbek": "basketbol"
     },
     {
       "id": "ar-day45-03",
       "term": "الْفَرِيق",
       "romanization": "al-fariiq",
-      "english": "team"
+      "english": "team",
+      "uzbek": "jamoa"
     },
     {
       "id": "ar-day45-04",
       "term": "الْمُبَارَاة",
       "romanization": "al-mubaaraa",
-      "english": "match"
+      "english": "match",
+      "uzbek": "oʻyin, uchrashuv"
     },
     {
       "id": "ar-day45-05",
       "term": "الْمَلْعَب",
       "romanization": "al-mal‘ab",
-      "english": "pitch, stadium"
+      "english": "pitch, stadium",
+      "uzbek": "maydon, stadion"
     },
     {
       "id": "ar-day45-06",
       "term": "اللَّاعِب",
       "romanization": "al-laa‘ib",
-      "english": "player"
+      "english": "player",
+      "uzbek": "oʻyinchi"
     },
     {
       "id": "ar-day45-07",
       "term": "الْهَدَف",
       "romanization": "al-hadaf",
-      "english": "goal"
+      "english": "goal",
+      "uzbek": "gol"
     },
     {
       "id": "ar-day45-08",
       "term": "الْحَكَم",
       "romanization": "al-hakam",
-      "english": "referee"
+      "english": "referee",
+      "uzbek": "hakam"
     },
     {
       "id": "ar-day45-09",
       "term": "رَبِحَ",
       "romanization": "rabiha",
-      "english": "to win"
+      "english": "to win",
+      "uzbek": "yutmoq, gʻalaba qozonmoq"
     },
     {
       "id": "ar-day45-10",
       "term": "خَسِرَ",
       "romanization": "khasira",
-      "english": "to lose"
+      "english": "to lose",
+      "uzbek": "yutqazmoq"
     }
   ]
 }

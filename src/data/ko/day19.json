@@ -4,6 +4,7 @@
   "number": 19,
   "slug": "clothes-shopping",
   "title": "Clothes shopping",
+  "titleUz": "Kiyim xarid qilish",
   "titleNative": "옷 사기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day19-01",
       "term": "옷",
       "romanization": "ot",
-      "english": "clothes"
+      "english": "clothes",
+      "uzbek": "kiyim"
     },
     {
       "id": "day19-02",
       "term": "바지",
       "romanization": "baji",
-      "english": "trousers"
+      "english": "trousers",
+      "uzbek": "shim"
     },
     {
       "id": "day19-03",
       "term": "치마",
       "romanization": "chima",
-      "english": "skirt"
+      "english": "skirt",
+      "uzbek": "yubka"
     },
     {
       "id": "day19-04",
       "term": "셔츠",
       "romanization": "syeocheu",
-      "english": "shirt"
+      "english": "shirt",
+      "uzbek": "koʻylak"
     },
     {
       "id": "day19-05",
       "term": "외투",
       "romanization": "oetu",
-      "english": "overcoat"
+      "english": "overcoat",
+      "uzbek": "palto"
     },
     {
       "id": "day19-06",
       "term": "소매",
       "romanization": "somae",
-      "english": "sleeve"
+      "english": "sleeve",
+      "uzbek": "yeng"
     },
     {
       "id": "day19-07",
       "term": "탈의실",
       "romanization": "taruisil",
-      "english": "changing room"
+      "english": "changing room",
+      "uzbek": "kiyinib koʻrish xonasi"
     },
     {
       "id": "day19-08",
       "term": "거울",
       "romanization": "geoul",
-      "english": "mirror"
+      "english": "mirror",
+      "uzbek": "oyna, koʻzgu"
     },
     {
       "id": "day19-09",
       "term": "크기",
       "romanization": "keugi",
-      "english": "size"
+      "english": "size",
+      "uzbek": "oʻlcham"
     },
     {
       "id": "day19-10",
       "term": "입어 보다",
       "romanization": "ibeo boda",
-      "english": "to try on clothing"
+      "english": "to try on clothing",
+      "uzbek": "kiyib koʻrmoq"
     }
   ]
 }

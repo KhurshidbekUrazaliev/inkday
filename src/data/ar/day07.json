@@ -4,6 +4,7 @@
   "number": 7,
   "slug": "time-of-day",
   "title": "Time of day",
+  "titleUz": "Kun vaqtlari",
   "titleNative": "أَوْقَاتُ الْيَوْم",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day07-01",
       "term": "الصَّبَاح",
       "romanization": "as-sabaah",
-      "english": "morning"
+      "english": "morning",
+      "uzbek": "ertalab"
     },
     {
       "id": "ar-day07-02",
       "term": "بَعْدَ الظُّهْر",
       "romanization": "ba‘da adh-dhuhr",
-      "english": "afternoon"
+      "english": "afternoon",
+      "uzbek": "tushdan keyin"
     },
     {
       "id": "ar-day07-03",
       "term": "الْمَسَاء",
       "romanization": "al-masaa’",
-      "english": "evening"
+      "english": "evening",
+      "uzbek": "kechqurun"
     },
     {
       "id": "ar-day07-04",
       "term": "اللَّيْل",
       "romanization": "al-layl",
-      "english": "night"
+      "english": "night",
+      "uzbek": "tun"
     },
     {
       "id": "ar-day07-05",
       "term": "الْيَوْم",
       "romanization": "al-yawm",
-      "english": "today, day"
+      "english": "today, day",
+      "uzbek": "bugun; kun"
     },
     {
       "id": "ar-day07-06",
       "term": "غَدًا",
       "romanization": "ghadan",
-      "english": "tomorrow"
+      "english": "tomorrow",
+      "uzbek": "ertaga"
     },
     {
       "id": "ar-day07-07",
       "term": "أَمْس",
       "romanization": "ams",
-      "english": "yesterday"
+      "english": "yesterday",
+      "uzbek": "kecha"
     },
     {
       "id": "ar-day07-08",
       "term": "الْآن",
       "romanization": "al-aan",
-      "english": "now"
+      "english": "now",
+      "uzbek": "hozir"
     },
     {
       "id": "ar-day07-09",
       "term": "لَاحِقًا",
       "romanization": "laahiqan",
-      "english": "later"
+      "english": "later",
+      "uzbek": "keyinroq"
     },
     {
       "id": "ar-day07-10",
       "term": "قَرِيبًا",
       "romanization": "qariiban",
-      "english": "soon"
+      "english": "soon",
+      "uzbek": "tez orada"
     }
   ]
 }

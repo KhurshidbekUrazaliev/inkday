@@ -4,6 +4,7 @@
   "number": 40,
   "slug": "health-fitness",
   "title": "Health and fitness",
+  "titleUz": "Salomatlik va sport",
   "titleNative": "الصِّحَّة وَاللِّيَاقَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day40-01",
       "term": "الصِّحَّة",
       "romanization": "as-sihha",
-      "english": "health"
+      "english": "health",
+      "uzbek": "salomatlik"
     },
     {
       "id": "ar-day40-02",
       "term": "الصَّالَةُ الرِّيَاضِيَّة",
       "romanization": "as-saala ar-riyaadiyya",
-      "english": "gym"
+      "english": "gym",
+      "uzbek": "sport zali"
     },
     {
       "id": "ar-day40-03",
       "term": "تَمَرَّنَ",
       "romanization": "tamarrana",
-      "english": "to exercise"
+      "english": "to exercise",
+      "uzbek": "mashq qilmoq"
     },
     {
       "id": "ar-day40-04",
       "term": "الرَّكْض",
       "romanization": "ar-rakd",
-      "english": "running, jogging"
+      "english": "running, jogging",
+      "uzbek": "yugurish"
     },
     {
       "id": "ar-day40-05",
       "term": "الْيُوغَا",
       "romanization": "al-yuughaa",
-      "english": "yoga"
+      "english": "yoga",
+      "uzbek": "yoga"
     },
     {
       "id": "ar-day40-06",
       "term": "الْوَزْن",
       "romanization": "al-wazn",
-      "english": "weight"
+      "english": "weight",
+      "uzbek": "vazn"
     },
     {
       "id": "ar-day40-07",
       "term": "الطُّول",
       "romanization": "at-tuul",
-      "english": "height"
+      "english": "height",
+      "uzbek": "boʻy"
     },
     {
       "id": "ar-day40-08",
       "term": "النَّوْم",
       "romanization": "an-nawm",
-      "english": "sleep"
+      "english": "sleep",
+      "uzbek": "uyqu"
     },
     {
       "id": "ar-day40-09",
       "term": "الْعِلَاج",
       "romanization": "al-‘ilaaj",
-      "english": "treatment"
+      "english": "treatment",
+      "uzbek": "davolash"
     },
     {
       "id": "ar-day40-10",
       "term": "الشِّفَاء",
       "romanization": "ash-shifaa’",
-      "english": "recovery"
+      "english": "recovery",
+      "uzbek": "tuzalish, shifo"
     }
   ]
 }

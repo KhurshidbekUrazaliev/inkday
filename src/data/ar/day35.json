@@ -4,6 +4,7 @@
   "number": 35,
   "slug": "bank-post",
   "title": "Bank and post",
+  "titleUz": "Bank va pochta",
   "titleNative": "الْبَنْك وَالْبَرِيد",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day35-01",
       "term": "الْبَنْك",
       "romanization": "al-bank",
-      "english": "bank"
+      "english": "bank",
+      "uzbek": "bank"
     },
     {
       "id": "ar-day35-02",
       "term": "الْحِسَاب",
       "romanization": "al-hisaab",
-      "english": "account"
+      "english": "account",
+      "uzbek": "hisob (bankda)"
     },
     {
       "id": "ar-day35-03",
       "term": "الْعُمْلَة",
       "romanization": "al-‘umla",
-      "english": "currency"
+      "english": "currency",
+      "uzbek": "valyuta"
     },
     {
       "id": "ar-day35-04",
       "term": "الصَّرَّافُ الْآلِيّ",
       "romanization": "as-sarraaf al-aalii",
-      "english": "cash machine, ATM"
+      "english": "cash machine, ATM",
+      "uzbek": "bankomat"
     },
     {
       "id": "ar-day35-05",
       "term": "الْقَرْض",
       "romanization": "al-qard",
-      "english": "loan"
+      "english": "loan",
+      "uzbek": "qarz, kredit"
     },
     {
       "id": "ar-day35-06",
       "term": "سَحَبَ",
       "romanization": "sahaba",
-      "english": "to withdraw"
+      "english": "to withdraw",
+      "uzbek": "(pul) yechmoq"
     },
     {
       "id": "ar-day35-07",
       "term": "الْبَرِيد",
       "romanization": "al-bariid",
-      "english": "post, mail"
+      "english": "post, mail",
+      "uzbek": "pochta"
     },
     {
       "id": "ar-day35-08",
       "term": "الْمُغَلَّف",
       "romanization": "al-mughallaf",
-      "english": "envelope"
+      "english": "envelope",
+      "uzbek": "konvert"
     },
     {
       "id": "ar-day35-09",
       "term": "الْعُنْوَان",
       "romanization": "al-‘unwaan",
-      "english": "address"
+      "english": "address",
+      "uzbek": "manzil"
     },
     {
       "id": "ar-day35-10",
       "term": "أَرْسَلَ",
       "romanization": "arsala",
-      "english": "to send"
+      "english": "to send",
+      "uzbek": "joʻnatmoq"
     }
   ]
 }

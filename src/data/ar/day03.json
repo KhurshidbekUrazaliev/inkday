@@ -4,6 +4,7 @@
   "number": 3,
   "slug": "family",
   "title": "Family",
+  "titleUz": "Oila",
   "titleNative": "الْعَائِلَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day03-01",
       "term": "الْأَب",
       "romanization": "al-ab",
-      "english": "father"
+      "english": "father",
+      "uzbek": "ota"
     },
     {
       "id": "ar-day03-02",
       "term": "الْأُمّ",
       "romanization": "al-umm",
-      "english": "mother"
+      "english": "mother",
+      "uzbek": "ona"
     },
     {
       "id": "ar-day03-03",
       "term": "الْأَخ",
       "romanization": "al-akh",
-      "english": "brother"
+      "english": "brother",
+      "uzbek": "aka, uka"
     },
     {
       "id": "ar-day03-04",
       "term": "الْأُخْت",
       "romanization": "al-ukht",
-      "english": "sister"
+      "english": "sister",
+      "uzbek": "opa, singil"
     },
     {
       "id": "ar-day03-05",
       "term": "الِابْن",
       "romanization": "al-ibn",
-      "english": "son"
+      "english": "son",
+      "uzbek": "oʻgʻil"
     },
     {
       "id": "ar-day03-06",
       "term": "الِابْنَة",
       "romanization": "al-ibna",
-      "english": "daughter"
+      "english": "daughter",
+      "uzbek": "qiz (farzand)"
     },
     {
       "id": "ar-day03-07",
       "term": "الزَّوْج",
       "romanization": "az-zawj",
-      "english": "husband"
+      "english": "husband",
+      "uzbek": "er"
     },
     {
       "id": "ar-day03-08",
       "term": "الزَّوْجَة",
       "romanization": "az-zawja",
-      "english": "wife"
+      "english": "wife",
+      "uzbek": "xotin, rafiqa"
     },
     {
       "id": "ar-day03-09",
       "term": "الْجَدّ",
       "romanization": "al-jadd",
-      "english": "grandfather"
+      "english": "grandfather",
+      "uzbek": "bobo"
     },
     {
       "id": "ar-day03-10",
       "term": "الْجَدَّة",
       "romanization": "al-jadda",
-      "english": "grandmother"
+      "english": "grandmother",
+      "uzbek": "buvi"
     }
   ]
 }

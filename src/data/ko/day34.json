@@ -4,6 +4,7 @@
   "number": 34,
   "slug": "art-and-museums",
   "title": "Art and museums",
+  "titleUz": "Sanʼat va muzeylar",
   "titleNative": "미술과 박물관",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day34-01",
       "term": "미술관",
       "romanization": "misulgwan",
-      "english": "art museum"
+      "english": "art museum",
+      "uzbek": "sanʼat muzeyi"
     },
     {
       "id": "day34-02",
       "term": "박물관",
       "romanization": "bangmulgwan",
-      "english": "museum"
+      "english": "museum",
+      "uzbek": "muzey"
     },
     {
       "id": "day34-03",
       "term": "전시회",
       "romanization": "jeonsihoe",
-      "english": "exhibition"
+      "english": "exhibition",
+      "uzbek": "koʻrgazma"
     },
     {
       "id": "day34-04",
       "term": "작품",
       "romanization": "jakpum",
-      "english": "work of art"
+      "english": "work of art",
+      "uzbek": "sanʼat asari"
     },
     {
       "id": "day34-05",
       "term": "화가",
       "romanization": "hwaga",
-      "english": "painter"
+      "english": "painter",
+      "uzbek": "rassom"
     },
     {
       "id": "day34-06",
       "term": "초상화",
       "romanization": "chosanghwa",
-      "english": "portrait painting"
+      "english": "portrait painting",
+      "uzbek": "portret"
     },
     {
       "id": "day34-07",
       "term": "풍경화",
       "romanization": "punggyeonghwa",
-      "english": "landscape painting"
+      "english": "landscape painting",
+      "uzbek": "manzara rasmi"
     },
     {
       "id": "day34-08",
       "term": "조각상",
       "romanization": "jogaksang",
-      "english": "statue"
+      "english": "statue",
+      "uzbek": "haykal"
     },
     {
       "id": "day34-09",
       "term": "액자",
       "romanization": "aekja",
-      "english": "picture frame"
+      "english": "picture frame",
+      "uzbek": "rasm ramkasi"
     },
     {
       "id": "day34-10",
       "term": "관람하다",
       "romanization": "gwallamhada",
-      "english": "to view an exhibition or performance"
+      "english": "to view an exhibition or performance",
+      "uzbek": "tomosha qilmoq (koʻrgazma, spektakl)"
     }
   ]
 }

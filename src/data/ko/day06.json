@@ -4,6 +4,7 @@
   "number": 6,
   "slug": "family",
   "title": "Family & Home",
+  "titleUz": "Oila va uy",
   "titleNative": "가족과 가정",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day06-01",
       "term": "일기",
       "romanization": "ilgi",
-      "english": "diary"
+      "english": "diary",
+      "uzbek": "kundalik"
     },
     {
       "id": "day06-02",
       "term": "외롭다",
       "romanization": "oeropta",
-      "english": "to be lonely"
+      "english": "to be lonely",
+      "uzbek": "yolgʻiz, tanho"
     },
     {
       "id": "day06-03",
       "term": "사실",
       "romanization": "sasil",
-      "english": "fact, truth"
+      "english": "fact, truth",
+      "uzbek": "haqiqat, fakt"
     },
     {
       "id": "day06-04",
       "term": "가정",
       "romanization": "gajeong",
-      "english": "home, household"
+      "english": "home, household",
+      "uzbek": "oila, xonadon"
     },
     {
       "id": "day06-05",
       "term": "부모",
       "romanization": "bumo",
-      "english": "parents"
+      "english": "parents",
+      "uzbek": "ota-ona"
     },
     {
       "id": "day06-06",
       "term": "역할",
       "romanization": "yeokhal",
-      "english": "role"
+      "english": "role",
+      "uzbek": "rol, vazifa"
     },
     {
       "id": "day06-07",
       "term": "직장",
       "romanization": "jikjang",
-      "english": "workplace, job"
+      "english": "workplace, job",
+      "uzbek": "ish joyi"
     },
     {
       "id": "day06-08",
       "term": "키우다",
       "romanization": "kiuda",
-      "english": "to raise, to grow"
+      "english": "to raise, to grow",
+      "uzbek": "tarbiyalamoq, oʻstirmoq"
     },
     {
       "id": "day06-09",
       "term": "추억",
       "romanization": "chueok",
-      "english": "memory"
+      "english": "memory",
+      "uzbek": "xotira"
     },
     {
       "id": "day06-10",
       "term": "노력하다",
       "romanization": "noryeokhada",
-      "english": "to make an effort"
+      "english": "to make an effort",
+      "uzbek": "harakat qilmoq, tirishmoq"
     }
   ]
 }

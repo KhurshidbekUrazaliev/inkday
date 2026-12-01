@@ -4,6 +4,7 @@
   "number": 33,
   "slug": "at-the-library",
   "title": "At the library",
+  "titleUz": "Kutubxonada",
   "titleNative": "도서관에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day33-01",
       "term": "도서관",
       "romanization": "doseogwan",
-      "english": "library"
+      "english": "library",
+      "uzbek": "kutubxona"
     },
     {
       "id": "day33-02",
       "term": "사서",
       "romanization": "saseo",
-      "english": "librarian"
+      "english": "librarian",
+      "uzbek": "kutubxonachi"
     },
     {
       "id": "day33-03",
       "term": "서가",
       "romanization": "seoga",
-      "english": "bookshelf"
+      "english": "bookshelf",
+      "uzbek": "kitob javoni"
     },
     {
       "id": "day33-04",
       "term": "열람실",
       "romanization": "yeollamsil",
-      "english": "reading room"
+      "english": "reading room",
+      "uzbek": "oʻquv zali"
     },
     {
       "id": "day33-05",
       "term": "소설",
       "romanization": "soseol",
-      "english": "novel"
+      "english": "novel",
+      "uzbek": "roman"
     },
     {
       "id": "day33-06",
       "term": "사전",
       "romanization": "sajeon",
-      "english": "dictionary"
+      "english": "dictionary",
+      "uzbek": "lugʻat"
     },
     {
       "id": "day33-07",
       "term": "대출하다",
       "romanization": "daechulhada",
-      "english": "to check out a book"
+      "english": "to check out a book",
+      "uzbek": "kitob olmoq (kutubxonadan)"
     },
     {
       "id": "day33-08",
       "term": "반납하다",
       "romanization": "bannapada",
-      "english": "to return a borrowed item"
+      "english": "to return a borrowed item",
+      "uzbek": "qaytarib bermoq"
     },
     {
       "id": "day33-09",
       "term": "연체",
       "romanization": "yeonche",
-      "english": "overdue status"
+      "english": "overdue status",
+      "uzbek": "muddati oʻtganlik"
     },
     {
       "id": "day33-10",
       "term": "회원증",
       "romanization": "hoewonjeung",
-      "english": "membership card"
+      "english": "membership card",
+      "uzbek": "aʼzolik kartasi"
     }
   ]
 }

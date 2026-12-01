@@ -4,6 +4,7 @@
   "number": 39,
   "slug": "a-birthday-celebration",
   "title": "A birthday celebration",
+  "titleUz": "Tugʻilgan kun",
   "titleNative": "생일 축하",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day39-01",
       "term": "생일",
       "romanization": "saengil",
-      "english": "birthday"
+      "english": "birthday",
+      "uzbek": "tugʻilgan kun"
     },
     {
       "id": "day39-02",
       "term": "생신",
       "romanization": "saengsin",
-      "english": "birthday (honorific)"
+      "english": "birthday (honorific)",
+      "uzbek": "tugʻilgan kun (hurmat shakli)"
     },
     {
       "id": "day39-03",
       "term": "미역국",
       "romanization": "miyeokguk",
-      "english": "seaweed soup"
+      "english": "seaweed soup",
+      "uzbek": "dengiz karami shoʻrvasi"
     },
     {
       "id": "day39-04",
       "term": "케이크",
       "romanization": "keikeu",
-      "english": "cake"
+      "english": "cake",
+      "uzbek": "tort"
     },
     {
       "id": "day39-05",
       "term": "촛불",
       "romanization": "chotbul",
-      "english": "candle flame"
+      "english": "candle flame",
+      "uzbek": "sham alangasi"
     },
     {
       "id": "day39-06",
       "term": "선물",
       "romanization": "seonmul",
-      "english": "gift"
+      "english": "gift",
+      "uzbek": "sovgʻa"
     },
     {
       "id": "day39-07",
       "term": "소원",
       "romanization": "sowon",
-      "english": "wish"
+      "english": "wish",
+      "uzbek": "tilak, orzu"
     },
     {
       "id": "day39-08",
       "term": "초대하다",
       "romanization": "chodaehada",
-      "english": "to invite"
+      "english": "to invite",
+      "uzbek": "taklif qilmoq"
     },
     {
       "id": "day39-09",
       "term": "축하하다",
       "romanization": "chukahada",
-      "english": "to congratulate or celebrate"
+      "english": "to congratulate or celebrate",
+      "uzbek": "tabriklamoq, nishonlamoq"
     },
     {
       "id": "day39-10",
       "term": "생일상",
       "romanization": "saengilsang",
-      "english": "meal laid out for a birthday"
+      "english": "meal laid out for a birthday",
+      "uzbek": "tugʻilgan kun dasturxoni"
     }
   ]
 }

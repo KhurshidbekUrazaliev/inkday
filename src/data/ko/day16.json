@@ -4,6 +4,7 @@
   "number": 16,
   "slug": "riding-the-subway",
   "title": "Riding the subway",
+  "titleUz": "Metroda yurish",
   "titleNative": "지하철 타기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day16-01",
       "term": "지하철",
       "romanization": "jihacheol",
-      "english": "subway"
+      "english": "subway",
+      "uzbek": "metro"
     },
     {
       "id": "day16-02",
       "term": "노선도",
       "romanization": "noseondo",
-      "english": "route map"
+      "english": "route map",
+      "uzbek": "yoʻnalishlar xaritasi"
     },
     {
       "id": "day16-03",
       "term": "환승",
       "romanization": "hwanseung",
-      "english": "transfer between lines"
+      "english": "transfer between lines",
+      "uzbek": "liniyadan liniyaga oʻtish"
     },
     {
       "id": "day16-04",
       "term": "승강장",
       "romanization": "seunggangjang",
-      "english": "platform"
+      "english": "platform",
+      "uzbek": "perron, platforma"
     },
     {
       "id": "day16-05",
       "term": "개찰구",
       "romanization": "gaechalgu",
-      "english": "ticket gate"
+      "english": "ticket gate",
+      "uzbek": "turniket"
     },
     {
       "id": "day16-06",
       "term": "교통 카드",
       "romanization": "gyotong kadeu",
-      "english": "transit card"
+      "english": "transit card",
+      "uzbek": "transport kartasi"
     },
     {
       "id": "day16-07",
       "term": "손잡이",
       "romanization": "sonjabi",
-      "english": "handgrip"
+      "english": "handgrip",
+      "uzbek": "tutqich"
     },
     {
       "id": "day16-08",
       "term": "첫차",
       "romanization": "cheotcha",
-      "english": "first train, first bus"
+      "english": "first train, first bus",
+      "uzbek": "birinchi poyezd, birinchi avtobus"
     },
     {
       "id": "day16-09",
       "term": "막차",
       "romanization": "makcha",
-      "english": "last train, last bus"
+      "english": "last train, last bus",
+      "uzbek": "oxirgi poyezd, oxirgi avtobus"
     },
     {
       "id": "day16-10",
       "term": "내리다",
       "romanization": "naerida",
-      "english": "to get off"
+      "english": "to get off",
+      "uzbek": "tushmoq (transportdan)"
     }
   ]
 }

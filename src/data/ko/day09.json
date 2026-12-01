@@ -4,6 +4,7 @@
   "number": 9,
   "slug": "daily-life",
   "title": "Daily Life",
+  "titleUz": "Kundalik hayot",
   "titleNative": "일상생활",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day09-01",
       "term": "늦잠",
       "romanization": "neutjam",
-      "english": "oversleeping, sleeping in"
+      "english": "oversleeping, sleeping in",
+      "uzbek": "uxlab qolish, kech turish"
     },
     {
       "id": "day09-02",
       "term": "대표",
       "romanization": "daepyo",
-      "english": "representative, president"
+      "english": "representative, president",
+      "uzbek": "vakil, rahbar"
     },
     {
       "id": "day09-03",
       "term": "발표",
       "romanization": "balpyo",
-      "english": "presentation, announcement"
+      "english": "presentation, announcement",
+      "uzbek": "taqdimot, eʼlon"
     },
     {
       "id": "day09-04",
       "term": "평가",
       "romanization": "pyeongga",
-      "english": "evaluation, assessment"
+      "english": "evaluation, assessment",
+      "uzbek": "baholash"
     },
     {
       "id": "day09-05",
       "term": "면접",
       "romanization": "myeonjeop",
-      "english": "interview"
+      "english": "interview",
+      "uzbek": "ishga qabul suhbati"
     },
     {
       "id": "day09-06",
       "term": "지각하다",
       "romanization": "jigakhada",
-      "english": "to be late, to perceive"
+      "english": "to be late, to perceive",
+      "uzbek": "kechikmoq; idrok etmoq"
     },
     {
       "id": "day09-07",
       "term": "인생",
       "romanization": "insaeng",
-      "english": "life"
+      "english": "life",
+      "uzbek": "hayot"
     },
     {
       "id": "day09-08",
       "term": "방해하다",
       "romanization": "banghaehada",
-      "english": "to disturb, to interfere"
+      "english": "to disturb, to interfere",
+      "uzbek": "xalaqit bermoq"
     },
     {
       "id": "day09-09",
       "term": "버릇",
       "romanization": "beoreut",
-      "english": "habit, manners"
+      "english": "habit, manners",
+      "uzbek": "odat; odob"
     },
     {
       "id": "day09-10",
       "term": "해결하다",
       "romanization": "haegyeolhada",
-      "english": "to solve, to resolve"
+      "english": "to solve, to resolve",
+      "uzbek": "hal qilmoq"
     }
   ]
 }

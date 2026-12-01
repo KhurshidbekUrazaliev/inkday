@@ -4,6 +4,7 @@
   "number": 32,
   "slug": "winter-sports",
   "title": "Winter sports",
+  "titleUz": "Qishki sport",
   "titleNative": "겨울 스포츠",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day32-01",
       "term": "스키",
       "romanization": "seuki",
-      "english": "skis"
+      "english": "skis",
+      "uzbek": "changʻi"
     },
     {
       "id": "day32-02",
       "term": "스키장",
       "romanization": "seukijang",
-      "english": "ski resort"
+      "english": "ski resort",
+      "uzbek": "changʻi kurorti"
     },
     {
       "id": "day32-03",
       "term": "스노보드",
       "romanization": "seunobodeu",
-      "english": "snowboard"
+      "english": "snowboard",
+      "uzbek": "snoubord"
     },
     {
       "id": "day32-04",
       "term": "리프트",
       "romanization": "ripeuteu",
-      "english": "ski lift"
+      "english": "ski lift",
+      "uzbek": "kanatli koʻtargich"
     },
     {
       "id": "day32-05",
       "term": "고글",
       "romanization": "gogeul",
-      "english": "goggles"
+      "english": "goggles",
+      "uzbek": "himoya koʻzoynagi"
     },
     {
       "id": "day32-06",
       "term": "스케이트",
       "romanization": "seukeiteu",
-      "english": "ice skates"
+      "english": "ice skates",
+      "uzbek": "konki"
     },
     {
       "id": "day32-07",
       "term": "빙판",
       "romanization": "bingpan",
-      "english": "icy surface"
+      "english": "icy surface",
+      "uzbek": "muz qoplangan yuza"
     },
     {
       "id": "day32-08",
       "term": "썰매",
       "romanization": "sseolmae",
-      "english": "sled"
+      "english": "sled",
+      "uzbek": "chana"
     },
     {
       "id": "day32-09",
       "term": "넘어지다",
       "romanization": "neomeojida",
-      "english": "to fall over"
+      "english": "to fall over",
+      "uzbek": "yiqilmoq"
     },
     {
       "id": "day32-10",
       "term": "미끄럽다",
       "romanization": "mikkeureopda",
-      "english": "to be slippery"
+      "english": "to be slippery",
+      "uzbek": "sirpanchiq"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 12,
   "slug": "fatigue-and-change",
   "title": "Fatigue & Change",
+  "titleUz": "Charchoq va oʻzgarishlar",
   "titleNative": "피로와 변화",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day12-01",
       "term": "변화",
       "romanization": "byeonhwa",
-      "english": "change, variation"
+      "english": "change, variation",
+      "uzbek": "oʻzgarish"
     },
     {
       "id": "day12-02",
       "term": "졸리다",
       "romanization": "jollida",
-      "english": "to be sleepy"
+      "english": "to be sleepy",
+      "uzbek": "uyqusi kelgan"
     },
     {
       "id": "day12-03",
       "term": "하품",
       "romanization": "hapum",
-      "english": "yawn"
+      "english": "yawn",
+      "uzbek": "esnash"
     },
     {
       "id": "day12-04",
       "term": "피부",
       "romanization": "pibu",
-      "english": "skin"
+      "english": "skin",
+      "uzbek": "teri"
     },
     {
       "id": "day12-05",
       "term": "여드름",
       "romanization": "yeodeureum",
-      "english": "pimple, acne"
+      "english": "pimple, acne",
+      "uzbek": "husnbuzar"
     },
     {
       "id": "day12-06",
       "term": "머리카락",
       "romanization": "meorikarak",
-      "english": "hair (strand of hair)"
+      "english": "hair (strand of hair)",
+      "uzbek": "soch (tola)"
     },
     {
       "id": "day12-07",
       "term": "점점",
       "romanization": "jeomjeom",
-      "english": "gradually, increasingly"
+      "english": "gradually, increasingly",
+      "uzbek": "asta-sekin, tobora"
     },
     {
       "id": "day12-08",
       "term": "빠지다",
       "romanization": "ppajida",
-      "english": "to fall out, be missing"
+      "english": "to fall out, be missing",
+      "uzbek": "tushmoq, toʻkilmoq; yetishmaslik"
     },
     {
       "id": "day12-09",
       "term": "푹",
       "romanization": "puk",
-      "english": "deeply, soundly, sufficiently"
+      "english": "deeply, soundly, sufficiently",
+      "uzbek": "maza qilib, yaxshilab (uxlamoq, dam olmoq)"
     },
     {
       "id": "day12-10",
       "term": "피로",
       "romanization": "piro",
-      "english": "fatigue, tiredness"
+      "english": "fatigue, tiredness",
+      "uzbek": "charchoq, horgʻinlik"
     }
   ]
 }

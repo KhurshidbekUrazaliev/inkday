@@ -4,6 +4,7 @@
   "number": 18,
   "slug": "at-the-traditional-market",
   "title": "At the traditional market",
+  "titleUz": "Anʼanaviy bozorda",
   "titleNative": "전통 시장에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day18-01",
       "term": "시장",
       "romanization": "sijang",
-      "english": "market"
+      "english": "market",
+      "uzbek": "bozor"
     },
     {
       "id": "day18-02",
       "term": "상인",
       "romanization": "sangin",
-      "english": "merchant"
+      "english": "merchant",
+      "uzbek": "savdogar"
     },
     {
       "id": "day18-03",
       "term": "가게",
       "romanization": "gage",
-      "english": "shop"
+      "english": "shop",
+      "uzbek": "doʻkon"
     },
     {
       "id": "day18-04",
       "term": "가격",
       "romanization": "gagyeok",
-      "english": "price"
+      "english": "price",
+      "uzbek": "narx"
     },
     {
       "id": "day18-05",
       "term": "거스름돈",
       "romanization": "geoseureumdon",
-      "english": "change given back"
+      "english": "change given back",
+      "uzbek": "qaytim"
     },
     {
       "id": "day18-06",
       "term": "저울",
       "romanization": "jeoul",
-      "english": "weighing scale"
+      "english": "weighing scale",
+      "uzbek": "tarozi"
     },
     {
       "id": "day18-07",
       "term": "무",
       "romanization": "mu",
-      "english": "radish"
+      "english": "radish",
+      "uzbek": "turp"
     },
     {
       "id": "day18-08",
       "term": "배추",
       "romanization": "baechu",
-      "english": "napa cabbage"
+      "english": "napa cabbage",
+      "uzbek": "pekin karami"
     },
     {
       "id": "day18-09",
       "term": "고추",
       "romanization": "gochu",
-      "english": "chili pepper"
+      "english": "chili pepper",
+      "uzbek": "qalampir"
     },
     {
       "id": "day18-10",
       "term": "깎다",
       "romanization": "kkakda",
-      "english": "to lower a price"
+      "english": "to lower a price",
+      "uzbek": "narxni tushirmoq, savdolashmoq"
     }
   ]
 }

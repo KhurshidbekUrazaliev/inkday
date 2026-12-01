@@ -4,6 +4,7 @@
   "number": 25,
   "slug": "meat-fish-dairy",
   "title": "Meat, fish and dairy",
+  "titleUz": "Goʻsht, baliq va sut mahsulotlari",
   "titleNative": "اللُّحُوم وَالْأَسْمَاك وَالْأَلْبَان",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day25-01",
       "term": "اللَّحْم",
       "romanization": "al-lahm",
-      "english": "meat"
+      "english": "meat",
+      "uzbek": "goʻsht"
     },
     {
       "id": "ar-day25-02",
       "term": "الدَّجَاج",
       "romanization": "ad-dajaaj",
-      "english": "chicken"
+      "english": "chicken",
+      "uzbek": "tovuq"
     },
     {
       "id": "ar-day25-03",
       "term": "السَّمَك",
       "romanization": "as-samak",
-      "english": "fish"
+      "english": "fish",
+      "uzbek": "baliq"
     },
     {
       "id": "ar-day25-04",
       "term": "الْبَيْض",
       "romanization": "al-bayd",
-      "english": "eggs"
+      "english": "eggs",
+      "uzbek": "tuxum"
     },
     {
       "id": "ar-day25-05",
       "term": "الْجُبْن",
       "romanization": "al-jubn",
-      "english": "cheese"
+      "english": "cheese",
+      "uzbek": "pishloq"
     },
     {
       "id": "ar-day25-06",
       "term": "الزُّبْدَة",
       "romanization": "az-zubda",
-      "english": "butter"
+      "english": "butter",
+      "uzbek": "sariyogʻ"
     },
     {
       "id": "ar-day25-07",
       "term": "الزَّبَادِي",
       "romanization": "az-zabaadii",
-      "english": "yoghurt"
+      "english": "yoghurt",
+      "uzbek": "yogurt"
     },
     {
       "id": "ar-day25-08",
       "term": "لَحْمُ الْبَقَر",
       "romanization": "lahm al-baqar",
-      "english": "beef"
+      "english": "beef",
+      "uzbek": "mol goʻshti"
     },
     {
       "id": "ar-day25-09",
       "term": "لَحْمُ الْغَنَم",
       "romanization": "lahm al-ghanam",
-      "english": "lamb"
+      "english": "lamb",
+      "uzbek": "qoʻy goʻshti"
     },
     {
       "id": "ar-day25-10",
       "term": "الرُّوبْيَان",
       "romanization": "ar-ruubyaan",
-      "english": "prawns, shrimp"
+      "english": "prawns, shrimp",
+      "uzbek": "krevetka"
     }
   ]
 }

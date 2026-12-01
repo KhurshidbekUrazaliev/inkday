@@ -4,6 +4,7 @@
   "number": 28,
   "slug": "clothes",
   "title": "Clothes",
+  "titleUz": "Kiyimlar",
   "titleNative": "الْمَلَابِس",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day28-01",
       "term": "الْقَمِيص",
       "romanization": "al-qamiis",
-      "english": "shirt"
+      "english": "shirt",
+      "uzbek": "koʻylak (erkaklar)"
     },
     {
       "id": "ar-day28-02",
       "term": "الْفُسْتَان",
       "romanization": "al-fustaan",
-      "english": "dress"
+      "english": "dress",
+      "uzbek": "koʻylak (ayollar)"
     },
     {
       "id": "ar-day28-03",
       "term": "الْبَنْطَال",
       "romanization": "al-bantaal",
-      "english": "trousers"
+      "english": "trousers",
+      "uzbek": "shim"
     },
     {
       "id": "ar-day28-04",
       "term": "التَّنُّورَة",
       "romanization": "at-tannuura",
-      "english": "skirt"
+      "english": "skirt",
+      "uzbek": "yubka"
     },
     {
       "id": "ar-day28-05",
       "term": "الْحِذَاء",
       "romanization": "al-hidhaa’",
-      "english": "shoe"
+      "english": "shoe",
+      "uzbek": "poyabzal"
     },
     {
       "id": "ar-day28-06",
       "term": "الْمِعْطَف",
       "romanization": "al-mi‘taf",
-      "english": "coat"
+      "english": "coat",
+      "uzbek": "palto"
     },
     {
       "id": "ar-day28-07",
       "term": "السُّتْرَة",
       "romanization": "as-sutra",
-      "english": "jacket"
+      "english": "jacket",
+      "uzbek": "kurtka, pidjak"
     },
     {
       "id": "ar-day28-08",
       "term": "الْقُبَّعَة",
       "romanization": "al-qubba‘a",
-      "english": "hat"
+      "english": "hat",
+      "uzbek": "shlyapa, bosh kiyim"
     },
     {
       "id": "ar-day28-09",
       "term": "الْحِزَام",
       "romanization": "al-hizaam",
-      "english": "belt"
+      "english": "belt",
+      "uzbek": "kamar"
     },
     {
       "id": "ar-day28-10",
       "term": "الشَّال",
       "romanization": "ash-shaal",
-      "english": "scarf"
+      "english": "scarf",
+      "uzbek": "sharf, roʻmol"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 9,
   "slug": "weather",
   "title": "Weather and seasons",
+  "titleUz": "Ob-havo va fasllar",
   "titleNative": "الطَّقْس وَالْفُصُول",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day09-01",
       "term": "الصَّيْف",
       "romanization": "as-sayf",
-      "english": "summer"
+      "english": "summer",
+      "uzbek": "yoz"
     },
     {
       "id": "ar-day09-02",
       "term": "الْخَرِيف",
       "romanization": "al-khariif",
-      "english": "autumn"
+      "english": "autumn",
+      "uzbek": "kuz"
     },
     {
       "id": "ar-day09-03",
       "term": "الشِّتَاء",
       "romanization": "ash-shitaa’",
-      "english": "winter"
+      "english": "winter",
+      "uzbek": "qish"
     },
     {
       "id": "ar-day09-04",
       "term": "الرَّبِيع",
       "romanization": "ar-rabii‘",
-      "english": "spring"
+      "english": "spring",
+      "uzbek": "bahor"
     },
     {
       "id": "ar-day09-05",
       "term": "الْمَطَر",
       "romanization": "al-matar",
-      "english": "rain"
+      "english": "rain",
+      "uzbek": "yomgʻir"
     },
     {
       "id": "ar-day09-06",
       "term": "الثَّلْج",
       "romanization": "ath-thalj",
-      "english": "snow"
+      "english": "snow",
+      "uzbek": "qor"
     },
     {
       "id": "ar-day09-07",
       "term": "حَارّ",
       "romanization": "haarr",
-      "english": "hot"
+      "english": "hot",
+      "uzbek": "issiq"
     },
     {
       "id": "ar-day09-08",
       "term": "دَافِئ",
       "romanization": "daafi’",
-      "english": "warm"
+      "english": "warm",
+      "uzbek": "iliq"
     },
     {
       "id": "ar-day09-09",
       "term": "رَطْب",
       "romanization": "ratb",
-      "english": "humid"
+      "english": "humid",
+      "uzbek": "nam, rutubatli"
     },
     {
       "id": "ar-day09-10",
       "term": "الْعَاصِفَة",
       "romanization": "al-‘aasifa",
-      "english": "storm, gale"
+      "english": "storm, gale",
+      "uzbek": "boʻron"
     }
   ]
 }

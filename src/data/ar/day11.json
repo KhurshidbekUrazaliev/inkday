@@ -4,6 +4,7 @@
   "number": 11,
   "slug": "around-town",
   "title": "Around town",
+  "titleUz": "Shahar boʻylab",
   "titleNative": "فِي الْمَدِينَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day11-01",
       "term": "الْمَسْجِد",
       "romanization": "al-masjid",
-      "english": "mosque"
+      "english": "mosque",
+      "uzbek": "masjid"
     },
     {
       "id": "ar-day11-02",
       "term": "الْمُسْتَشْفَى",
       "romanization": "al-mustashfaa",
-      "english": "hospital"
+      "english": "hospital",
+      "uzbek": "kasalxona"
     },
     {
       "id": "ar-day11-03",
       "term": "الْفُنْدُق",
       "romanization": "al-funduq",
-      "english": "hotel"
+      "english": "hotel",
+      "uzbek": "mehmonxona"
     },
     {
       "id": "ar-day11-04",
       "term": "الْمَطْعَم",
       "romanization": "al-mat‘am",
-      "english": "restaurant"
+      "english": "restaurant",
+      "uzbek": "restoran"
     },
     {
       "id": "ar-day11-05",
       "term": "الْمَدْرَسَة",
       "romanization": "al-madrasa",
-      "english": "school"
+      "english": "school",
+      "uzbek": "maktab"
     },
     {
       "id": "ar-day11-06",
       "term": "الْمَتْجَر",
       "romanization": "al-matjar",
-      "english": "shop"
+      "english": "shop",
+      "uzbek": "doʻkon"
     },
     {
       "id": "ar-day11-07",
       "term": "السُّوق",
       "romanization": "as-suuq",
-      "english": "market"
+      "english": "market",
+      "uzbek": "bozor"
     },
     {
       "id": "ar-day11-08",
       "term": "الْمَكْتَبَة",
       "romanization": "al-maktaba",
-      "english": "library, bookshop"
+      "english": "library, bookshop",
+      "uzbek": "kutubxona; kitob doʻkoni"
     },
     {
       "id": "ar-day11-09",
       "term": "الْمَتْحَف",
       "romanization": "al-mathaf",
-      "english": "museum"
+      "english": "museum",
+      "uzbek": "muzey"
     },
     {
       "id": "ar-day11-10",
       "term": "الْمَقْهَى",
       "romanization": "al-maqhaa",
-      "english": "café"
+      "english": "café",
+      "uzbek": "kafe, choyxona"
     }
   ]
 }

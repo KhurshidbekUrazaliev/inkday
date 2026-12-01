@@ -4,6 +4,7 @@
   "number": 8,
   "slug": "culture",
   "title": "Culture & Freedom",
+  "titleUz": "Madaniyat va erkinlik",
   "titleNative": "문화와 자유",
   "status": "verified",
   "source": "owner-notes",
@@ -13,62 +14,72 @@
       "id": "day08-01",
       "term": "서로",
       "romanization": "seoro",
-      "english": "each other, mutually"
+      "english": "each other, mutually",
+      "uzbek": "bir-biri, oʻzaro"
     },
     {
       "id": "day08-02",
       "term": "별명",
       "romanization": "byeolmyeong",
-      "english": "nickname"
+      "english": "nickname",
+      "uzbek": "laqab"
     },
     {
       "id": "day08-03",
       "term": "반말",
       "romanization": "banmal",
-      "english": "informal speech"
+      "english": "informal speech",
+      "uzbek": "norasmiy nutq (sensirab gapirish)"
     },
     {
       "id": "day08-04",
       "term": "마음대로",
       "romanization": "maeumdaero",
-      "english": "as one pleases, freely"
+      "english": "as one pleases, freely",
+      "uzbek": "xohlagancha, erkin"
     },
     {
       "id": "day08-05",
       "term": "반팔",
       "romanization": "banpal",
-      "english": "short sleeves"
+      "english": "short sleeves",
+      "uzbek": "kalta yeng"
     },
     {
       "id": "day08-06",
       "term": "슬리퍼",
       "romanization": "seullipeo",
-      "english": "slippers"
+      "english": "slippers",
+      "uzbek": "shippak"
     },
     {
       "id": "day08-07",
       "term": "자유롭다",
       "romanization": "jayuropda",
-      "english": "to be free"
+      "english": "to be free",
+      "uzbek": "erkin"
     },
     {
       "id": "day08-08",
       "term": "굉장히",
       "romanization": "goengjanghi",
       "english": "extremely, very",
+      "uzbek": "juda, nihoyatda",
       "note": "Corrected from 짐장히"
     },
     {
       "id": "day08-09",
       "term": "낯설다",
       "romanization": "natseolda",
-      "english": "to be unfamiliar, strange"
+      "english": "to be unfamiliar, strange",
+      "uzbek": "notanish, begona"
     },
     {
       "id": "day08-10",
       "term": "익숙하다",
       "romanization": "iksukhada",
-      "english": "to be familiar, accustomed"
+      "english": "to be familiar, accustomed",
+      "uzbek": "tanish, oʻrganib qolgan"
     }
   ]
 }

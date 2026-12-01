@@ -4,6 +4,7 @@
   "number": 13,
   "slug": "gardening-and-weather",
   "title": "Gardening & Weather",
+  "titleUz": "Bogʻdorchilik va ob-havo",
   "titleNative": "식물과 날씨",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day13-01",
       "term": "심다",
       "romanization": "simda",
-      "english": "to plant"
+      "english": "to plant",
+      "uzbek": "ekmoq"
     },
     {
       "id": "day13-02",
       "term": "베란다",
       "romanization": "beranda",
-      "english": "veranda, balcony"
+      "english": "veranda, balcony",
+      "uzbek": "ayvon, balkon"
     },
     {
       "id": "day13-03",
       "term": "화분",
       "romanization": "hwabun",
-      "english": "flower pot"
+      "english": "flower pot",
+      "uzbek": "gul tuvagi"
     },
     {
       "id": "day13-04",
       "term": "가꾸다",
       "romanization": "gakkuda",
-      "english": "to cultivate, grow, tend to"
+      "english": "to cultivate, grow, tend to",
+      "uzbek": "parvarish qilmoq, oʻstirmoq"
     },
     {
       "id": "day13-05",
       "term": "피다",
       "romanization": "pida",
-      "english": "to bloom, flower"
+      "english": "to bloom, flower",
+      "uzbek": "gullamoq, ochilmoq"
     },
     {
       "id": "day13-06",
       "term": "장마",
       "romanization": "jangma",
-      "english": "rainy season, monsoon"
+      "english": "rainy season, monsoon",
+      "uzbek": "yomgʻirlar mavsumi"
     },
     {
       "id": "day13-07",
       "term": "오랫동안",
       "romanization": "oraettongan",
-      "english": "for a long time"
+      "english": "for a long time",
+      "uzbek": "uzoq vaqt davomida"
     },
     {
       "id": "day13-08",
       "term": "야외",
       "romanization": "yaoe",
-      "english": "outdoors, open air"
+      "english": "outdoors, open air",
+      "uzbek": "ochiq havo"
     },
     {
       "id": "day13-09",
       "term": "실내",
       "romanization": "sillae",
-      "english": "indoors"
+      "english": "indoors",
+      "uzbek": "xona ichi, yopiq joy"
     },
     {
       "id": "day13-10",
       "term": "막다",
       "romanization": "makda",
-      "english": "to block, stop, prevent"
+      "english": "to block, stop, prevent",
+      "uzbek": "toʻsmoq, oldini olmoq"
     }
   ]
 }

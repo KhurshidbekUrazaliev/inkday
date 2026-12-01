@@ -4,6 +4,7 @@
   "number": 47,
   "slug": "wild-animals",
   "title": "Wild animals",
+  "titleUz": "Yovvoyi hayvonlar",
   "titleNative": "الْحَيَوَانَاتُ الْبَرِّيَّة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day47-01",
       "term": "الْأَسَد",
       "romanization": "al-asad",
-      "english": "lion"
+      "english": "lion",
+      "uzbek": "sher"
     },
     {
       "id": "ar-day47-02",
       "term": "الْفِيل",
       "romanization": "al-fiil",
-      "english": "elephant"
+      "english": "elephant",
+      "uzbek": "fil"
     },
     {
       "id": "ar-day47-03",
       "term": "الْقِرْد",
       "romanization": "al-qird",
-      "english": "monkey"
+      "english": "monkey",
+      "uzbek": "maymun"
     },
     {
       "id": "ar-day47-04",
       "term": "الثَّعْلَب",
       "romanization": "ath-tha‘lab",
-      "english": "fox"
+      "english": "fox",
+      "uzbek": "tulki"
     },
     {
       "id": "ar-day47-05",
       "term": "الدُّبّ",
       "romanization": "ad-dubb",
-      "english": "bear"
+      "english": "bear",
+      "uzbek": "ayiq"
     },
     {
       "id": "ar-day47-06",
       "term": "الْغَزَال",
       "romanization": "al-ghazaal",
-      "english": "gazelle"
+      "english": "gazelle",
+      "uzbek": "ohu, jayron"
     },
     {
       "id": "ar-day47-07",
       "term": "الزَّرَافَة",
       "romanization": "az-zaraafa",
-      "english": "giraffe"
+      "english": "giraffe",
+      "uzbek": "jirafa"
     },
     {
       "id": "ar-day47-08",
       "term": "الثُّعْبَان",
       "romanization": "ath-thu‘baan",
-      "english": "snake"
+      "english": "snake",
+      "uzbek": "ilon"
     },
     {
       "id": "ar-day47-09",
       "term": "السُّلَحْفَاة",
       "romanization": "as-sulahfaa",
-      "english": "tortoise, turtle"
+      "english": "tortoise, turtle",
+      "uzbek": "toshbaqa"
     },
     {
       "id": "ar-day47-10",
       "term": "النَّمِر",
       "romanization": "an-namir",
-      "english": "tiger"
+      "english": "tiger",
+      "uzbek": "yoʻlbars"
     }
   ]
 }

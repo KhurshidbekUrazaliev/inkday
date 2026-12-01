@@ -4,6 +4,7 @@
   "number": 44,
   "slug": "music-arts",
   "title": "Music and arts",
+  "titleUz": "Musiqa va sanʼat",
   "titleNative": "الْمُوسِيقَى وَالْفُنُون",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day44-01",
       "term": "الْأُغْنِيَة",
       "romanization": "al-ughniya",
-      "english": "song"
+      "english": "song",
+      "uzbek": "qoʻshiq"
     },
     {
       "id": "ar-day44-02",
       "term": "الْمُغَنِّي",
       "romanization": "al-mughannii",
-      "english": "singer"
+      "english": "singer",
+      "uzbek": "qoʻshiqchi"
     },
     {
       "id": "ar-day44-03",
       "term": "غَنَّى",
       "romanization": "ghannaa",
-      "english": "to sing"
+      "english": "to sing",
+      "uzbek": "qoʻshiq aytmoq"
     },
     {
       "id": "ar-day44-04",
       "term": "الْعُود",
       "romanization": "al-‘uud",
-      "english": "oud"
+      "english": "oud",
+      "uzbek": "ud (cholgʻu)"
     },
     {
       "id": "ar-day44-05",
       "term": "الطَّبْل",
       "romanization": "at-tabl",
-      "english": "drum"
+      "english": "drum",
+      "uzbek": "baraban, nogʻora"
     },
     {
       "id": "ar-day44-06",
       "term": "الْكَمَان",
       "romanization": "al-kamaan",
-      "english": "violin"
+      "english": "violin",
+      "uzbek": "skripka"
     },
     {
       "id": "ar-day44-07",
       "term": "الْبِيَانُو",
       "romanization": "al-biyaanuu",
-      "english": "piano"
+      "english": "piano",
+      "uzbek": "pianino"
     },
     {
       "id": "ar-day44-08",
       "term": "الْفَنَّان",
       "romanization": "al-fannaan",
-      "english": "artist"
+      "english": "artist",
+      "uzbek": "rassom, sanʼatkor"
     },
     {
       "id": "ar-day44-09",
       "term": "الْخَطُّ الْعَرَبِيّ",
       "romanization": "al-khatt al-‘arabii",
-      "english": "Arabic calligraphy"
+      "english": "Arabic calligraphy",
+      "uzbek": "arab xattotligi"
     },
     {
       "id": "ar-day44-10",
       "term": "رَسَمَ",
       "romanization": "rasama",
-      "english": "to draw"
+      "english": "to draw",
+      "uzbek": "rasm chizmoq"
     }
   ]
 }

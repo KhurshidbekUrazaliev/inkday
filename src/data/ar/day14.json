@@ -4,6 +4,7 @@
   "number": 14,
   "slug": "trains-buses",
   "title": "Trains and buses",
+  "titleUz": "Poyezd va avtobuslar",
   "titleNative": "الْقِطَارَات وَالْحَافِلَات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day14-01",
       "term": "الْمَحَطَّة",
       "romanization": "al-mahatta",
-      "english": "station"
+      "english": "station",
+      "uzbek": "bekat, vokzal"
     },
     {
       "id": "ar-day14-02",
       "term": "التَّذْكِرَة",
       "romanization": "at-tadhkira",
-      "english": "ticket"
+      "english": "ticket",
+      "uzbek": "chipta"
     },
     {
       "id": "ar-day14-03",
       "term": "الرَّصِيف",
       "romanization": "ar-rasiif",
-      "english": "platform"
+      "english": "platform",
+      "uzbek": "perron, platforma"
     },
     {
       "id": "ar-day14-04",
       "term": "مَوْقِفُ الْحَافِلَة",
       "romanization": "mawqif al-haafila",
-      "english": "bus stop"
+      "english": "bus stop",
+      "uzbek": "avtobus bekati"
     },
     {
       "id": "ar-day14-05",
       "term": "الْأُجْرَة",
       "romanization": "al-ujra",
-      "english": "fare"
+      "english": "fare",
+      "uzbek": "yoʻl haqi"
     },
     {
       "id": "ar-day14-06",
       "term": "الْجَدْوَل",
       "romanization": "al-jadwal",
-      "english": "timetable"
+      "english": "timetable",
+      "uzbek": "jadval"
     },
     {
       "id": "ar-day14-07",
       "term": "مَكْتَبُ التَّذَاكِر",
       "romanization": "maktab at-tadhaakir",
-      "english": "ticket office"
+      "english": "ticket office",
+      "uzbek": "chipta kassasi"
     },
     {
       "id": "ar-day14-08",
       "term": "الدَّرَجَةُ الْأُولَى",
       "romanization": "ad-daraja al-uulaa",
-      "english": "first class"
+      "english": "first class",
+      "uzbek": "birinchi klass"
     },
     {
       "id": "ar-day14-09",
       "term": "الْمَقْعَد",
       "romanization": "al-maq‘ad",
-      "english": "seat"
+      "english": "seat",
+      "uzbek": "oʻrindiq"
     },
     {
       "id": "ar-day14-10",
       "term": "الْخَطّ",
       "romanization": "al-khatt",
-      "english": "line"
+      "english": "line",
+      "uzbek": "yoʻnalish, liniya"
     }
   ]
 }

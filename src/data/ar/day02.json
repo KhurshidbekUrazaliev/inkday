@@ -4,6 +4,7 @@
   "number": 2,
   "slug": "numbers",
   "title": "Numbers",
+  "titleUz": "Sonlar",
   "titleNative": "الْأَعْدَاد",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day02-01",
       "term": "وَاحِد",
       "romanization": "waahid",
-      "english": "one"
+      "english": "one",
+      "uzbek": "bir"
     },
     {
       "id": "ar-day02-02",
       "term": "اِثْنَان",
       "romanization": "ithnaan",
-      "english": "two"
+      "english": "two",
+      "uzbek": "ikki"
     },
     {
       "id": "ar-day02-03",
       "term": "ثَلَاثَة",
       "romanization": "thalaatha",
-      "english": "three"
+      "english": "three",
+      "uzbek": "uch"
     },
     {
       "id": "ar-day02-04",
       "term": "أَرْبَعَة",
       "romanization": "arba‘a",
-      "english": "four"
+      "english": "four",
+      "uzbek": "toʻrt"
     },
     {
       "id": "ar-day02-05",
       "term": "خَمْسَة",
       "romanization": "khamsa",
-      "english": "five"
+      "english": "five",
+      "uzbek": "besh"
     },
     {
       "id": "ar-day02-06",
       "term": "سِتَّة",
       "romanization": "sitta",
-      "english": "six"
+      "english": "six",
+      "uzbek": "olti"
     },
     {
       "id": "ar-day02-07",
       "term": "سَبْعَة",
       "romanization": "sab‘a",
-      "english": "seven"
+      "english": "seven",
+      "uzbek": "yetti"
     },
     {
       "id": "ar-day02-08",
       "term": "ثَمَانِيَة",
       "romanization": "thamaaniya",
-      "english": "eight"
+      "english": "eight",
+      "uzbek": "sakkiz"
     },
     {
       "id": "ar-day02-09",
       "term": "تِسْعَة",
       "romanization": "tis‘a",
-      "english": "nine"
+      "english": "nine",
+      "uzbek": "toʻqqiz"
     },
     {
       "id": "ar-day02-10",
       "term": "عَشَرَة",
       "romanization": "‘ashara",
-      "english": "ten"
+      "english": "ten",
+      "uzbek": "oʻn"
     }
   ]
 }

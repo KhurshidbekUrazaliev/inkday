@@ -4,6 +4,7 @@
   "number": 13,
   "slug": "on-the-road",
   "title": "On the road",
+  "titleUz": "Yoʻlda",
   "titleNative": "عَلَى الطَّرِيق",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day13-01",
       "term": "الشَّارِع",
       "romanization": "ash-shaari‘",
-      "english": "street"
+      "english": "street",
+      "uzbek": "koʻcha"
     },
     {
       "id": "ar-day13-02",
       "term": "الطَّرِيق",
       "romanization": "at-tariiq",
-      "english": "road, route"
+      "english": "road, route",
+      "uzbek": "yoʻl"
     },
     {
       "id": "ar-day13-03",
       "term": "الْجِسْر",
       "romanization": "al-jisr",
-      "english": "bridge"
+      "english": "bridge",
+      "uzbek": "koʻprik"
     },
     {
       "id": "ar-day13-04",
       "term": "السَّائِق",
       "romanization": "as-saa’iq",
-      "english": "driver"
+      "english": "driver",
+      "uzbek": "haydovchi"
     },
     {
       "id": "ar-day13-05",
       "term": "الرَّاكِب",
       "romanization": "ar-raakib",
-      "english": "passenger"
+      "english": "passenger",
+      "uzbek": "yoʻlovchi"
     },
     {
       "id": "ar-day13-06",
       "term": "زَحْمَةُ السَّيْر",
       "romanization": "zahmat as-sayr",
-      "english": "traffic jam"
+      "english": "traffic jam",
+      "uzbek": "tirbandlik"
     },
     {
       "id": "ar-day13-07",
       "term": "مَحَطَّةُ الْوَقُود",
       "romanization": "mahattat al-waquud",
-      "english": "petrol station"
+      "english": "petrol station",
+      "uzbek": "yoqilgʻi quyish shoxobchasi"
     },
     {
       "id": "ar-day13-08",
       "term": "الْمَوْقِف",
       "romanization": "al-mawqif",
-      "english": "parking space"
+      "english": "parking space",
+      "uzbek": "avtoturargoh joyi"
     },
     {
       "id": "ar-day13-09",
       "term": "الْحَادِث",
       "romanization": "al-haadith",
-      "english": "accident"
+      "english": "accident",
+      "uzbek": "baxtsiz hodisa, avariya"
     },
     {
       "id": "ar-day13-10",
       "term": "حِزَامُ الْأَمَان",
       "romanization": "hizaam al-amaan",
-      "english": "seatbelt"
+      "english": "seatbelt",
+      "uzbek": "xavfsizlik kamari"
     }
   ]
 }

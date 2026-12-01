@@ -4,6 +4,7 @@
   "number": 50,
   "slug": "graduation-day",
   "title": "Graduation day",
+  "titleUz": "Bitiruv kuni",
   "titleNative": "졸업하는 날",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day50-01",
       "term": "졸업",
       "romanization": "joreop",
-      "english": "graduation"
+      "english": "graduation",
+      "uzbek": "bitirish (oʻqishni)"
     },
     {
       "id": "day50-02",
       "term": "졸업식",
       "romanization": "joreopsik",
-      "english": "graduation ceremony"
+      "english": "graduation ceremony",
+      "uzbek": "bitiruv marosimi"
     },
     {
       "id": "day50-03",
       "term": "졸업장",
       "romanization": "joreopjang",
-      "english": "diploma"
+      "english": "diploma",
+      "uzbek": "diplom"
     },
     {
       "id": "day50-04",
       "term": "학사모",
       "romanization": "haksamo",
-      "english": "graduation cap"
+      "english": "graduation cap",
+      "uzbek": "bitiruvchi shlyapasi"
     },
     {
       "id": "day50-05",
       "term": "학위",
       "romanization": "hagwi",
-      "english": "academic degree"
+      "english": "academic degree",
+      "uzbek": "ilmiy daraja"
     },
     {
       "id": "day50-06",
       "term": "졸업생",
       "romanization": "joreopsaeng",
-      "english": "graduate"
+      "english": "graduate",
+      "uzbek": "bitiruvchi"
     },
     {
       "id": "day50-07",
       "term": "동창",
       "romanization": "dongchang",
-      "english": "former schoolmate"
+      "english": "former schoolmate",
+      "uzbek": "sinfdosh, kursdosh"
     },
     {
       "id": "day50-08",
       "term": "후배",
       "romanization": "hubae",
-      "english": "junior schoolmate or colleague"
+      "english": "junior schoolmate or colleague",
+      "uzbek": "kichik kursdosh, kichik hamkasb"
     },
     {
       "id": "day50-09",
       "term": "교가",
       "romanization": "gyoga",
-      "english": "school song"
+      "english": "school song",
+      "uzbek": "maktab madhiyasi"
     },
     {
       "id": "day50-10",
       "term": "꽃다발",
       "romanization": "kkotdabal",
-      "english": "bouquet"
+      "english": "bouquet",
+      "uzbek": "guldasta"
     }
   ]
 }

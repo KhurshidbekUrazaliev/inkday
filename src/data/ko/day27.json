@@ -4,6 +4,7 @@
   "number": 27,
   "slug": "visiting-a-clinic",
   "title": "Visiting a clinic",
+  "titleUz": "Shifoxonada",
   "titleNative": "의원에서 진료받기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day27-01",
       "term": "의원",
       "romanization": "uiwon",
-      "english": "local medical clinic"
+      "english": "local medical clinic",
+      "uzbek": "mahalliy klinika"
     },
     {
       "id": "day27-02",
       "term": "의사",
       "romanization": "uisa",
-      "english": "doctor"
+      "english": "doctor",
+      "uzbek": "shifokor"
     },
     {
       "id": "day27-03",
       "term": "간호사",
       "romanization": "ganhosa",
-      "english": "nurse"
+      "english": "nurse",
+      "uzbek": "hamshira"
     },
     {
       "id": "day27-04",
       "term": "환자",
       "romanization": "hwanja",
-      "english": "patient"
+      "english": "patient",
+      "uzbek": "bemor"
     },
     {
       "id": "day27-05",
       "term": "진료실",
       "romanization": "jillyosil",
-      "english": "consultation room"
+      "english": "consultation room",
+      "uzbek": "qabul xonasi"
     },
     {
       "id": "day27-06",
       "term": "대기실",
       "romanization": "daegisil",
-      "english": "waiting room"
+      "english": "waiting room",
+      "uzbek": "kutish zali"
     },
     {
       "id": "day27-07",
       "term": "증상",
       "romanization": "jeungsang",
-      "english": "symptom"
+      "english": "symptom",
+      "uzbek": "alomat, belgi"
     },
     {
       "id": "day27-08",
       "term": "기침",
       "romanization": "gichim",
-      "english": "cough"
+      "english": "cough",
+      "uzbek": "yoʻtal"
     },
     {
       "id": "day27-09",
       "term": "체온",
       "romanization": "che-on",
-      "english": "body temperature"
+      "english": "body temperature",
+      "uzbek": "tana harorati"
     },
     {
       "id": "day27-10",
       "term": "청진기",
       "romanization": "cheongjingi",
-      "english": "stethoscope"
+      "english": "stethoscope",
+      "uzbek": "stetoskop"
     }
   ]
 }

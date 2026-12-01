@@ -4,6 +4,7 @@
   "number": 29,
   "slug": "exercise-and-fitness",
   "title": "Exercise and fitness",
+  "titleUz": "Sport va jismoniy tayyorgarlik",
   "titleNative": "운동과 체력",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day29-01",
       "term": "운동하다",
       "romanization": "undonghada",
-      "english": "to exercise"
+      "english": "to exercise",
+      "uzbek": "sport bilan shugʻullanmoq"
     },
     {
       "id": "day29-02",
       "term": "체력",
       "romanization": "cheryeok",
-      "english": "physical strength"
+      "english": "physical strength",
+      "uzbek": "jismoniy kuch, chidamlilik"
     },
     {
       "id": "day29-03",
       "term": "근육",
       "romanization": "geunyuk",
-      "english": "muscle"
+      "english": "muscle",
+      "uzbek": "muskul, mushak"
     },
     {
       "id": "day29-04",
       "term": "아령",
       "romanization": "aryeong",
-      "english": "dumbbell"
+      "english": "dumbbell",
+      "uzbek": "gantel"
     },
     {
       "id": "day29-05",
       "term": "줄넘기",
       "romanization": "julleomgi",
-      "english": "jumping rope"
+      "english": "jumping rope",
+      "uzbek": "arqon sakrash"
     },
     {
       "id": "day29-06",
       "term": "스트레칭",
       "romanization": "seuteureching",
-      "english": "stretching"
+      "english": "stretching",
+      "uzbek": "choʻzilish mashqlari"
     },
     {
       "id": "day29-07",
       "term": "달리기",
       "romanization": "dalligi",
-      "english": "running"
+      "english": "running",
+      "uzbek": "yugurish"
     },
     {
       "id": "day29-08",
       "term": "팔 굽혀 펴기",
       "romanization": "pal gupyeo pyeogi",
-      "english": "push-ups"
+      "english": "push-ups",
+      "uzbek": "qoʻlda koʻtarilish (otjimaniya)"
     },
     {
       "id": "day29-09",
       "term": "땀",
       "romanization": "ttam",
-      "english": "sweat"
+      "english": "sweat",
+      "uzbek": "ter"
     },
     {
       "id": "day29-10",
       "term": "숨이 차다",
       "romanization": "sumi chada",
-      "english": "to be out of breath"
+      "english": "to be out of breath",
+      "uzbek": "nafasi tiqilmoq, hansiramoq"
     }
   ]
 }

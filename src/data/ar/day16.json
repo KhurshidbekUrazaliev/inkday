@@ -4,6 +4,7 @@
   "number": 16,
   "slug": "directions",
   "title": "Directions",
+  "titleUz": "Yoʻnalishlar",
   "titleNative": "الِاتِّجَاهَات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day16-01",
       "term": "مَشَى",
       "romanization": "mashaa",
-      "english": "to walk"
+      "english": "to walk",
+      "uzbek": "piyoda yurmoq"
     },
     {
       "id": "ar-day16-02",
       "term": "قَادَ",
       "romanization": "qaada",
-      "english": "to drive"
+      "english": "to drive",
+      "uzbek": "(mashina) haydamoq"
     },
     {
       "id": "ar-day16-03",
       "term": "اِنْعَطَفَ",
       "romanization": "in‘atafa",
-      "english": "to turn"
+      "english": "to turn",
+      "uzbek": "burilmoq"
     },
     {
       "id": "ar-day16-04",
       "term": "الْيَمِين",
       "romanization": "al-yamiin",
-      "english": "right"
+      "english": "right",
+      "uzbek": "oʻng"
     },
     {
       "id": "ar-day16-05",
       "term": "الْيَسَار",
       "romanization": "al-yasaar",
-      "english": "left"
+      "english": "left",
+      "uzbek": "chap"
     },
     {
       "id": "ar-day16-06",
       "term": "إِلَى الْأَمَام",
       "romanization": "ilaa al-amaam",
-      "english": "straight ahead, forward"
+      "english": "straight ahead, forward",
+      "uzbek": "toʻgʻriga, oldinga"
     },
     {
       "id": "ar-day16-07",
       "term": "قَرِيب",
       "romanization": "qariib",
-      "english": "near"
+      "english": "near",
+      "uzbek": "yaqin"
     },
     {
       "id": "ar-day16-08",
       "term": "بَعِيد",
       "romanization": "ba‘iid",
-      "english": "far"
+      "english": "far",
+      "uzbek": "uzoq"
     },
     {
       "id": "ar-day16-09",
       "term": "الْخَرِيطَة",
       "romanization": "al-khariita",
-      "english": "map"
+      "english": "map",
+      "uzbek": "xarita"
     },
     {
       "id": "ar-day16-10",
       "term": "الْإِشَارَة",
       "romanization": "al-ishaara",
-      "english": "sign, signal"
+      "english": "sign, signal",
+      "uzbek": "belgi, ishora"
     }
   ]
 }

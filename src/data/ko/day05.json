@@ -4,6 +4,7 @@
   "number": 5,
   "slug": "decisions",
   "title": "Decisions & Opinions",
+  "titleUz": "Qarorlar va fikrlar",
   "titleNative": "결정과 의견",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day05-01",
       "term": "결정하다",
       "romanization": "gyeoljeonghada",
-      "english": "to decide"
+      "english": "to decide",
+      "uzbek": "qaror qilmoq"
     },
     {
       "id": "day05-02",
       "term": "의견",
       "romanization": "uigyeon",
-      "english": "opinion"
+      "english": "opinion",
+      "uzbek": "fikr"
     },
     {
       "id": "day05-03",
       "term": "차이",
       "romanization": "chai",
-      "english": "difference"
+      "english": "difference",
+      "uzbek": "farq"
     },
     {
       "id": "day05-04",
       "term": "모이다",
       "romanization": "moida",
-      "english": "to gather"
+      "english": "to gather",
+      "uzbek": "yigʻilmoq"
     },
     {
       "id": "day05-05",
       "term": "찬성하다",
       "romanization": "chanseonghada",
-      "english": "to agree"
+      "english": "to agree",
+      "uzbek": "rozi boʻlmoq, qoʻllab-quvvatlamoq"
     },
     {
       "id": "day05-06",
       "term": "반대하다",
       "romanization": "bandaehada",
-      "english": "to oppose"
+      "english": "to oppose",
+      "uzbek": "qarshi chiqmoq"
     },
     {
       "id": "day05-07",
       "term": "충분히",
       "romanization": "chungbunhi",
-      "english": "sufficiently"
+      "english": "sufficiently",
+      "uzbek": "yetarlicha"
     },
     {
       "id": "day05-08",
       "term": "만족하다",
       "romanization": "manjokhada",
-      "english": "to be satisfied"
+      "english": "to be satisfied",
+      "uzbek": "mamnun boʻlmoq"
     },
     {
       "id": "day05-09",
       "term": "방향",
       "romanization": "banghyang",
-      "english": "direction"
+      "english": "direction",
+      "uzbek": "yoʻnalish"
     },
     {
       "id": "day05-10",
       "term": "선택하다",
       "romanization": "seontaek-hada",
-      "english": "to choose"
+      "english": "to choose",
+      "uzbek": "tanlamoq"
     }
   ]
 }

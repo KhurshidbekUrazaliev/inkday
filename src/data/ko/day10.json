@@ -4,6 +4,7 @@
   "number": 10,
   "slug": "imagination",
   "title": "Imagination",
+  "titleUz": "Tasavvur",
   "titleNative": "상상",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day10-01",
       "term": "조카",
       "romanization": "joka",
-      "english": "nephew, niece"
+      "english": "nephew, niece",
+      "uzbek": "jiyan"
     },
     {
       "id": "day10-02",
       "term": "서투르다",
       "romanization": "seotureuda",
-      "english": "to be clumsy, unskilled"
+      "english": "to be clumsy, unskilled",
+      "uzbek": "noʻnoq, tajribasiz"
     },
     {
       "id": "day10-03",
       "term": "직접",
       "romanization": "jikjeop",
-      "english": "directly, personally"
+      "english": "directly, personally",
+      "uzbek": "bevosita, shaxsan"
     },
     {
       "id": "day10-04",
       "term": "장난감",
       "romanization": "jangnangam",
-      "english": "toy"
+      "english": "toy",
+      "uzbek": "oʻyinchoq"
     },
     {
       "id": "day10-05",
       "term": "인형",
       "romanization": "inhyeong",
-      "english": "doll"
+      "english": "doll",
+      "uzbek": "qoʻgʻirchoq"
     },
     {
       "id": "day10-06",
       "term": "풍선",
       "romanization": "pungseon",
-      "english": "balloon"
+      "english": "balloon",
+      "uzbek": "havo shari"
     },
     {
       "id": "day10-07",
       "term": "멋지다",
       "romanization": "meotjida",
-      "english": "to be cool, wonderful"
+      "english": "to be cool, wonderful",
+      "uzbek": "ajoyib, zoʻr"
     },
     {
       "id": "day10-08",
       "term": "꾸미다",
       "romanization": "kkumida",
-      "english": "to decorate, to make up"
+      "english": "to decorate, to make up",
+      "uzbek": "bezamoq; pardoz qilmoq"
     },
     {
       "id": "day10-09",
       "term": "정신없다",
       "romanization": "jeongsineopda",
-      "english": "to be busy, hectic"
+      "english": "to be busy, hectic",
+      "uzbek": "juda band, sarosimada"
     },
     {
       "id": "day10-10",
       "term": "상상하다",
       "romanization": "sangsanghada",
-      "english": "to imagine"
+      "english": "to imagine",
+      "uzbek": "tasavvur qilmoq"
     }
   ]
 }

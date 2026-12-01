@@ -4,6 +4,7 @@
   "number": 36,
   "slug": "body",
   "title": "The body",
+  "titleUz": "Tana",
   "titleNative": "الْجِسْم",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day36-01",
       "term": "الرَّأْس",
       "romanization": "ar-ra’s",
-      "english": "head"
+      "english": "head",
+      "uzbek": "bosh"
     },
     {
       "id": "ar-day36-02",
       "term": "الْوَجْه",
       "romanization": "al-wajh",
-      "english": "face"
+      "english": "face",
+      "uzbek": "yuz"
     },
     {
       "id": "ar-day36-03",
       "term": "الْعَيْن",
       "romanization": "al-‘ayn",
-      "english": "eye"
+      "english": "eye",
+      "uzbek": "koʻz"
     },
     {
       "id": "ar-day36-04",
       "term": "الْأُذُن",
       "romanization": "al-udhun",
-      "english": "ear"
+      "english": "ear",
+      "uzbek": "quloq"
     },
     {
       "id": "ar-day36-05",
       "term": "الْأَنْف",
       "romanization": "al-anf",
-      "english": "nose"
+      "english": "nose",
+      "uzbek": "burun"
     },
     {
       "id": "ar-day36-06",
       "term": "الْفَم",
       "romanization": "al-fam",
-      "english": "mouth"
+      "english": "mouth",
+      "uzbek": "ogʻiz"
     },
     {
       "id": "ar-day36-07",
       "term": "الشَّعْر",
       "romanization": "ash-sha‘r",
-      "english": "hair"
+      "english": "hair",
+      "uzbek": "soch"
     },
     {
       "id": "ar-day36-08",
       "term": "الْيَد",
       "romanization": "al-yad",
-      "english": "hand"
+      "english": "hand",
+      "uzbek": "qoʻl"
     },
     {
       "id": "ar-day36-09",
       "term": "الرِّجْل",
       "romanization": "ar-rijl",
-      "english": "leg"
+      "english": "leg",
+      "uzbek": "oyoq"
     },
     {
       "id": "ar-day36-10",
       "term": "الْقَلْب",
       "romanization": "al-qalb",
-      "english": "heart"
+      "english": "heart",
+      "uzbek": "yurak"
     }
   ]
 }

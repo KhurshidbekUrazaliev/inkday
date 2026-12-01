@@ -4,6 +4,7 @@
   "number": 23,
   "slug": "fruit",
   "title": "Fruit",
+  "titleUz": "Mevalar",
   "titleNative": "الْفَوَاكِه",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day23-01",
       "term": "التُّفَّاح",
       "romanization": "at-tuffaah",
-      "english": "apple"
+      "english": "apple",
+      "uzbek": "olma"
     },
     {
       "id": "ar-day23-02",
       "term": "الْمَوْز",
       "romanization": "al-mawz",
-      "english": "banana"
+      "english": "banana",
+      "uzbek": "banan"
     },
     {
       "id": "ar-day23-03",
       "term": "الْبُرْتُقَال",
       "romanization": "al-burtuqaal",
-      "english": "orange"
+      "english": "orange",
+      "uzbek": "apelsin"
     },
     {
       "id": "ar-day23-04",
       "term": "الْعِنَب",
       "romanization": "al-‘inab",
-      "english": "grapes"
+      "english": "grapes",
+      "uzbek": "uzum"
     },
     {
       "id": "ar-day23-05",
       "term": "اللَّيْمُون",
       "romanization": "al-laymuun",
-      "english": "lemon"
+      "english": "lemon",
+      "uzbek": "limon"
     },
     {
       "id": "ar-day23-06",
       "term": "التَّمْر",
       "romanization": "at-tamr",
-      "english": "dates"
+      "english": "dates",
+      "uzbek": "xurmo"
     },
     {
       "id": "ar-day23-07",
       "term": "التِّين",
       "romanization": "at-tiin",
-      "english": "figs"
+      "english": "figs",
+      "uzbek": "anjir"
     },
     {
       "id": "ar-day23-08",
       "term": "الرُّمَّان",
       "romanization": "ar-rummaan",
-      "english": "pomegranate"
+      "english": "pomegranate",
+      "uzbek": "anor"
     },
     {
       "id": "ar-day23-09",
       "term": "الْبِطِّيخ",
       "romanization": "al-bittiikh",
-      "english": "watermelon"
+      "english": "watermelon",
+      "uzbek": "tarvuz"
     },
     {
       "id": "ar-day23-10",
       "term": "الْفَرَاوْلَة",
       "romanization": "al-faraawla",
-      "english": "strawberries"
+      "english": "strawberries",
+      "uzbek": "qulupnay"
     }
   ]
 }

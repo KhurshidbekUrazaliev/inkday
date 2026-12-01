@@ -4,6 +4,7 @@
   "number": 42,
   "slug": "at-the-laundromat",
   "title": "At the laundromat",
+  "titleUz": "Kir yuvish xonasida",
   "titleNative": "빨래방에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day42-01",
       "term": "빨래방",
       "romanization": "ppallaebang",
-      "english": "laundromat"
+      "english": "laundromat",
+      "uzbek": "oʻz-oʻziga xizmat kir yuvish xonasi"
     },
     {
       "id": "day42-02",
       "term": "세탁기",
       "romanization": "setakgi",
-      "english": "washing machine"
+      "english": "washing machine",
+      "uzbek": "kir yuvish mashinasi"
     },
     {
       "id": "day42-03",
       "term": "건조기",
       "romanization": "geonjogi",
-      "english": "clothes dryer"
+      "english": "clothes dryer",
+      "uzbek": "kir quritish mashinasi"
     },
     {
       "id": "day42-04",
       "term": "세제",
       "romanization": "seje",
-      "english": "laundry detergent"
+      "english": "laundry detergent",
+      "uzbek": "kir yuvish vositasi"
     },
     {
       "id": "day42-05",
       "term": "섬유 유연제",
       "romanization": "seomyu yuyeonje",
-      "english": "fabric softener"
+      "english": "fabric softener",
+      "uzbek": "mato yumshatgich"
     },
     {
       "id": "day42-06",
       "term": "탈수",
       "romanization": "talsu",
-      "english": "spin-drying (laundry)"
+      "english": "spin-drying (laundry)",
+      "uzbek": "siqish (kirni)"
     },
     {
       "id": "day42-07",
       "term": "헹구다",
       "romanization": "hengguda",
-      "english": "to rinse"
+      "english": "to rinse",
+      "uzbek": "chayqamoq"
     },
     {
       "id": "day42-08",
       "term": "널다",
       "romanization": "neolda",
-      "english": "to hang laundry out to dry"
+      "english": "to hang laundry out to dry",
+      "uzbek": "quritishga osmoq"
     },
     {
       "id": "day42-09",
       "term": "개다",
       "romanization": "gaeda",
-      "english": "to fold clothes"
+      "english": "to fold clothes",
+      "uzbek": "taxlamoq (kiyimni)"
     },
     {
       "id": "day42-10",
       "term": "얼룩",
       "romanization": "eolluk",
-      "english": "stain"
+      "english": "stain",
+      "uzbek": "dogʻ"
     }
   ]
 }

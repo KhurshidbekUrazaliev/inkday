@@ -4,6 +4,7 @@
   "number": 26,
   "slug": "ordering-at-a-cafe",
   "title": "Ordering at a café",
+  "titleUz": "Kafeda buyurtma berish",
   "titleNative": "카페에서 주문하기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day26-01",
       "term": "카페",
       "romanization": "kape",
-      "english": "café"
+      "english": "café",
+      "uzbek": "kafe"
     },
     {
       "id": "day26-02",
       "term": "메뉴판",
       "romanization": "menyupan",
-      "english": "menu"
+      "english": "menu",
+      "uzbek": "menyu"
     },
     {
       "id": "day26-03",
       "term": "주문하다",
       "romanization": "jumunhada",
-      "english": "to order"
+      "english": "to order",
+      "uzbek": "buyurtma bermoq"
     },
     {
       "id": "day26-04",
       "term": "커피",
       "romanization": "keopi",
-      "english": "coffee"
+      "english": "coffee",
+      "uzbek": "qahva"
     },
     {
       "id": "day26-05",
       "term": "라테",
       "romanization": "rate",
-      "english": "latte"
+      "english": "latte",
+      "uzbek": "latte"
     },
     {
       "id": "day26-06",
       "term": "우유",
       "romanization": "uyu",
-      "english": "milk"
+      "english": "milk",
+      "uzbek": "sut"
     },
     {
       "id": "day26-07",
       "term": "얼음",
       "romanization": "eoreum",
-      "english": "ice"
+      "english": "ice",
+      "uzbek": "muz"
     },
     {
       "id": "day26-08",
       "term": "빨대",
       "romanization": "ppaldae",
-      "english": "drinking straw"
+      "english": "drinking straw",
+      "uzbek": "ichimlik naychasi"
     },
     {
       "id": "day26-09",
       "term": "머그잔",
       "romanization": "meugeujan",
-      "english": "mug"
+      "english": "mug",
+      "uzbek": "krujka"
     },
     {
       "id": "day26-10",
       "term": "시럽",
       "romanization": "sireop",
-      "english": "syrup"
+      "english": "syrup",
+      "uzbek": "sirop"
     }
   ]
 }

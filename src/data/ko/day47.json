@@ -4,6 +4,7 @@
   "number": 47,
   "slug": "cycling-by-the-river",
   "title": "Cycling by the river",
+  "titleUz": "Daryo boʻyida velosiped",
   "titleNative": "강변에서 자전거 타기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day47-01",
       "term": "자전거",
       "romanization": "jajeongeo",
-      "english": "bicycle"
+      "english": "bicycle",
+      "uzbek": "velosiped"
     },
     {
       "id": "day47-02",
       "term": "강변",
       "romanization": "gangbyeon",
-      "english": "riverside"
+      "english": "riverside",
+      "uzbek": "daryo boʻyi"
     },
     {
       "id": "day47-03",
       "term": "페달",
       "romanization": "pedal",
-      "english": "pedal"
+      "english": "pedal",
+      "uzbek": "pedal"
     },
     {
       "id": "day47-04",
       "term": "체인",
       "romanization": "chein",
-      "english": "chain"
+      "english": "chain",
+      "uzbek": "zanjir"
     },
     {
       "id": "day47-05",
       "term": "안장",
       "romanization": "anjang",
-      "english": "saddle"
+      "english": "saddle",
+      "uzbek": "egar, oʻtirgʻich"
     },
     {
       "id": "day47-06",
       "term": "브레이크",
       "romanization": "beureikeu",
-      "english": "brake"
+      "english": "brake",
+      "uzbek": "tormoz"
     },
     {
       "id": "day47-07",
       "term": "헬멧",
       "romanization": "helmet",
-      "english": "helmet"
+      "english": "helmet",
+      "uzbek": "dubulgʻa"
     },
     {
       "id": "day47-08",
       "term": "자전거 도로",
       "romanization": "jajeongeo doro",
-      "english": "bicycle path"
+      "english": "bicycle path",
+      "uzbek": "velosiped yoʻlagi"
     },
     {
       "id": "day47-09",
       "term": "바퀴",
       "romanization": "bakwi",
-      "english": "wheel"
+      "english": "wheel",
+      "uzbek": "gʻildirak"
     },
     {
       "id": "day47-10",
       "term": "강바람",
       "romanization": "gangbaram",
-      "english": "river breeze"
+      "english": "river breeze",
+      "uzbek": "daryo shabadasi"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 46,
   "slug": "checking-into-a-hotel",
   "title": "Checking into a hotel",
+  "titleUz": "Mehmonxonaga joylashish",
   "titleNative": "호텔에 체크인하기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day46-01",
       "term": "호텔",
       "romanization": "hotel",
-      "english": "hotel"
+      "english": "hotel",
+      "uzbek": "mehmonxona"
     },
     {
       "id": "day46-02",
       "term": "객실",
       "romanization": "gaeksil",
-      "english": "guest room"
+      "english": "guest room",
+      "uzbek": "mehmon xonasi"
     },
     {
       "id": "day46-03",
       "term": "숙박",
       "romanization": "sukbak",
-      "english": "overnight stay"
+      "english": "overnight stay",
+      "uzbek": "tunab qolish"
     },
     {
       "id": "day46-04",
       "term": "로비",
       "romanization": "robi",
-      "english": "lobby"
+      "english": "lobby",
+      "uzbek": "qabulxona zali, lobbi"
     },
     {
       "id": "day46-05",
       "term": "조식",
       "romanization": "josik",
-      "english": "breakfast (at a hotel)"
+      "english": "breakfast (at a hotel)",
+      "uzbek": "nonushta (mehmonxonada)"
     },
     {
       "id": "day46-06",
       "term": "룸서비스",
       "romanization": "rumseobiseu",
-      "english": "room service"
+      "english": "room service",
+      "uzbek": "xonaga xizmat koʻrsatish"
     },
     {
       "id": "day46-07",
       "term": "프런트",
       "romanization": "peureonteu",
-      "english": "front desk"
+      "english": "front desk",
+      "uzbek": "qabul stoli, resepshn"
     },
     {
       "id": "day46-08",
       "term": "체크인",
       "romanization": "chekeuin",
-      "english": "check-in"
+      "english": "check-in",
+      "uzbek": "roʻyxatdan oʻtib joylashish"
     },
     {
       "id": "day46-09",
       "term": "체크아웃",
       "romanization": "chekeuaut",
-      "english": "checkout"
+      "english": "checkout",
+      "uzbek": "xonani boʻshatish"
     },
     {
       "id": "day46-10",
       "term": "카드 키",
       "romanization": "kadeu ki",
-      "english": "key card"
+      "english": "key card",
+      "uzbek": "kalit karta"
     }
   ]
 }

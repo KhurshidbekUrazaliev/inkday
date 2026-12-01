@@ -4,6 +4,7 @@
   "number": 24,
   "slug": "vegetables",
   "title": "Vegetables",
+  "titleUz": "Sabzavotlar",
   "titleNative": "الْخُضْرَوَات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day24-01",
       "term": "الطَّمَاطِم",
       "romanization": "at-tamaatim",
-      "english": "tomatoes"
+      "english": "tomatoes",
+      "uzbek": "pomidor"
     },
     {
       "id": "ar-day24-02",
       "term": "الْبَطَاطَا",
       "romanization": "al-bataataa",
-      "english": "potatoes"
+      "english": "potatoes",
+      "uzbek": "kartoshka"
     },
     {
       "id": "ar-day24-03",
       "term": "الْخِيَار",
       "romanization": "al-khiyaar",
-      "english": "cucumber"
+      "english": "cucumber",
+      "uzbek": "bodring"
     },
     {
       "id": "ar-day24-04",
       "term": "الْجَزَر",
       "romanization": "al-jazar",
-      "english": "carrots"
+      "english": "carrots",
+      "uzbek": "sabzi"
     },
     {
       "id": "ar-day24-05",
       "term": "الْبَصَل",
       "romanization": "al-basal",
-      "english": "onions"
+      "english": "onions",
+      "uzbek": "piyoz"
     },
     {
       "id": "ar-day24-06",
       "term": "الثُّوم",
       "romanization": "ath-thuum",
-      "english": "garlic"
+      "english": "garlic",
+      "uzbek": "sarimsoq"
     },
     {
       "id": "ar-day24-07",
       "term": "الْخَسّ",
       "romanization": "al-khass",
-      "english": "lettuce"
+      "english": "lettuce",
+      "uzbek": "salat bargi"
     },
     {
       "id": "ar-day24-08",
       "term": "الْبَاذِنْجَان",
       "romanization": "al-baadhinjaan",
-      "english": "aubergine, eggplant"
+      "english": "aubergine, eggplant",
+      "uzbek": "baqlajon"
     },
     {
       "id": "ar-day24-09",
       "term": "الْفُلْفُل",
       "romanization": "al-fulful",
-      "english": "pepper"
+      "english": "pepper",
+      "uzbek": "qalampir"
     },
     {
       "id": "ar-day24-10",
       "term": "الْفُطْر",
       "romanization": "al-futr",
-      "english": "mushrooms"
+      "english": "mushrooms",
+      "uzbek": "qoʻziqorin"
     }
   ]
 }

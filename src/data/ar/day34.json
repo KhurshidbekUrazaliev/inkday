@@ -4,6 +4,7 @@
   "number": 34,
   "slug": "phone-internet",
   "title": "Phone and internet",
+  "titleUz": "Telefon va internet",
   "titleNative": "الْهَاتِف وَالْإِنْتَرْنِت",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day34-01",
       "term": "الْهَاتِف",
       "romanization": "al-haatif",
-      "english": "telephone"
+      "english": "telephone",
+      "uzbek": "telefon"
     },
     {
       "id": "ar-day34-02",
       "term": "الْجَوَّال",
       "romanization": "al-jawwaal",
-      "english": "mobile phone"
+      "english": "mobile phone",
+      "uzbek": "mobil telefon"
     },
     {
       "id": "ar-day34-03",
       "term": "الْإِنْتَرْنِت",
       "romanization": "al-intarnit",
-      "english": "internet"
+      "english": "internet",
+      "uzbek": "internet"
     },
     {
       "id": "ar-day34-04",
       "term": "الْبَرِيدُ الْإِلِكْتُرُونِيّ",
       "romanization": "al-bariid al-ilikturuunii",
-      "english": "email"
+      "english": "email",
+      "uzbek": "elektron pochta"
     },
     {
       "id": "ar-day34-05",
       "term": "الرِّسَالَة",
       "romanization": "ar-risaala",
-      "english": "message, letter"
+      "english": "message, letter",
+      "uzbek": "xabar, xat"
     },
     {
       "id": "ar-day34-06",
       "term": "كَلِمَةُ السِّرّ",
       "romanization": "kalimat as-sirr",
-      "english": "password"
+      "english": "password",
+      "uzbek": "parol"
     },
     {
       "id": "ar-day34-07",
       "term": "الشَّاشَة",
       "romanization": "ash-shaasha",
-      "english": "screen"
+      "english": "screen",
+      "uzbek": "ekran"
     },
     {
       "id": "ar-day34-08",
       "term": "الْمَوْقِع",
       "romanization": "al-mawqi‘",
-      "english": "website, site"
+      "english": "website, site",
+      "uzbek": "veb-sayt, sayt"
     },
     {
       "id": "ar-day34-09",
       "term": "الْبَطَّارِيَّة",
       "romanization": "al-battaariyya",
-      "english": "battery"
+      "english": "battery",
+      "uzbek": "batareya"
     },
     {
       "id": "ar-day34-10",
       "term": "اِتَّصَلَ",
       "romanization": "ittasala",
-      "english": "to call"
+      "english": "to call",
+      "uzbek": "qoʻngʻiroq qilmoq"
     }
   ]
 }

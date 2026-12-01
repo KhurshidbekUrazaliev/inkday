@@ -4,6 +4,7 @@
   "number": 2,
   "slug": "travel-prep",
   "title": "Travel Prep",
+  "titleUz": "Safarga tayyorgarlik",
   "titleNative": "여행 준비",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day02-01",
       "term": "비자",
       "romanization": "bija",
-      "english": "visa"
+      "english": "visa",
+      "uzbek": "viza"
     },
     {
       "id": "day02-02",
       "term": "발급",
       "romanization": "balgeup",
-      "english": "issuance, to issue"
+      "english": "issuance, to issue",
+      "uzbek": "(hujjat) berish, rasmiylashtirish"
     },
     {
       "id": "day02-03",
       "term": "해외여행",
       "romanization": "haeoeyeohaeng",
-      "english": "overseas travel"
+      "english": "overseas travel",
+      "uzbek": "chet elga sayohat"
     },
     {
       "id": "day02-04",
       "term": "일정",
       "romanization": "iljeong",
-      "english": "schedule, itinerary"
+      "english": "schedule, itinerary",
+      "uzbek": "reja, safar rejasi"
     },
     {
       "id": "day02-05",
       "term": "일행",
       "romanization": "ilhaeng",
-      "english": "travel companion, party"
+      "english": "travel companion, party",
+      "uzbek": "hamrohlar, guruh"
     },
     {
       "id": "day02-06",
       "term": "전통",
       "romanization": "jeontong",
-      "english": "tradition"
+      "english": "tradition",
+      "uzbek": "anʼana"
     },
     {
       "id": "day02-07",
       "term": "체험",
       "romanization": "cheheom",
-      "english": "experience"
+      "english": "experience",
+      "uzbek": "bevosita tajriba, sinab koʻrish"
     },
     {
       "id": "day02-08",
       "term": "제안하다",
       "romanization": "jeanhada",
-      "english": "to suggest, to propose"
+      "english": "to suggest, to propose",
+      "uzbek": "taklif qilmoq"
     },
     {
       "id": "day02-09",
       "term": "출국하다",
       "romanization": "chulgukhada",
-      "english": "to leave the country"
+      "english": "to leave the country",
+      "uzbek": "mamlakatdan chiqmoq"
     },
     {
       "id": "day02-10",
       "term": "싸다",
       "romanization": "ssada",
-      "english": "to pack, to wrap"
+      "english": "to pack, to wrap",
+      "uzbek": "(yuk) yigʻmoq, oʻramoq"
     }
   ]
 }

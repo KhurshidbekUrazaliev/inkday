@@ -4,6 +4,7 @@
   "number": 18,
   "slug": "living-room",
   "title": "The living room",
+  "titleUz": "Mehmonxona (yashash xonasi)",
   "titleNative": "غُرْفَةُ الْجُلُوس",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day18-01",
       "term": "الْكَنَبَة",
       "romanization": "al-kanaba",
-      "english": "sofa"
+      "english": "sofa",
+      "uzbek": "divan"
     },
     {
       "id": "ar-day18-02",
       "term": "الْكُرْسِيّ",
       "romanization": "al-kursii",
-      "english": "chair"
+      "english": "chair",
+      "uzbek": "stul"
     },
     {
       "id": "ar-day18-03",
       "term": "الطَّاوِلَة",
       "romanization": "at-taawila",
-      "english": "table"
+      "english": "table",
+      "uzbek": "stol"
     },
     {
       "id": "ar-day18-04",
       "term": "السَّجَّادَة",
       "romanization": "as-sajjaada",
-      "english": "carpet, rug"
+      "english": "carpet, rug",
+      "uzbek": "gilam"
     },
     {
       "id": "ar-day18-05",
       "term": "السَّتَائِر",
       "romanization": "as-sataa’ir",
-      "english": "curtains"
+      "english": "curtains",
+      "uzbek": "pardalar"
     },
     {
       "id": "ar-day18-06",
       "term": "التِّلْفَاز",
       "romanization": "at-tilfaaz",
-      "english": "television, TV"
+      "english": "television, TV",
+      "uzbek": "televizor"
     },
     {
       "id": "ar-day18-07",
       "term": "الْمِصْبَاح",
       "romanization": "al-misbaah",
-      "english": "lamp"
+      "english": "lamp",
+      "uzbek": "chiroq"
     },
     {
       "id": "ar-day18-08",
       "term": "الْوِسَادَة",
       "romanization": "al-wisaada",
-      "english": "cushion, pillow"
+      "english": "cushion, pillow",
+      "uzbek": "yostiq"
     },
     {
       "id": "ar-day18-09",
       "term": "الْمِرْآة",
       "romanization": "al-mir’aa",
-      "english": "mirror"
+      "english": "mirror",
+      "uzbek": "koʻzgu, oyna"
     },
     {
       "id": "ar-day18-10",
       "term": "الصُّورَة",
       "romanization": "as-suura",
-      "english": "picture, photo"
+      "english": "picture, photo",
+      "uzbek": "rasm, surat"
     }
   ]
 }

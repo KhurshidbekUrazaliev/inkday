@@ -4,6 +4,7 @@
   "number": 3,
   "slug": "student-life",
   "title": "Student Life",
+  "titleUz": "Talabalik hayoti",
   "titleNative": "학교생활",
   "status": "verified",
   "source": "owner-notes",
@@ -13,62 +14,72 @@
       "id": "day03-01",
       "term": "유학생",
       "romanization": "yuhaksaeng",
-      "english": "international student"
+      "english": "international student",
+      "uzbek": "chet ellik talaba"
     },
     {
       "id": "day03-02",
       "term": "동아리 활동",
       "romanization": "dongari hwaldong",
       "english": "club activities",
+      "uzbek": "toʻgarak mashgʻulotlari",
       "note": "Corrected from 동특증"
     },
     {
       "id": "day03-03",
       "term": "방법",
       "romanization": "bangbeop",
-      "english": "method, way"
+      "english": "method, way",
+      "uzbek": "usul, yoʻl"
     },
     {
       "id": "day03-04",
       "term": "지원",
       "romanization": "jiwon",
-      "english": "support, aid"
+      "english": "support, aid",
+      "uzbek": "yordam, koʻmak"
     },
     {
       "id": "day03-05",
       "term": "센터",
       "romanization": "senteo",
-      "english": "center"
+      "english": "center",
+      "uzbek": "markaz"
     },
     {
       "id": "day03-06",
       "term": "자기",
       "romanization": "jagi",
-      "english": "oneself, self"
+      "english": "oneself, self",
+      "uzbek": "oʻzi, oʻz"
     },
     {
       "id": "day03-07",
       "term": "따라오다",
       "romanization": "ttaraoda",
-      "english": "to follow"
+      "english": "to follow",
+      "uzbek": "ergashmoq, ortidan kelmoq"
     },
     {
       "id": "day03-08",
       "term": "작성하다",
       "romanization": "jakseonghada",
-      "english": "to fill out, to write"
+      "english": "to fill out, to write",
+      "uzbek": "toʻldirmoq, yozmoq"
     },
     {
       "id": "day03-09",
       "term": "대하다",
       "romanization": "daehada",
-      "english": "to treat, to deal with"
+      "english": "to treat, to deal with",
+      "uzbek": "munosabatda boʻlmoq"
     },
     {
       "id": "day03-10",
       "term": "감동하다",
       "romanization": "gamdonghada",
-      "english": "to be moved, touched"
+      "english": "to be moved, touched",
+      "uzbek": "taʼsirlanmoq"
     }
   ]
 }

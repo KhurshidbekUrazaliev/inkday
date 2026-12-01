@@ -4,6 +4,7 @@
   "number": 8,
   "slug": "days-of-the-week",
   "title": "Days of the week",
+  "titleUz": "Hafta kunlari",
   "titleNative": "أَيَّامُ الْأُسْبُوع",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day08-01",
       "term": "الْأَحَد",
       "romanization": "al-ahad",
-      "english": "Sunday"
+      "english": "Sunday",
+      "uzbek": "yakshanba"
     },
     {
       "id": "ar-day08-02",
       "term": "الِاثْنَيْن",
       "romanization": "al-ithnayn",
-      "english": "Monday"
+      "english": "Monday",
+      "uzbek": "dushanba"
     },
     {
       "id": "ar-day08-03",
       "term": "الثُّلَاثَاء",
       "romanization": "ath-thulaathaa’",
-      "english": "Tuesday"
+      "english": "Tuesday",
+      "uzbek": "seshanba"
     },
     {
       "id": "ar-day08-04",
       "term": "الْأَرْبِعَاء",
       "romanization": "al-arbi‘aa’",
-      "english": "Wednesday"
+      "english": "Wednesday",
+      "uzbek": "chorshanba"
     },
     {
       "id": "ar-day08-05",
       "term": "الْخَمِيس",
       "romanization": "al-khamiis",
-      "english": "Thursday"
+      "english": "Thursday",
+      "uzbek": "payshanba"
     },
     {
       "id": "ar-day08-06",
       "term": "الْجُمُعَة",
       "romanization": "al-jumu‘a",
-      "english": "Friday"
+      "english": "Friday",
+      "uzbek": "juma"
     },
     {
       "id": "ar-day08-07",
       "term": "السَّبْت",
       "romanization": "as-sabt",
-      "english": "Saturday"
+      "english": "Saturday",
+      "uzbek": "shanba"
     },
     {
       "id": "ar-day08-08",
       "term": "الْأُسْبُوع",
       "romanization": "al-usbuu‘",
-      "english": "week"
+      "english": "week",
+      "uzbek": "hafta"
     },
     {
       "id": "ar-day08-09",
       "term": "الشَّهْر",
       "romanization": "ash-shahr",
-      "english": "month"
+      "english": "month",
+      "uzbek": "oy"
     },
     {
       "id": "ar-day08-10",
       "term": "السَّنَة",
       "romanization": "as-sana",
-      "english": "year"
+      "english": "year",
+      "uzbek": "yil"
     }
   ]
 }

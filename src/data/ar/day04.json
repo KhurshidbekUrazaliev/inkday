@@ -4,6 +4,7 @@
   "number": 4,
   "slug": "relatives-friends",
   "title": "Relatives and friends",
+  "titleUz": "Qarindoshlar va doʻstlar",
   "titleNative": "الْأَقَارِب وَالْأَصْدِقَاء",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day04-01",
       "term": "الْعَمّ",
       "romanization": "al-‘amm",
-      "english": "paternal uncle"
+      "english": "paternal uncle",
+      "uzbek": "amaki"
     },
     {
       "id": "ar-day04-02",
       "term": "الْعَمَّة",
       "romanization": "al-‘amma",
-      "english": "paternal aunt"
+      "english": "paternal aunt",
+      "uzbek": "amma"
     },
     {
       "id": "ar-day04-03",
       "term": "الْحَفِيد",
       "romanization": "al-hafiid",
-      "english": "grandson"
+      "english": "grandson",
+      "uzbek": "nevara (oʻgʻil)"
     },
     {
       "id": "ar-day04-04",
       "term": "الْحَفِيدَة",
       "romanization": "al-hafiida",
-      "english": "granddaughter"
+      "english": "granddaughter",
+      "uzbek": "nevara (qiz)"
     },
     {
       "id": "ar-day04-05",
       "term": "الطِّفْل",
       "romanization": "at-tifl",
-      "english": "child, baby"
+      "english": "child, baby",
+      "uzbek": "bola, goʻdak"
     },
     {
       "id": "ar-day04-06",
       "term": "الْمُرَاهِق",
       "romanization": "al-muraahiq",
-      "english": "teenager"
+      "english": "teenager",
+      "uzbek": "oʻsmir"
     },
     {
       "id": "ar-day04-07",
       "term": "الْأَهْل",
       "romanization": "al-ahl",
-      "english": "parents, family"
+      "english": "parents, family",
+      "uzbek": "ota-ona, oila"
     },
     {
       "id": "ar-day04-08",
       "term": "اِبْنُ الْعَمّ",
       "romanization": "ibn al-‘amm",
-      "english": "male cousin (paternal uncle's son)"
+      "english": "male cousin (paternal uncle's son)",
+      "uzbek": "amakivachcha (amakining oʻgʻli)"
     },
     {
       "id": "ar-day04-09",
       "term": "الصَّدِيق",
       "romanization": "as-sadiiq",
-      "english": "friend"
+      "english": "friend",
+      "uzbek": "doʻst"
     },
     {
       "id": "ar-day04-10",
       "term": "الزَّمِيل",
       "romanization": "az-zamiil",
-      "english": "colleague"
+      "english": "colleague",
+      "uzbek": "hamkasb"
     }
   ]
 }

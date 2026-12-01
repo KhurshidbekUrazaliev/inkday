@@ -4,6 +4,7 @@
   "number": 30,
   "slug": "shops",
   "title": "Shops",
+  "titleUz": "Doʻkonlar",
   "titleNative": "الْمَحَلَّات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day30-01",
       "term": "الصَّيْدَلِيَّة",
       "romanization": "as-saydaliyya",
-      "english": "pharmacy, chemist's"
+      "english": "pharmacy, chemist's",
+      "uzbek": "dorixona"
     },
     {
       "id": "ar-day30-02",
       "term": "الصَّيْدَلِيّ",
       "romanization": "as-saydalii",
-      "english": "pharmacist"
+      "english": "pharmacist",
+      "uzbek": "farmatsevt"
     },
     {
       "id": "ar-day30-03",
       "term": "الْخَبَّاز",
       "romanization": "al-khabbaaz",
-      "english": "baker"
+      "english": "baker",
+      "uzbek": "novvoy"
     },
     {
       "id": "ar-day30-04",
       "term": "اللَّحَّام",
       "romanization": "al-lahhaam",
-      "english": "butcher"
+      "english": "butcher",
+      "uzbek": "qassob"
     },
     {
       "id": "ar-day30-05",
       "term": "الْبَقَّالَة",
       "romanization": "al-baqqaala",
-      "english": "grocer's, corner shop"
+      "english": "grocer's, corner shop",
+      "uzbek": "oziq-ovqat doʻkoni"
     },
     {
       "id": "ar-day30-06",
       "term": "الْحَلَّاق",
       "romanization": "al-hallaaq",
-      "english": "barber, hairdresser"
+      "english": "barber, hairdresser",
+      "uzbek": "sartarosh"
     },
     {
       "id": "ar-day30-07",
       "term": "مَحَلُّ الْأَحْذِيَة",
       "romanization": "mahall al-ahdhiya",
-      "english": "shoe shop"
+      "english": "shoe shop",
+      "uzbek": "poyabzal doʻkoni"
     },
     {
       "id": "ar-day30-08",
       "term": "بَائِعُ الزُّهُور",
       "romanization": "baa’i‘ az-zuhuur",
-      "english": "florist"
+      "english": "florist",
+      "uzbek": "gul sotuvchi"
     },
     {
       "id": "ar-day30-09",
       "term": "مَتْجَرُ الْأَلْعَاب",
       "romanization": "matjar al-al‘aab",
-      "english": "toyshop"
+      "english": "toyshop",
+      "uzbek": "oʻyinchoqlar doʻkoni"
     },
     {
       "id": "ar-day30-10",
       "term": "وَكَالَةُ السَّفَر",
       "romanization": "wakaalat as-safar",
-      "english": "travel agency"
+      "english": "travel agency",
+      "uzbek": "sayohat agentligi"
     }
   ]
 }

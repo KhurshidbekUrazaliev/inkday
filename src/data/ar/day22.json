@@ -4,6 +4,7 @@
   "number": 22,
   "slug": "groceries",
   "title": "Groceries",
+  "titleUz": "Oziq-ovqat",
   "titleNative": "الْبِقَالَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day22-01",
       "term": "الْخُبْز",
       "romanization": "al-khubz",
-      "english": "bread"
+      "english": "bread",
+      "uzbek": "non"
     },
     {
       "id": "ar-day22-02",
       "term": "الْحَلِيب",
       "romanization": "al-haliib",
-      "english": "milk"
+      "english": "milk",
+      "uzbek": "sut"
     },
     {
       "id": "ar-day22-03",
       "term": "الْمَاء",
       "romanization": "al-maa’",
-      "english": "water"
+      "english": "water",
+      "uzbek": "suv"
     },
     {
       "id": "ar-day22-04",
       "term": "السُّكَّر",
       "romanization": "as-sukkar",
-      "english": "sugar"
+      "english": "sugar",
+      "uzbek": "shakar"
     },
     {
       "id": "ar-day22-05",
       "term": "الْمِلْح",
       "romanization": "al-milh",
-      "english": "salt"
+      "english": "salt",
+      "uzbek": "tuz"
     },
     {
       "id": "ar-day22-06",
       "term": "الْأَرُزّ",
       "romanization": "al-aruzz",
-      "english": "rice"
+      "english": "rice",
+      "uzbek": "guruch"
     },
     {
       "id": "ar-day22-07",
       "term": "زَيْتُ الزَّيْتُون",
       "romanization": "zayt az-zaytuun",
-      "english": "olive oil"
+      "english": "olive oil",
+      "uzbek": "zaytun moyi"
     },
     {
       "id": "ar-day22-08",
       "term": "الْعَسَل",
       "romanization": "al-‘asal",
-      "english": "honey"
+      "english": "honey",
+      "uzbek": "asal"
     },
     {
       "id": "ar-day22-09",
       "term": "الشَّاي",
       "romanization": "ash-shaay",
-      "english": "tea"
+      "english": "tea",
+      "uzbek": "choy"
     },
     {
       "id": "ar-day22-10",
       "term": "الْقَهْوَة",
       "romanization": "al-qahwa",
-      "english": "coffee"
+      "english": "coffee",
+      "uzbek": "qahva"
     }
   ]
 }

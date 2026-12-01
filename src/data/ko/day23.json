@@ -4,6 +4,7 @@
   "number": 23,
   "slug": "moving-day",
   "title": "Moving day",
+  "titleUz": "Koʻchish kuni",
   "titleNative": "이사하는 날",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day23-01",
       "term": "이사",
       "romanization": "isa",
-      "english": "moving house"
+      "english": "moving house",
+      "uzbek": "koʻchish (uydan uyga)"
     },
     {
       "id": "day23-02",
       "term": "사다리차",
       "romanization": "sadaricha",
-      "english": "ladder truck"
+      "english": "ladder truck",
+      "uzbek": "narvonli yuk mashinasi"
     },
     {
       "id": "day23-03",
       "term": "상자",
       "romanization": "sangja",
-      "english": "box"
+      "english": "box",
+      "uzbek": "quti"
     },
     {
       "id": "day23-04",
       "term": "테이프",
       "romanization": "teipeu",
-      "english": "tape"
+      "english": "tape",
+      "uzbek": "skotch, lenta"
     },
     {
       "id": "day23-05",
       "term": "포장하다",
       "romanization": "pojanghada",
-      "english": "to pack or wrap"
+      "english": "to pack or wrap",
+      "uzbek": "qadoqlamoq, oʻramoq"
     },
     {
       "id": "day23-06",
       "term": "옮기다",
       "romanization": "omgida",
-      "english": "to move something"
+      "english": "to move something",
+      "uzbek": "koʻchirmoq, olib bormoq"
     },
     {
       "id": "day23-07",
       "term": "나르다",
       "romanization": "nareuda",
-      "english": "to carry from one place to another"
+      "english": "to carry from one place to another",
+      "uzbek": "tashimoq"
     },
     {
       "id": "day23-08",
       "term": "풀다",
       "romanization": "pulda",
-      "english": "to unpack or untie"
+      "english": "to unpack or untie",
+      "uzbek": "ochmoq (yukni), yechmoq"
     },
     {
       "id": "day23-09",
       "term": "현관",
       "romanization": "hyeongwan",
-      "english": "entryway"
+      "english": "entryway",
+      "uzbek": "dahliz, kirish joyi"
     },
     {
       "id": "day23-10",
       "term": "열쇠",
       "romanization": "yeolsoe",
-      "english": "key"
+      "english": "key",
+      "uzbek": "kalit"
     }
   ]
 }

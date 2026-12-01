@@ -4,6 +4,7 @@
   "number": 15,
   "slug": "actions-and-objects",
   "title": "Actions & Objects",
+  "titleUz": "Harakatlar va buyumlar",
   "titleNative": "집안일",
   "status": "verified",
   "source": "owner-notes",
@@ -13,62 +14,72 @@
       "id": "day15-01",
       "term": "올려놓다",
       "romanization": "ollyeonota",
-      "english": "to put up, place on top"
+      "english": "to put up, place on top",
+      "uzbek": "ustiga qoʻymoq"
     },
     {
       "id": "day15-02",
       "term": "쓸다",
       "romanization": "sseulda",
-      "english": "to sweep"
+      "english": "to sweep",
+      "uzbek": "supurmoq"
     },
     {
       "id": "day15-03",
       "term": "걸레",
       "romanization": "geolle",
-      "english": "rag, mop"
+      "english": "rag, mop",
+      "uzbek": "latta, shvabra"
     },
     {
       "id": "day15-04",
       "term": "밟다",
       "romanization": "bapda",
-      "english": "to step on, tread on"
+      "english": "to step on, tread on",
+      "uzbek": "bosmoq, oyoq qoʻymoq"
     },
     {
       "id": "day15-05",
       "term": "엉덩이",
       "romanization": "eongdeongi",
       "english": "buttocks, bottom",
+      "uzbek": "dumba, orqa",
       "note": "Corrected from 영덩이"
     },
     {
       "id": "day15-06",
       "term": "묻다",
       "romanization": "mutda",
-      "english": "to get dirty, stain"
+      "english": "to get dirty, stain",
+      "uzbek": "yuqmoq, dogʻ tushmoq"
     },
     {
       "id": "day15-07",
       "term": "탁자",
       "romanization": "takja",
-      "english": "table, desk"
+      "english": "table, desk",
+      "uzbek": "stol"
     },
     {
       "id": "day15-08",
       "term": "차다",
       "romanization": "chada",
-      "english": "to kick"
+      "english": "to kick",
+      "uzbek": "tepmoq"
     },
     {
       "id": "day15-09",
       "term": "빠져",
       "romanization": "ppajyeo",
-      "english": "fall out, escape (빠지다)"
+      "english": "fall out, escape (빠지다)",
+      "uzbek": "tushib ketib, chiqib ketib (빠지다)"
     },
     {
       "id": "day15-10",
       "term": "부러지다",
       "romanization": "bureojida",
-      "english": "to break, snap"
+      "english": "to break, snap",
+      "uzbek": "sinmoq"
     }
   ]
 }

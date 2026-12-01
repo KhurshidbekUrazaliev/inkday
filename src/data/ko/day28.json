@@ -4,6 +4,7 @@
   "number": 28,
   "slug": "at-the-pharmacy",
   "title": "At the pharmacy",
+  "titleUz": "Dorixonada",
   "titleNative": "약국에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day28-01",
       "term": "약국",
       "romanization": "yakguk",
-      "english": "pharmacy"
+      "english": "pharmacy",
+      "uzbek": "dorixona"
     },
     {
       "id": "day28-02",
       "term": "약사",
       "romanization": "yaksa",
-      "english": "pharmacist"
+      "english": "pharmacist",
+      "uzbek": "farmatsevt"
     },
     {
       "id": "day28-03",
       "term": "알약",
       "romanization": "allyak",
-      "english": "pill"
+      "english": "pill",
+      "uzbek": "tabletka"
     },
     {
       "id": "day28-04",
       "term": "연고",
       "romanization": "yeongo",
-      "english": "ointment"
+      "english": "ointment",
+      "uzbek": "surtma dori, malham"
     },
     {
       "id": "day28-05",
       "term": "진통제",
       "romanization": "jintongje",
-      "english": "pain reliever"
+      "english": "pain reliever",
+      "uzbek": "ogʻriq qoldiruvchi dori"
     },
     {
       "id": "day28-06",
       "term": "소화제",
       "romanization": "sohwaje",
-      "english": "digestive medicine"
+      "english": "digestive medicine",
+      "uzbek": "hazm qilishga yordam beruvchi dori"
     },
     {
       "id": "day28-07",
       "term": "기침약",
       "romanization": "gichimnyak",
-      "english": "cough medicine"
+      "english": "cough medicine",
+      "uzbek": "yoʻtal dori"
     },
     {
       "id": "day28-08",
       "term": "복용하다",
       "romanization": "bogyonghada",
-      "english": "to take medicine"
+      "english": "to take medicine",
+      "uzbek": "dori ichmoq"
     },
     {
       "id": "day28-09",
       "term": "식전",
       "romanization": "sikjeon",
-      "english": "before a meal"
+      "english": "before a meal",
+      "uzbek": "ovqatdan oldin"
     },
     {
       "id": "day28-10",
       "term": "식후",
       "romanization": "sikhu",
-      "english": "after a meal"
+      "english": "after a meal",
+      "uzbek": "ovqatdan keyin"
     }
   ]
 }

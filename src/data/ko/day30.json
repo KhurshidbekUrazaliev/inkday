@@ -4,6 +4,7 @@
   "number": 30,
   "slug": "hiking-in-the-mountains",
   "title": "Hiking in the mountains",
+  "titleUz": "Toqqa sayr",
   "titleNative": "산에서 등산하기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day30-01",
       "term": "등산",
       "romanization": "deungsan",
-      "english": "mountain hiking"
+      "english": "mountain hiking",
+      "uzbek": "toqqa chiqish"
     },
     {
       "id": "day30-02",
       "term": "등산화",
       "romanization": "deungsanhwa",
-      "english": "hiking boots"
+      "english": "hiking boots",
+      "uzbek": "togʻ poyabzali"
     },
     {
       "id": "day30-03",
       "term": "등산로",
       "romanization": "deungsanno",
-      "english": "hiking trail"
+      "english": "hiking trail",
+      "uzbek": "togʻ soʻqmogʻi"
     },
     {
       "id": "day30-04",
       "term": "정상",
       "romanization": "jeongsang",
-      "english": "summit"
+      "english": "summit",
+      "uzbek": "choʻqqi"
     },
     {
       "id": "day30-05",
       "term": "계곡",
       "romanization": "gyegok",
-      "english": "mountain valley"
+      "english": "mountain valley",
+      "uzbek": "togʻ darasi, soy"
     },
     {
       "id": "day30-06",
       "term": "능선",
       "romanization": "neungseon",
-      "english": "ridgeline"
+      "english": "ridgeline",
+      "uzbek": "tizma, togʻ qirrasi"
     },
     {
       "id": "day30-07",
       "term": "바위",
       "romanization": "bawi",
-      "english": "boulder"
+      "english": "boulder",
+      "uzbek": "qoya, katta tosh"
     },
     {
       "id": "day30-08",
       "term": "오르막길",
       "romanization": "oreumakgil",
-      "english": "uphill path"
+      "english": "uphill path",
+      "uzbek": "tepalikka chiquvchi yoʻl"
     },
     {
       "id": "day30-09",
       "term": "산기슭",
       "romanization": "sangiseuk",
-      "english": "foot of a mountain"
+      "english": "foot of a mountain",
+      "uzbek": "togʻ etagi"
     },
     {
       "id": "day30-10",
       "term": "하산하다",
       "romanization": "hasanhada",
-      "english": "to descend a mountain"
+      "english": "to descend a mountain",
+      "uzbek": "togʻdan tushmoq"
     }
   ]
 }

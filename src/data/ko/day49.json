@@ -4,6 +4,7 @@
   "number": 49,
   "slug": "household-repairs",
   "title": "Household repairs",
+  "titleUz": "Uy taʼmiri",
   "titleNative": "집수리",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day49-01",
       "term": "집수리",
       "romanization": "jipsuri",
-      "english": "home repairs"
+      "english": "home repairs",
+      "uzbek": "uyni taʼmirlash"
     },
     {
       "id": "day49-02",
       "term": "공구함",
       "romanization": "gongguham",
-      "english": "toolbox"
+      "english": "toolbox",
+      "uzbek": "asboblar qutisi"
     },
     {
       "id": "day49-03",
       "term": "망치",
       "romanization": "mangchi",
-      "english": "hammer"
+      "english": "hammer",
+      "uzbek": "bolgʻa"
     },
     {
       "id": "day49-04",
       "term": "드라이버",
       "romanization": "deuraibeo",
-      "english": "screwdriver"
+      "english": "screwdriver",
+      "uzbek": "otvertka"
     },
     {
       "id": "day49-05",
       "term": "나사",
       "romanization": "nasa",
-      "english": "screw"
+      "english": "screw",
+      "uzbek": "vint, burama mix"
     },
     {
       "id": "day49-06",
       "term": "못",
       "romanization": "mot",
-      "english": "nail"
+      "english": "nail",
+      "uzbek": "mix"
     },
     {
       "id": "day49-07",
       "term": "경첩",
       "romanization": "gyeongcheop",
-      "english": "hinge"
+      "english": "hinge",
+      "uzbek": "oshiq-moshiq, petlya"
     },
     {
       "id": "day49-08",
       "term": "문고리",
       "romanization": "mungori",
-      "english": "door handle"
+      "english": "door handle",
+      "uzbek": "eshik dastasi"
     },
     {
       "id": "day49-09",
       "term": "조이다",
       "romanization": "joida",
-      "english": "to tighten"
+      "english": "to tighten",
+      "uzbek": "mahkamlamoq, qotirmoq"
     },
     {
       "id": "day49-10",
       "term": "고치다",
       "romanization": "gochida",
-      "english": "to repair"
+      "english": "to repair",
+      "uzbek": "tuzatmoq"
     }
   ]
 }

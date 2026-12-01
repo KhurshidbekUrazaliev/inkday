@@ -4,6 +4,7 @@
   "number": 14,
   "slug": "work-and-time",
   "title": "Work & Time",
+  "titleUz": "Ish va vaqt",
   "titleNative": "일과 시간",
   "status": "verified",
   "source": "owner-notes",
@@ -13,62 +14,72 @@
       "id": "day14-01",
       "term": "종일",
       "romanization": "jongil",
-      "english": "all day long"
+      "english": "all day long",
+      "uzbek": "kun boʻyi"
     },
     {
       "id": "day14-02",
       "term": "쟤",
       "romanization": "jyae",
-      "english": "that person (casual)"
+      "english": "that person (casual)",
+      "uzbek": "anavi odam (norasmiy)"
     },
     {
       "id": "day14-03",
       "term": "보고서",
       "romanization": "bogoseo",
-      "english": "report"
+      "english": "report",
+      "uzbek": "hisobot"
     },
     {
       "id": "day14-04",
       "term": "제출하다",
       "romanization": "jechulhada",
-      "english": "to submit, hand in"
+      "english": "to submit, hand in",
+      "uzbek": "topshirmoq, taqdim etmoq"
     },
     {
       "id": "day14-05",
       "term": "전날",
       "romanization": "jeonnal",
-      "english": "the day before, previous day"
+      "english": "the day before, previous day",
+      "uzbek": "bir kun oldin"
     },
     {
       "id": "day14-06",
       "term": "아끼다",
       "romanization": "akkida",
-      "english": "to treasure, save, spare"
+      "english": "to treasure, save, spare",
+      "uzbek": "asramoq, tejamoq"
     },
     {
       "id": "day14-07",
       "term": "겨우",
       "romanization": "gyeou",
-      "english": "barely, only, just"
+      "english": "barely, only, just",
+      "uzbek": "zoʻrgʻa, arang"
     },
     {
       "id": "day14-08",
       "term": "마치다",
       "romanization": "machida",
       "english": "to finish, complete",
+      "uzbek": "tugatmoq, yakunlamoq",
       "note": "Corrected from 마지다"
     },
     {
       "id": "day14-09",
       "term": "회식",
       "romanization": "hoesik",
-      "english": "company dinner, work gathering"
+      "english": "company dinner, work gathering",
+      "uzbek": "ishxonadagi birgalikdagi ziyofat"
     },
     {
       "id": "day14-10",
       "term": "기억나다",
       "romanization": "gieongnada",
-      "english": "to remember, recall"
+      "english": "to remember, recall",
+      "uzbek": "esga tushmoq"
     }
   ]
 }

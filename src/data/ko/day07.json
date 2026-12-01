@@ -4,6 +4,7 @@
   "number": 7,
   "slug": "travel",
   "title": "Travel",
+  "titleUz": "Sayohat",
   "titleNative": "여행",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day07-01",
       "term": "기대하다",
       "romanization": "gidaehada",
-      "english": "to expect, to look forward to"
+      "english": "to expect, to look forward to",
+      "uzbek": "intiqlik bilan kutmoq"
     },
     {
       "id": "day07-02",
       "term": "좌석",
       "romanization": "jwaseok",
-      "english": "seat"
+      "english": "seat",
+      "uzbek": "oʻrindiq"
     },
     {
       "id": "day07-03",
       "term": "앞뒤",
       "romanization": "apdwi",
-      "english": "front and back"
+      "english": "front and back",
+      "uzbek": "old va orqa"
     },
     {
       "id": "day07-04",
       "term": "공간",
       "romanization": "gonggan",
-      "english": "space"
+      "english": "space",
+      "uzbek": "boʻsh joy, makon"
     },
     {
       "id": "day07-05",
       "term": "펴다",
       "romanization": "pyeoda",
-      "english": "to spread, to unfold"
+      "english": "to spread, to unfold",
+      "uzbek": "yoymoq, ochmoq"
     },
     {
       "id": "day07-06",
       "term": "창밖",
       "romanization": "changbak",
-      "english": "outside the window"
+      "english": "outside the window",
+      "uzbek": "deraza tashqarisi"
     },
     {
       "id": "day07-07",
       "term": "풍경",
       "romanization": "punggyeong",
-      "english": "scenery, landscape"
+      "english": "scenery, landscape",
+      "uzbek": "manzara"
     },
     {
       "id": "day07-08",
       "term": "어지럽다",
       "romanization": "eojireopda",
-      "english": "to be dizzy, messy"
+      "english": "to be dizzy, messy",
+      "uzbek": "boshi aylanadigan; tartibsiz"
     },
     {
       "id": "day07-09",
       "term": "등",
       "romanization": "deung",
-      "english": "back (body part)"
+      "english": "back (body part)",
+      "uzbek": "orqa (tana aʼzosi)"
     },
     {
       "id": "day07-10",
       "term": "건조하다",
       "romanization": "geonjohada",
-      "english": "to be dry"
+      "english": "to be dry",
+      "uzbek": "quruq"
     }
   ]
 }

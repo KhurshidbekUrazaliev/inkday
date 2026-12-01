@@ -4,6 +4,7 @@
   "number": 1,
   "slug": "greetings",
   "title": "Greetings",
+  "titleUz": "Salomlashish",
   "titleNative": "التَّحِيَّات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day01-01",
       "term": "مَرْحَبًا",
       "romanization": "marhaban",
-      "english": "hello"
+      "english": "hello",
+      "uzbek": "salom"
     },
     {
       "id": "ar-day01-02",
       "term": "صَبَاحُ الْخَيْر",
       "romanization": "sabaah al-khayr",
-      "english": "good morning"
+      "english": "good morning",
+      "uzbek": "xayrli tong"
     },
     {
       "id": "ar-day01-03",
       "term": "مَسَاءُ الْخَيْر",
       "romanization": "masaa’ al-khayr",
-      "english": "good evening"
+      "english": "good evening",
+      "uzbek": "xayrli kech"
     },
     {
       "id": "ar-day01-04",
       "term": "مَعَ السَّلَامَة",
       "romanization": "ma‘a as-salaama",
-      "english": "goodbye"
+      "english": "goodbye",
+      "uzbek": "xayr"
     },
     {
       "id": "ar-day01-05",
       "term": "شُكْرًا",
       "romanization": "shukran",
-      "english": "thank you"
+      "english": "thank you",
+      "uzbek": "rahmat"
     },
     {
       "id": "ar-day01-06",
       "term": "عَفْوًا",
       "romanization": "‘afwan",
-      "english": "you're welcome, pardon"
+      "english": "you're welcome, pardon",
+      "uzbek": "arzimaydi; kechirasiz"
     },
     {
       "id": "ar-day01-07",
       "term": "نَعَم",
       "romanization": "na‘am",
-      "english": "yes"
+      "english": "yes",
+      "uzbek": "ha"
     },
     {
       "id": "ar-day01-08",
       "term": "لَا",
       "romanization": "laa",
-      "english": "no"
+      "english": "no",
+      "uzbek": "yoʻq"
     },
     {
       "id": "ar-day01-09",
       "term": "رَجَاءً",
       "romanization": "rajaa’an",
-      "english": "please"
+      "english": "please",
+      "uzbek": "iltimos"
     },
     {
       "id": "ar-day01-10",
       "term": "آسِف",
       "romanization": "aasif",
-      "english": "sorry"
+      "english": "sorry",
+      "uzbek": "kechirasiz, uzr"
     }
   ]
 }

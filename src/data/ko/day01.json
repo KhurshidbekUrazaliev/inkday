@@ -4,6 +4,7 @@
   "number": 1,
   "slug": "dining-out",
   "title": "Dining Out",
+  "titleUz": "Restoranda ovqatlanish",
   "titleNative": "외식",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day01-01",
       "term": "외식",
       "romanization": "oesik",
-      "english": "dining out"
+      "english": "dining out",
+      "uzbek": "tashqarida ovqatlanish"
     },
     {
       "id": "day01-02",
       "term": "다양하다",
       "romanization": "dayanghada",
-      "english": "to be various, diverse"
+      "english": "to be various, diverse",
+      "uzbek": "xilma-xil, turli"
     },
     {
       "id": "day01-03",
       "term": "마늘",
       "romanization": "maneul",
-      "english": "garlic"
+      "english": "garlic",
+      "uzbek": "sarimsoq"
     },
     {
       "id": "day01-04",
       "term": "볶다",
       "romanization": "bokda",
-      "english": "to fry, stir-fry"
+      "english": "to fry, stir-fry",
+      "uzbek": "qovurmoq"
     },
     {
       "id": "day01-05",
       "term": "후식",
       "romanization": "husik",
-      "english": "dessert"
+      "english": "dessert",
+      "uzbek": "shirinlik (desert)"
     },
     {
       "id": "day01-06",
       "term": "달콤하다",
       "romanization": "dalkomhada",
-      "english": "to be sweet"
+      "english": "to be sweet",
+      "uzbek": "shirin"
     },
     {
       "id": "day01-07",
       "term": "야경",
       "romanization": "yagyeong",
-      "english": "night view"
+      "english": "night view",
+      "uzbek": "tungi manzara"
     },
     {
       "id": "day01-08",
       "term": "선약",
       "romanization": "seonyak",
-      "english": "prior engagement"
+      "english": "prior engagement",
+      "uzbek": "oldindan kelishilgan uchrashuv"
     },
     {
       "id": "day01-09",
       "term": "취소하다",
       "romanization": "chwisohada",
-      "english": "to cancel"
+      "english": "to cancel",
+      "uzbek": "bekor qilmoq"
     },
     {
       "id": "day01-10",
       "term": "흡족하다",
       "romanization": "heupjokhada",
-      "english": "to be satisfied"
+      "english": "to be satisfied",
+      "uzbek": "mamnun, qoniqqan"
     }
   ]
 }

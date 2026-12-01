@@ -4,6 +4,7 @@
   "number": 45,
   "slug": "taking-a-train",
   "title": "Taking a train",
+  "titleUz": "Poyezdda sayohat",
   "titleNative": "기차 타기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day45-01",
       "term": "기차",
       "romanization": "gicha",
-      "english": "train"
+      "english": "train",
+      "uzbek": "poyezd"
     },
     {
       "id": "day45-02",
       "term": "기차표",
       "romanization": "gichapyo",
-      "english": "train ticket"
+      "english": "train ticket",
+      "uzbek": "poyezd chiptasi"
     },
     {
       "id": "day45-03",
       "term": "철도",
       "romanization": "cheoldo",
-      "english": "railway"
+      "english": "railway",
+      "uzbek": "temir yoʻl"
     },
     {
       "id": "day45-04",
       "term": "승무원",
       "romanization": "seungmuwon",
-      "english": "crew member"
+      "english": "crew member",
+      "uzbek": "ekipaj aʼzosi"
     },
     {
       "id": "day45-05",
       "term": "입석",
       "romanization": "ipseok",
-      "english": "standing room"
+      "english": "standing room",
+      "uzbek": "tik turish joyi"
     },
     {
       "id": "day45-06",
       "term": "특실",
       "romanization": "teuksil",
-      "english": "first-class compartment"
+      "english": "first-class compartment",
+      "uzbek": "birinchi klass vagoni"
     },
     {
       "id": "day45-07",
       "term": "객차",
       "romanization": "gaekcha",
-      "english": "passenger carriage"
+      "english": "passenger carriage",
+      "uzbek": "yoʻlovchi vagoni"
     },
     {
       "id": "day45-08",
       "term": "차창",
       "romanization": "chachang",
-      "english": "train or vehicle window"
+      "english": "train or vehicle window",
+      "uzbek": "vagon derazasi"
     },
     {
       "id": "day45-09",
       "term": "종착역",
       "romanization": "jongchangnyeok",
-      "english": "terminal station"
+      "english": "terminal station",
+      "uzbek": "oxirgi bekat"
     },
     {
       "id": "day45-10",
       "term": "연착",
       "romanization": "yeonchak",
-      "english": "late arrival"
+      "english": "late arrival",
+      "uzbek": "kechikib kelish"
     }
   ]
 }

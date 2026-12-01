@@ -4,6 +4,7 @@
   "number": 26,
   "slug": "meals",
   "title": "Meals",
+  "titleUz": "Taomlar",
   "titleNative": "الْوَجَبَات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day26-01",
       "term": "الْفُطُور",
       "romanization": "al-futuur",
-      "english": "breakfast"
+      "english": "breakfast",
+      "uzbek": "nonushta"
     },
     {
       "id": "ar-day26-02",
       "term": "الْغَدَاء",
       "romanization": "al-ghadaa’",
-      "english": "lunch"
+      "english": "lunch",
+      "uzbek": "tushlik"
     },
     {
       "id": "ar-day26-03",
       "term": "الْعَشَاء",
       "romanization": "al-‘ashaa’",
-      "english": "dinner"
+      "english": "dinner",
+      "uzbek": "kechki ovqat"
     },
     {
       "id": "ar-day26-04",
       "term": "الشُّورْبَة",
       "romanization": "ash-shuurba",
-      "english": "soup"
+      "english": "soup",
+      "uzbek": "shoʻrva"
     },
     {
       "id": "ar-day26-05",
       "term": "السَّلَطَة",
       "romanization": "as-salata",
-      "english": "salad"
+      "english": "salad",
+      "uzbek": "salat"
     },
     {
       "id": "ar-day26-06",
       "term": "الْحَلْوَى",
       "romanization": "al-halwaa",
-      "english": "dessert, sweets"
+      "english": "dessert, sweets",
+      "uzbek": "shirinlik"
     },
     {
       "id": "ar-day26-07",
       "term": "الْبَطَاطَا الْمَقْلِيَّة",
       "romanization": "al-bataataa al-maqliyya",
-      "english": "chips, fries"
+      "english": "chips, fries",
+      "uzbek": "qovurilgan kartoshka (fri)"
     },
     {
       "id": "ar-day26-08",
       "term": "الْفَلَافِل",
       "romanization": "al-falaafil",
-      "english": "falafel"
+      "english": "falafel",
+      "uzbek": "falafel"
     },
     {
       "id": "ar-day26-09",
       "term": "اللَّحْمُ الْمَشْوِيّ",
       "romanization": "al-lahm al-mashwii",
-      "english": "grilled meat"
+      "english": "grilled meat",
+      "uzbek": "kabob, panjarada pishgan goʻsht"
     },
     {
       "id": "ar-day26-10",
       "term": "الْمُثَلَّجَات",
       "romanization": "al-muthallajaat",
-      "english": "ice cream"
+      "english": "ice cream",
+      "uzbek": "muzqaymoq"
     }
   ]
 }

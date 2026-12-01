@@ -4,6 +4,7 @@
   "number": 32,
   "slug": "education",
   "title": "Education",
+  "titleUz": "Taʼlim",
   "titleNative": "التَّعْلِيم",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day32-01",
       "term": "الطَّالِب",
       "romanization": "at-taalib",
-      "english": "student"
+      "english": "student",
+      "uzbek": "talaba, oʻquvchi"
     },
     {
       "id": "ar-day32-02",
       "term": "الدَّرْس",
       "romanization": "ad-dars",
-      "english": "lesson"
+      "english": "lesson",
+      "uzbek": "dars"
     },
     {
       "id": "ar-day32-03",
       "term": "الِامْتِحَان",
       "romanization": "al-imtihaan",
-      "english": "exam"
+      "english": "exam",
+      "uzbek": "imtihon"
     },
     {
       "id": "ar-day32-04",
       "term": "الْوَاجِبُ الْمَنْزِلِيّ",
       "romanization": "al-waajib al-manzilii",
-      "english": "homework"
+      "english": "homework",
+      "uzbek": "uy vazifasi"
     },
     {
       "id": "ar-day32-05",
       "term": "الْجَامِعَة",
       "romanization": "al-jaami‘a",
-      "english": "university"
+      "english": "university",
+      "uzbek": "universitet"
     },
     {
       "id": "ar-day32-06",
       "term": "الْكِتَاب",
       "romanization": "al-kitaab",
-      "english": "book"
+      "english": "book",
+      "uzbek": "kitob"
     },
     {
       "id": "ar-day32-07",
       "term": "الْقَلَم",
       "romanization": "al-qalam",
-      "english": "pen"
+      "english": "pen",
+      "uzbek": "ruchka"
     },
     {
       "id": "ar-day32-08",
       "term": "الدَّفْتَر",
       "romanization": "ad-daftar",
-      "english": "notebook"
+      "english": "notebook",
+      "uzbek": "daftar"
     },
     {
       "id": "ar-day32-09",
       "term": "الصَّفّ",
       "romanization": "as-saff",
-      "english": "class, classroom"
+      "english": "class, classroom",
+      "uzbek": "sinf, sinfxona"
     },
     {
       "id": "ar-day32-10",
       "term": "تَعَلَّمَ",
       "romanization": "ta‘allama",
-      "english": "to learn"
+      "english": "to learn",
+      "uzbek": "oʻrganmoq"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 36,
   "slug": "photography",
   "title": "Photography",
+  "titleUz": "Fotografiya",
   "titleNative": "사진 촬영",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day36-01",
       "term": "사진기",
       "romanization": "sajingi",
-      "english": "camera"
+      "english": "camera",
+      "uzbek": "fotoapparat"
     },
     {
       "id": "day36-02",
       "term": "렌즈",
       "romanization": "renjeu",
-      "english": "lens"
+      "english": "lens",
+      "uzbek": "obyektiv, linza"
     },
     {
       "id": "day36-03",
       "term": "필름",
       "romanization": "pilleum",
-      "english": "film for a camera"
+      "english": "film for a camera",
+      "uzbek": "fotoplyonka"
     },
     {
       "id": "day36-04",
       "term": "삼각대",
       "romanization": "samgakdae",
-      "english": "tripod"
+      "english": "tripod",
+      "uzbek": "shtativ"
     },
     {
       "id": "day36-05",
       "term": "셔터",
       "romanization": "syeoteo",
-      "english": "shutter"
+      "english": "shutter",
+      "uzbek": "zatvor"
     },
     {
       "id": "day36-06",
       "term": "초점",
       "romanization": "chojeom",
-      "english": "focus"
+      "english": "focus",
+      "uzbek": "fokus"
     },
     {
       "id": "day36-07",
       "term": "구도",
       "romanization": "gudo",
-      "english": "composition of a picture"
+      "english": "composition of a picture",
+      "uzbek": "kompozitsiya"
     },
     {
       "id": "day36-08",
       "term": "배경",
       "romanization": "baegyeong",
-      "english": "background"
+      "english": "background",
+      "uzbek": "fon, orqa plan"
     },
     {
       "id": "day36-09",
       "term": "촬영하다",
       "romanization": "chwaryeonghada",
-      "english": "to shoot a photo or video"
+      "english": "to shoot a photo or video",
+      "uzbek": "suratga olmoq"
     },
     {
       "id": "day36-10",
       "term": "인화하다",
       "romanization": "inhwahada",
-      "english": "to print a photograph"
+      "english": "to print a photograph",
+      "uzbek": "suratni chop etmoq"
     }
   ]
 }

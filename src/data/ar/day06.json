@@ -4,6 +4,7 @@
   "number": 6,
   "slug": "jobs",
   "title": "Jobs",
+  "titleUz": "Kasblar",
   "titleNative": "الْمِهَن",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day06-01",
       "term": "الطَّبِيب",
       "romanization": "at-tabiib",
-      "english": "doctor"
+      "english": "doctor",
+      "uzbek": "shifokor"
     },
     {
       "id": "ar-day06-02",
       "term": "الْمُعَلِّم",
       "romanization": "al-mu‘allim",
-      "english": "teacher"
+      "english": "teacher",
+      "uzbek": "oʻqituvchi"
     },
     {
       "id": "ar-day06-03",
       "term": "الْمُمَرِّض",
       "romanization": "al-mumarrid",
-      "english": "nurse"
+      "english": "nurse",
+      "uzbek": "hamshira"
     },
     {
       "id": "ar-day06-04",
       "term": "الطَّبَّاخ",
       "romanization": "at-tabbaakh",
-      "english": "chef, cook"
+      "english": "chef, cook",
+      "uzbek": "oshpaz"
     },
     {
       "id": "ar-day06-05",
       "term": "الْمُحَامِي",
       "romanization": "al-muhaamii",
-      "english": "lawyer"
+      "english": "lawyer",
+      "uzbek": "advokat"
     },
     {
       "id": "ar-day06-06",
       "term": "الشُّرْطِيّ",
       "romanization": "ash-shurtii",
-      "english": "police officer"
+      "english": "police officer",
+      "uzbek": "politsiyachi"
     },
     {
       "id": "ar-day06-07",
       "term": "الْمُزَارِع",
       "romanization": "al-muzaari‘",
-      "english": "farmer"
+      "english": "farmer",
+      "uzbek": "dehqon, fermer"
     },
     {
       "id": "ar-day06-08",
       "term": "الصَّحَفِيّ",
       "romanization": "as-sahafii",
-      "english": "journalist"
+      "english": "journalist",
+      "uzbek": "jurnalist"
     },
     {
       "id": "ar-day06-09",
       "term": "الْعَالِم",
       "romanization": "al-‘aalim",
-      "english": "scientist"
+      "english": "scientist",
+      "uzbek": "olim"
     },
     {
       "id": "ar-day06-10",
       "term": "الْبَائِع",
       "romanization": "al-baa’i‘",
-      "english": "salesperson, seller"
+      "english": "salesperson, seller",
+      "uzbek": "sotuvchi"
     }
   ]
 }

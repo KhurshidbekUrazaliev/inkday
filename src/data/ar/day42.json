@@ -4,6 +4,7 @@
   "number": 42,
   "slug": "sightseeing",
   "title": "Sightseeing",
+  "titleUz": "Diqqatga sazovor joylar",
   "titleNative": "السِّيَاحَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day42-01",
       "term": "السَّائِح",
       "romanization": "as-saa’ih",
-      "english": "tourist"
+      "english": "tourist",
+      "uzbek": "sayyoh"
     },
     {
       "id": "ar-day42-02",
       "term": "الْقَصْر",
       "romanization": "al-qasr",
-      "english": "palace, castle"
+      "english": "palace, castle",
+      "uzbek": "saroy, qalʼa"
     },
     {
       "id": "ar-day42-03",
       "term": "التِّمْثَال",
       "romanization": "at-timthaal",
-      "english": "statue, monument"
+      "english": "statue, monument",
+      "uzbek": "haykal, yodgorlik"
     },
     {
       "id": "ar-day42-04",
       "term": "الْكَامِيرَا",
       "romanization": "al-kaamiiraa",
-      "english": "camera"
+      "english": "camera",
+      "uzbek": "fotoapparat"
     },
     {
       "id": "ar-day42-05",
       "term": "الْجَوْلَةُ السِّيَاحِيَّة",
       "romanization": "al-jawla as-siyaahiyya",
-      "english": "guided tour"
+      "english": "guided tour",
+      "uzbek": "ekskursiya"
     },
     {
       "id": "ar-day42-06",
       "term": "حَجَزَ",
       "romanization": "hajaza",
-      "english": "to book"
+      "english": "to book",
+      "uzbek": "bron qilmoq"
     },
     {
       "id": "ar-day42-07",
       "term": "زَارَ",
       "romanization": "zaara",
-      "english": "to visit"
+      "english": "to visit",
+      "uzbek": "tashrif buyurmoq"
     },
     {
       "id": "ar-day42-08",
       "term": "الِاسْتِقْبَال",
       "romanization": "al-istiqbaal",
-      "english": "reception"
+      "english": "reception",
+      "uzbek": "qabulxona"
     },
     {
       "id": "ar-day42-09",
       "term": "غُرْفَةٌ لِشَخْصَيْن",
       "romanization": "ghurfatun li-shakhsayn",
-      "english": "double room"
+      "english": "double room",
+      "uzbek": "ikki kishilik xona"
     },
     {
       "id": "ar-day42-10",
       "term": "الْمَسْرَح",
       "romanization": "al-masrah",
-      "english": "theatre"
+      "english": "theatre",
+      "uzbek": "teatr"
     }
   ]
 }

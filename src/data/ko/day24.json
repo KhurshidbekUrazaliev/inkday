@@ -4,6 +4,7 @@
   "number": 24,
   "slug": "cooking-at-home",
   "title": "Cooking at home",
+  "titleUz": "Uyda ovqat tayyorlash",
   "titleNative": "집에서 요리하기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day24-01",
       "term": "요리하다",
       "romanization": "yorihada",
-      "english": "to cook"
+      "english": "to cook",
+      "uzbek": "ovqat pishirmoq"
     },
     {
       "id": "day24-02",
       "term": "재료",
       "romanization": "jaeryo",
-      "english": "ingredient"
+      "english": "ingredient",
+      "uzbek": "masalliq"
     },
     {
       "id": "day24-03",
       "term": "도마",
       "romanization": "doma",
-      "english": "cutting board"
+      "english": "cutting board",
+      "uzbek": "taxta (kesish uchun)"
     },
     {
       "id": "day24-04",
       "term": "칼",
       "romanization": "kal",
-      "english": "knife"
+      "english": "knife",
+      "uzbek": "pichoq"
     },
     {
       "id": "day24-05",
       "term": "냄비",
       "romanization": "naembi",
-      "english": "cooking pot"
+      "english": "cooking pot",
+      "uzbek": "qozon, kastryulka"
     },
     {
       "id": "day24-06",
       "term": "두부",
       "romanization": "dubu",
-      "english": "tofu"
+      "english": "tofu",
+      "uzbek": "tofu (soya pishlogʻi)"
     },
     {
       "id": "day24-07",
       "term": "대파",
       "romanization": "daepa",
-      "english": "large green onion"
+      "english": "large green onion",
+      "uzbek": "katta koʻk piyoz"
     },
     {
       "id": "day24-08",
       "term": "썰다",
       "romanization": "sseolda",
-      "english": "to slice"
+      "english": "to slice",
+      "uzbek": "toʻgʻramoq"
     },
     {
       "id": "day24-09",
       "term": "끓이다",
       "romanization": "kkeurida",
-      "english": "to boil a liquid"
+      "english": "to boil a liquid",
+      "uzbek": "qaynatmoq"
     },
     {
       "id": "day24-10",
       "term": "간장",
       "romanization": "ganjang",
-      "english": "soy sauce"
+      "english": "soy sauce",
+      "uzbek": "soya sousi"
     }
   ]
 }

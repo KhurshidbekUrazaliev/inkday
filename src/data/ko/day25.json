@@ -4,6 +4,7 @@
   "number": 25,
   "slug": "at-the-bakery",
   "title": "At the bakery",
+  "titleUz": "Novvoyxonada",
   "titleNative": "빵집에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day25-01",
       "term": "빵집",
       "romanization": "ppangjip",
-      "english": "bakery"
+      "english": "bakery",
+      "uzbek": "novvoyxona"
     },
     {
       "id": "day25-02",
       "term": "식빵",
       "romanization": "sikppang",
-      "english": "sandwich loaf"
+      "english": "sandwich loaf",
+      "uzbek": "tost noni"
     },
     {
       "id": "day25-03",
       "term": "단팥빵",
       "romanization": "danpatppang",
-      "english": "sweet red bean bun"
+      "english": "sweet red bean bun",
+      "uzbek": "shirin loviya pastali bulochka"
     },
     {
       "id": "day25-04",
       "term": "바게트",
       "romanization": "bageteu",
-      "english": "baguette"
+      "english": "baguette",
+      "uzbek": "baget"
     },
     {
       "id": "day25-05",
       "term": "밀가루",
       "romanization": "milgaru",
-      "english": "wheat flour"
+      "english": "wheat flour",
+      "uzbek": "bugʻdoy uni"
     },
     {
       "id": "day25-06",
       "term": "버터",
       "romanization": "beoteo",
-      "english": "butter"
+      "english": "butter",
+      "uzbek": "sariyogʻ"
     },
     {
       "id": "day25-07",
       "term": "반죽",
       "romanization": "banjuk",
-      "english": "dough"
+      "english": "dough",
+      "uzbek": "xamir"
     },
     {
       "id": "day25-08",
       "term": "오븐",
       "romanization": "obeun",
-      "english": "oven"
+      "english": "oven",
+      "uzbek": "duxovka"
     },
     {
       "id": "day25-09",
       "term": "집게",
       "romanization": "jipge",
-      "english": "tongs"
+      "english": "tongs",
+      "uzbek": "qisqich"
     },
     {
       "id": "day25-10",
       "term": "쟁반",
       "romanization": "jaengban",
-      "english": "serving tray"
+      "english": "serving tray",
+      "uzbek": "patnis"
     }
   ]
 }

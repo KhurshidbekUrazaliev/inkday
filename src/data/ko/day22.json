@@ -4,6 +4,7 @@
   "number": 22,
   "slug": "apartment-hunting",
   "title": "Apartment hunting",
+  "titleUz": "Kvartira izlash",
   "titleNative": "집 구하기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day22-01",
       "term": "아파트",
       "romanization": "apateu",
-      "english": "apartment building"
+      "english": "apartment building",
+      "uzbek": "koʻp qavatli uy"
     },
     {
       "id": "day22-02",
       "term": "부동산",
       "romanization": "budongsan",
-      "english": "real estate"
+      "english": "real estate",
+      "uzbek": "koʻchmas mulk (agentligi)"
     },
     {
       "id": "day22-03",
       "term": "집주인",
       "romanization": "jipjuin",
-      "english": "landlord"
+      "english": "landlord",
+      "uzbek": "uy egasi"
     },
     {
       "id": "day22-04",
       "term": "세입자",
       "romanization": "seipja",
-      "english": "tenant"
+      "english": "tenant",
+      "uzbek": "ijarachi"
     },
     {
       "id": "day22-05",
       "term": "보증금",
       "romanization": "bojeunggeum",
-      "english": "security deposit"
+      "english": "security deposit",
+      "uzbek": "garov puli"
     },
     {
       "id": "day22-06",
       "term": "월세",
       "romanization": "wolse",
-      "english": "monthly rent"
+      "english": "monthly rent",
+      "uzbek": "oylik ijara haqi"
     },
     {
       "id": "day22-07",
       "term": "관리비",
       "romanization": "gwallibi",
-      "english": "building maintenance fee"
+      "english": "building maintenance fee",
+      "uzbek": "uyni saqlash xarajati (kommunal)"
     },
     {
       "id": "day22-08",
       "term": "계약서",
       "romanization": "gyeyakseo",
-      "english": "contract document"
+      "english": "contract document",
+      "uzbek": "shartnoma"
     },
     {
       "id": "day22-09",
       "term": "방",
       "romanization": "bang",
-      "english": "room"
+      "english": "room",
+      "uzbek": "xona"
     },
     {
       "id": "day22-10",
       "term": "층",
       "romanization": "cheung",
-      "english": "floor of a building"
+      "english": "floor of a building",
+      "uzbek": "qavat"
     }
   ]
 }

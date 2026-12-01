@@ -4,6 +4,7 @@
   "number": 19,
   "slug": "kitchen",
   "title": "The kitchen",
+  "titleUz": "Oshxona",
   "titleNative": "الْمَطْبَخ",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day19-01",
       "term": "الْمَطْبَخ",
       "romanization": "al-matbakh",
-      "english": "kitchen"
+      "english": "kitchen",
+      "uzbek": "oshxona"
     },
     {
       "id": "ar-day19-02",
       "term": "الثَّلَّاجَة",
       "romanization": "ath-thallaaja",
-      "english": "fridge"
+      "english": "fridge",
+      "uzbek": "muzlatgich"
     },
     {
       "id": "ar-day19-03",
       "term": "الْفُرْن",
       "romanization": "al-furn",
-      "english": "oven"
+      "english": "oven",
+      "uzbek": "duxovka, pech"
     },
     {
       "id": "ar-day19-04",
       "term": "السِّكِّين",
       "romanization": "as-sikkiin",
-      "english": "knife"
+      "english": "knife",
+      "uzbek": "pichoq"
     },
     {
       "id": "ar-day19-05",
       "term": "الشَّوْكَة",
       "romanization": "ash-shawka",
-      "english": "fork"
+      "english": "fork",
+      "uzbek": "sanchqi"
     },
     {
       "id": "ar-day19-06",
       "term": "الْمِلْعَقَة",
       "romanization": "al-mil‘aqa",
-      "english": "spoon"
+      "english": "spoon",
+      "uzbek": "qoshiq"
     },
     {
       "id": "ar-day19-07",
       "term": "الصَّحْن",
       "romanization": "as-sahn",
-      "english": "plate"
+      "english": "plate",
+      "uzbek": "likopcha, tarelka"
     },
     {
       "id": "ar-day19-08",
       "term": "الْكُوب",
       "romanization": "al-kuub",
-      "english": "cup, glass"
+      "english": "cup, glass",
+      "uzbek": "piyola, stakan"
     },
     {
       "id": "ar-day19-09",
       "term": "الْقِدْر",
       "romanization": "al-qidr",
-      "english": "saucepan, pot"
+      "english": "saucepan, pot",
+      "uzbek": "qozon, kastryulka"
     },
     {
       "id": "ar-day19-10",
       "term": "الْمِقْلَاة",
       "romanization": "al-miqlaa",
-      "english": "frying pan"
+      "english": "frying pan",
+      "uzbek": "tova"
     }
   ]
 }

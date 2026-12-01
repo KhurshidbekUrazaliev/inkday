@@ -4,6 +4,7 @@
   "number": 29,
   "slug": "accessories",
   "title": "Bags and jewellery",
+  "titleUz": "Sumkalar va taqinchoqlar",
   "titleNative": "الْحَقَائِب وَالْمُجَوْهَرَات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day29-01",
       "term": "حَقِيبَةُ الْيَد",
       "romanization": "haqiibat al-yad",
-      "english": "handbag"
+      "english": "handbag",
+      "uzbek": "qoʻl sumkasi"
     },
     {
       "id": "ar-day29-02",
       "term": "الْمِحْفَظَة",
       "romanization": "al-mihfadha",
-      "english": "wallet"
+      "english": "wallet",
+      "uzbek": "hamyon"
     },
     {
       "id": "ar-day29-03",
       "term": "الْمِظَلَّة",
       "romanization": "al-midhalla",
-      "english": "umbrella"
+      "english": "umbrella",
+      "uzbek": "soyabon"
     },
     {
       "id": "ar-day29-04",
       "term": "نَظَّارَةُ الشَّمْس",
       "romanization": "nadhdhaarat ash-shams",
-      "english": "sunglasses"
+      "english": "sunglasses",
+      "uzbek": "quyosh koʻzoynagi"
     },
     {
       "id": "ar-day29-05",
       "term": "الْقِلَادَة",
       "romanization": "al-qilaada",
-      "english": "necklace"
+      "english": "necklace",
+      "uzbek": "marjon, boʻyinmunchoq"
     },
     {
       "id": "ar-day29-06",
       "term": "الْإِسْوَارَة",
       "romanization": "al-iswaara",
-      "english": "bracelet"
+      "english": "bracelet",
+      "uzbek": "bilaguzuk"
     },
     {
       "id": "ar-day29-07",
       "term": "الْخَاتَم",
       "romanization": "al-khaatam",
-      "english": "ring"
+      "english": "ring",
+      "uzbek": "uzuk"
     },
     {
       "id": "ar-day29-08",
       "term": "الْقُفَّازَات",
       "romanization": "al-quffaazaat",
-      "english": "gloves"
+      "english": "gloves",
+      "uzbek": "qoʻlqop"
     },
     {
       "id": "ar-day29-09",
       "term": "الْقُطْن",
       "romanization": "al-qutn",
-      "english": "cotton"
+      "english": "cotton",
+      "uzbek": "paxta (mato)"
     },
     {
       "id": "ar-day29-10",
       "term": "الصُّوف",
       "romanization": "as-suuf",
-      "english": "wool"
+      "english": "wool",
+      "uzbek": "jun"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 39,
   "slug": "emergencies",
   "title": "Emergencies",
+  "titleUz": "Favqulodda holatlar",
   "titleNative": "الطَّوَارِئ",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day39-01",
       "term": "الْإِسْعَاف",
       "romanization": "al-is‘aaf",
-      "english": "ambulance"
+      "english": "ambulance",
+      "uzbek": "tez yordam mashinasi"
     },
     {
       "id": "ar-day39-02",
       "term": "الْإِسْعَافَاتُ الْأَوَّلِيَّة",
       "romanization": "al-is‘aafaat al-awwaliyya",
-      "english": "first aid"
+      "english": "first aid",
+      "uzbek": "birinchi tibbiy yordam"
     },
     {
       "id": "ar-day39-03",
       "term": "الْجُرْح",
       "romanization": "al-jurh",
-      "english": "cut, wound"
+      "english": "cut, wound",
+      "uzbek": "kesilgan joy, yara"
     },
     {
       "id": "ar-day39-04",
       "term": "الْكَسْر",
       "romanization": "al-kasr",
-      "english": "fracture"
+      "english": "fracture",
+      "uzbek": "suyak sinishi"
     },
     {
       "id": "ar-day39-05",
       "term": "الْحَرْق",
       "romanization": "al-harq",
-      "english": "burn"
+      "english": "burn",
+      "uzbek": "kuyish"
     },
     {
       "id": "ar-day39-06",
       "term": "النَّجْدَة",
       "romanization": "an-najda",
-      "english": "help!"
+      "english": "help!",
+      "uzbek": "yordam bering!"
     },
     {
       "id": "ar-day39-07",
       "term": "الشُّرْطَة",
       "romanization": "ash-shurta",
-      "english": "police"
+      "english": "police",
+      "uzbek": "politsiya"
     },
     {
       "id": "ar-day39-08",
       "term": "رَجُلُ الْإِطْفَاء",
       "romanization": "rajul al-itfaa’",
-      "english": "firefighter"
+      "english": "firefighter",
+      "uzbek": "oʻt oʻchiruvchi"
     },
     {
       "id": "ar-day39-09",
       "term": "الْحَرِيق",
       "romanization": "al-hariiq",
-      "english": "fire"
+      "english": "fire",
+      "uzbek": "yongʻin"
     },
     {
       "id": "ar-day39-10",
       "term": "وَقَعَ",
       "romanization": "waqa‘a",
-      "english": "to fall"
+      "english": "to fall",
+      "uzbek": "yiqilmoq"
     }
   ]
 }

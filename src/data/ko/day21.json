@@ -4,6 +4,7 @@
   "number": 21,
   "slug": "at-the-bank",
   "title": "At the bank",
+  "titleUz": "Bankda",
   "titleNative": "은행에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day21-01",
       "term": "은행",
       "romanization": "eunhaeng",
-      "english": "bank"
+      "english": "bank",
+      "uzbek": "bank"
     },
     {
       "id": "day21-02",
       "term": "계좌",
       "romanization": "gyejwa",
-      "english": "bank account"
+      "english": "bank account",
+      "uzbek": "bank hisobi"
     },
     {
       "id": "day21-03",
       "term": "통장",
       "romanization": "tongjang",
-      "english": "bankbook"
+      "english": "bankbook",
+      "uzbek": "omonat daftarchasi"
     },
     {
       "id": "day21-04",
       "term": "현금",
       "romanization": "hyeongeum",
-      "english": "cash"
+      "english": "cash",
+      "uzbek": "naqd pul"
     },
     {
       "id": "day21-05",
       "term": "동전",
       "romanization": "dongjeon",
-      "english": "coin"
+      "english": "coin",
+      "uzbek": "tanga"
     },
     {
       "id": "day21-06",
       "term": "지폐",
       "romanization": "jipye",
-      "english": "banknote"
+      "english": "banknote",
+      "uzbek": "qogʻoz pul"
     },
     {
       "id": "day21-07",
       "term": "입금",
       "romanization": "ipgeum",
-      "english": "deposit"
+      "english": "deposit",
+      "uzbek": "pul qoʻyish (hisobga)"
     },
     {
       "id": "day21-08",
       "term": "출금",
       "romanization": "chulgeum",
-      "english": "withdrawal"
+      "english": "withdrawal",
+      "uzbek": "pul yechish"
     },
     {
       "id": "day21-09",
       "term": "송금",
       "romanization": "songgeum",
-      "english": "money transfer"
+      "english": "money transfer",
+      "uzbek": "pul oʻtkazmasi"
     },
     {
       "id": "day21-10",
       "term": "수수료",
       "romanization": "susuryo",
-      "english": "service fee"
+      "english": "service fee",
+      "uzbek": "xizmat haqi, komissiya"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 15,
   "slug": "airport",
   "title": "At the airport",
+  "titleUz": "Aeroportda",
   "titleNative": "فِي الْمَطَار",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day15-01",
       "term": "الْمَطَار",
       "romanization": "al-mataar",
-      "english": "airport"
+      "english": "airport",
+      "uzbek": "aeroport"
     },
     {
       "id": "ar-day15-02",
       "term": "جَوَازُ السَّفَر",
       "romanization": "jawaaz as-safar",
-      "english": "passport"
+      "english": "passport",
+      "uzbek": "pasport"
     },
     {
       "id": "ar-day15-03",
       "term": "الْجَمَارِك",
       "romanization": "al-jamaarik",
-      "english": "customs"
+      "english": "customs",
+      "uzbek": "bojxona"
     },
     {
       "id": "ar-day15-04",
       "term": "الرِّحْلَة",
       "romanization": "ar-rihla",
-      "english": "flight, trip"
+      "english": "flight, trip",
+      "uzbek": "reys, safar"
     },
     {
       "id": "ar-day15-05",
       "term": "بِطَاقَةُ الصُّعُود",
       "romanization": "bitaaqat as-su‘uud",
-      "english": "boarding pass"
+      "english": "boarding pass",
+      "uzbek": "bortga chiqish talonchasi"
     },
     {
       "id": "ar-day15-06",
       "term": "حَقِيبَةُ السَّفَر",
       "romanization": "haqiibat as-safar",
-      "english": "suitcase"
+      "english": "suitcase",
+      "uzbek": "chamadon"
     },
     {
       "id": "ar-day15-07",
       "term": "الطَّيَّار",
       "romanization": "at-tayyaar",
-      "english": "pilot"
+      "english": "pilot",
+      "uzbek": "uchuvchi"
     },
     {
       "id": "ar-day15-08",
       "term": "الْمُغَادَرَة",
       "romanization": "al-mughaadara",
-      "english": "departures"
+      "english": "departures",
+      "uzbek": "uchib ketish"
     },
     {
       "id": "ar-day15-09",
       "term": "الْوُصُول",
       "romanization": "al-wusuul",
-      "english": "arrivals"
+      "english": "arrivals",
+      "uzbek": "uchib kelish"
     },
     {
       "id": "ar-day15-10",
       "term": "الْأَمْتِعَة",
       "romanization": "al-amti‘a",
-      "english": "luggage"
+      "english": "luggage",
+      "uzbek": "bagaj, yuk"
     }
   ]
 }

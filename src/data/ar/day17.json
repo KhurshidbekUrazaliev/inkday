@@ -4,6 +4,7 @@
   "number": 17,
   "slug": "house",
   "title": "The house",
+  "titleUz": "Uy",
   "titleNative": "الْبَيْت",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day17-01",
       "term": "الْبَيْت",
       "romanization": "al-bayt",
-      "english": "house, home"
+      "english": "house, home",
+      "uzbek": "uy, xonadon"
     },
     {
       "id": "ar-day17-02",
       "term": "الشَّقَّة",
       "romanization": "ash-shaqqa",
-      "english": "flat, apartment"
+      "english": "flat, apartment",
+      "uzbek": "kvartira"
     },
     {
       "id": "ar-day17-03",
       "term": "الْغُرْفَة",
       "romanization": "al-ghurfa",
-      "english": "room"
+      "english": "room",
+      "uzbek": "xona"
     },
     {
       "id": "ar-day17-04",
       "term": "الْبَاب",
       "romanization": "al-baab",
-      "english": "door"
+      "english": "door",
+      "uzbek": "eshik"
     },
     {
       "id": "ar-day17-05",
       "term": "النَّافِذَة",
       "romanization": "an-naafidha",
-      "english": "window"
+      "english": "window",
+      "uzbek": "deraza"
     },
     {
       "id": "ar-day17-06",
       "term": "الْحَائِط",
       "romanization": "al-haa’it",
-      "english": "wall"
+      "english": "wall",
+      "uzbek": "devor"
     },
     {
       "id": "ar-day17-07",
       "term": "السَّقْف",
       "romanization": "as-saqf",
-      "english": "ceiling, roof"
+      "english": "ceiling, roof",
+      "uzbek": "ship; tom"
     },
     {
       "id": "ar-day17-08",
       "term": "الْأَرْضِيَّة",
       "romanization": "al-ardiyya",
-      "english": "floor"
+      "english": "floor",
+      "uzbek": "pol"
     },
     {
       "id": "ar-day17-09",
       "term": "الدَّرَج",
       "romanization": "ad-daraj",
-      "english": "stairs"
+      "english": "stairs",
+      "uzbek": "zinapoya"
     },
     {
       "id": "ar-day17-10",
       "term": "الْمِفْتَاح",
       "romanization": "al-miftaah",
-      "english": "key"
+      "english": "key",
+      "uzbek": "kalit"
     }
   ]
 }

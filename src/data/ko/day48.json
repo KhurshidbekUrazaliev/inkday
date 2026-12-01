@@ -4,6 +4,7 @@
   "number": 48,
   "slug": "lost-and-found",
   "title": "Lost and found",
+  "titleUz": "Yoʻqolgan buyumlar",
   "titleNative": "분실물 찾기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day48-01",
       "term": "분실물",
       "romanization": "bunsilmul",
-      "english": "lost item"
+      "english": "lost item",
+      "uzbek": "yoʻqolgan buyum"
     },
     {
       "id": "day48-02",
       "term": "분실물 센터",
       "romanization": "bunsilmul senteo",
-      "english": "lost-and-found office"
+      "english": "lost-and-found office",
+      "uzbek": "yoʻqolgan buyumlar boʻlimi"
     },
     {
       "id": "day48-03",
       "term": "주인",
       "romanization": "juin",
-      "english": "owner"
+      "english": "owner",
+      "uzbek": "egasi"
     },
     {
       "id": "day48-04",
       "term": "맡기다",
       "romanization": "matgida",
-      "english": "to leave in someone's care"
+      "english": "to leave in someone's care",
+      "uzbek": "omonatga topshirmoq"
     },
     {
       "id": "day48-05",
       "term": "잃어버리다",
       "romanization": "ireobeorida",
-      "english": "to lose"
+      "english": "to lose",
+      "uzbek": "yoʻqotmoq"
     },
     {
       "id": "day48-06",
       "term": "되찾다",
       "romanization": "doechatda",
-      "english": "to get back something lost"
+      "english": "to get back something lost",
+      "uzbek": "qaytarib olmoq (yoʻqotganini)"
     },
     {
       "id": "day48-07",
       "term": "우산",
       "romanization": "usan",
-      "english": "umbrella"
+      "english": "umbrella",
+      "uzbek": "soyabon"
     },
     {
       "id": "day48-08",
       "term": "목도리",
       "romanization": "mokdori",
-      "english": "scarf"
+      "english": "scarf",
+      "uzbek": "sharf"
     },
     {
       "id": "day48-09",
       "term": "장갑",
       "romanization": "janggap",
-      "english": "gloves"
+      "english": "gloves",
+      "uzbek": "qoʻlqop"
     },
     {
       "id": "day48-10",
       "term": "열쇠고리",
       "romanization": "yeolsoegori",
-      "english": "key ring"
+      "english": "key ring",
+      "uzbek": "kalit halqasi"
     }
   ]
 }

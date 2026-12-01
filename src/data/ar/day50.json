@@ -4,6 +4,7 @@
   "number": 50,
   "slug": "celebrations",
   "title": "Celebrations",
+  "titleUz": "Bayramlar",
   "titleNative": "الِاحْتِفَالَات",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day50-01",
       "term": "الْعِيد",
       "romanization": "al-‘iid",
-      "english": "festival, Eid"
+      "english": "festival, Eid",
+      "uzbek": "hayit, bayram"
     },
     {
       "id": "ar-day50-02",
       "term": "عِيدُ الْمِيلَاد",
       "romanization": "‘iid al-miilaad",
-      "english": "birthday"
+      "english": "birthday",
+      "uzbek": "tugʻilgan kun"
     },
     {
       "id": "ar-day50-03",
       "term": "الْعُرْس",
       "romanization": "al-‘urs",
-      "english": "wedding"
+      "english": "wedding",
+      "uzbek": "toʻy"
     },
     {
       "id": "ar-day50-04",
       "term": "الْهَدِيَّة",
       "romanization": "al-hadiyya",
-      "english": "gift, present"
+      "english": "gift, present",
+      "uzbek": "sovgʻa"
     },
     {
       "id": "ar-day50-05",
       "term": "الْحَفْلَة",
       "romanization": "al-hafla",
-      "english": "party"
+      "english": "party",
+      "uzbek": "ziyofat, bazm"
     },
     {
       "id": "ar-day50-06",
       "term": "رَمَضَان",
       "romanization": "ramadaan",
-      "english": "Ramadan"
+      "english": "Ramadan",
+      "uzbek": "Ramazon"
     },
     {
       "id": "ar-day50-07",
       "term": "عِيدُ الْفِطْر",
       "romanization": "‘iid al-fitr",
-      "english": "Eid al-Fitr"
+      "english": "Eid al-Fitr",
+      "uzbek": "Ramazon hayiti"
     },
     {
       "id": "ar-day50-08",
       "term": "عِيدُ الْأَضْحَى",
       "romanization": "‘iid al-adhaa",
-      "english": "Eid al-Adha"
+      "english": "Eid al-Adha",
+      "uzbek": "Qurbon hayiti"
     },
     {
       "id": "ar-day50-09",
       "term": "الْكَعْكَة",
       "romanization": "al-ka‘ka",
-      "english": "cake"
+      "english": "cake",
+      "uzbek": "tort, pirojniy"
     },
     {
       "id": "ar-day50-10",
       "term": "اِحْتَفَلَ",
       "romanization": "ihtafala",
-      "english": "to celebrate"
+      "english": "to celebrate",
+      "uzbek": "nishonlamoq"
     }
   ]
 }

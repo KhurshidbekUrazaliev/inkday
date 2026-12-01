@@ -4,6 +4,7 @@
   "number": 5,
   "slug": "feelings",
   "title": "Feelings",
+  "titleUz": "Hissiyotlar",
   "titleNative": "الْمَشَاعِر",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day05-01",
       "term": "سَعِيد",
       "romanization": "sa‘iid",
-      "english": "happy"
+      "english": "happy",
+      "uzbek": "baxtli"
     },
     {
       "id": "ar-day05-02",
       "term": "حَزِين",
       "romanization": "haziin",
-      "english": "sad"
+      "english": "sad",
+      "uzbek": "gʻamgin"
     },
     {
       "id": "ar-day05-03",
       "term": "غَضْبَان",
       "romanization": "ghadbaan",
-      "english": "angry"
+      "english": "angry",
+      "uzbek": "jahldor, gʻazablangan"
     },
     {
       "id": "ar-day05-04",
       "term": "قَلِق",
       "romanization": "qaliq",
-      "english": "worried"
+      "english": "worried",
+      "uzbek": "xavotirli"
     },
     {
       "id": "ar-day05-05",
       "term": "خَائِف",
       "romanization": "khaa’if",
-      "english": "afraid"
+      "english": "afraid",
+      "uzbek": "qoʻrqqan"
     },
     {
       "id": "ar-day05-06",
       "term": "مُتَحَمِّس",
       "romanization": "mutahammis",
-      "english": "excited"
+      "english": "excited",
+      "uzbek": "hayajonlangan"
     },
     {
       "id": "ar-day05-07",
       "term": "جَيِّد",
       "romanization": "jayyid",
-      "english": "good, well"
+      "english": "good, well",
+      "uzbek": "yaxshi"
     },
     {
       "id": "ar-day05-08",
       "term": "مَرِيض",
       "romanization": "mariid",
-      "english": "ill, unwell"
+      "english": "ill, unwell",
+      "uzbek": "kasal, betob"
     },
     {
       "id": "ar-day05-09",
       "term": "أَفْضَل",
       "romanization": "afdal",
-      "english": "better"
+      "english": "better",
+      "uzbek": "yaxshiroq"
     },
     {
       "id": "ar-day05-10",
       "term": "أَسْوَأ",
       "romanization": "aswa’",
-      "english": "worse"
+      "english": "worse",
+      "uzbek": "yomonroq"
     }
   ]
 }

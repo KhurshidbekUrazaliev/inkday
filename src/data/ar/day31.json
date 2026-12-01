@@ -4,6 +4,7 @@
   "number": 31,
   "slug": "daily-routine",
   "title": "Daily routine",
+  "titleUz": "Kun tartibi",
   "titleNative": "الْحَيَاةُ الْيَوْمِيَّة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day31-01",
       "term": "اِسْتَيْقَظَ",
       "romanization": "istayqadha",
-      "english": "to wake up"
+      "english": "to wake up",
+      "uzbek": "uygʻonmoq"
     },
     {
       "id": "ar-day31-02",
       "term": "لَبِسَ",
       "romanization": "labisa",
-      "english": "to get dressed"
+      "english": "to get dressed",
+      "uzbek": "kiyinmoq"
     },
     {
       "id": "ar-day31-03",
       "term": "أَكَلَ",
       "romanization": "akala",
-      "english": "to eat"
+      "english": "to eat",
+      "uzbek": "yemoq"
     },
     {
       "id": "ar-day31-04",
       "term": "شَرِبَ",
       "romanization": "shariba",
-      "english": "to drink"
+      "english": "to drink",
+      "uzbek": "ichmoq"
     },
     {
       "id": "ar-day31-05",
       "term": "عَمِلَ",
       "romanization": "‘amila",
-      "english": "to work"
+      "english": "to work",
+      "uzbek": "ishlamoq"
     },
     {
       "id": "ar-day31-06",
       "term": "دَرَسَ",
       "romanization": "darasa",
-      "english": "to study"
+      "english": "to study",
+      "uzbek": "oʻqimoq"
     },
     {
       "id": "ar-day31-07",
       "term": "طَبَخَ",
       "romanization": "tabakha",
-      "english": "to cook"
+      "english": "to cook",
+      "uzbek": "ovqat pishirmoq"
     },
     {
       "id": "ar-day31-08",
       "term": "غَسَلَ",
       "romanization": "ghasala",
-      "english": "to wash"
+      "english": "to wash",
+      "uzbek": "yuvmoq"
     },
     {
       "id": "ar-day31-09",
       "term": "نَظَّفَ",
       "romanization": "nadhdhafa",
-      "english": "to clean"
+      "english": "to clean",
+      "uzbek": "tozalamoq"
     },
     {
       "id": "ar-day31-10",
       "term": "اِسْتَرْخَى",
       "romanization": "istarkhaa",
-      "english": "to relax"
+      "english": "to relax",
+      "uzbek": "dam olmoq"
     }
   ]
 }

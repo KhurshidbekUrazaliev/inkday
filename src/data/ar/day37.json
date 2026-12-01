@@ -4,6 +4,7 @@
   "number": 37,
   "slug": "body-2",
   "title": "More of the body",
+  "titleUz": "Tana aʼzolari (davomi)",
   "titleNative": "أَعْضَاءُ الْجِسْم",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day37-01",
       "term": "الْعُنُق",
       "romanization": "al-‘unuq",
-      "english": "neck"
+      "english": "neck",
+      "uzbek": "boʻyin"
     },
     {
       "id": "ar-day37-02",
       "term": "الْكَتِف",
       "romanization": "al-katif",
-      "english": "shoulder"
+      "english": "shoulder",
+      "uzbek": "yelka"
     },
     {
       "id": "ar-day37-03",
       "term": "الظَّهْر",
       "romanization": "adh-dhahr",
-      "english": "back"
+      "english": "back",
+      "uzbek": "orqa, bel"
     },
     {
       "id": "ar-day37-04",
       "term": "الْبَطْن",
       "romanization": "al-batn",
-      "english": "abdomen, belly"
+      "english": "abdomen, belly",
+      "uzbek": "qorin"
     },
     {
       "id": "ar-day37-05",
       "term": "الصَّدْر",
       "romanization": "as-sadr",
-      "english": "chest"
+      "english": "chest",
+      "uzbek": "koʻkrak"
     },
     {
       "id": "ar-day37-06",
       "term": "الْإِصْبَع",
       "romanization": "al-isba‘",
-      "english": "finger"
+      "english": "finger",
+      "uzbek": "barmoq"
     },
     {
       "id": "ar-day37-07",
       "term": "الْقَدَم",
       "romanization": "al-qadam",
-      "english": "foot"
+      "english": "foot",
+      "uzbek": "oyoq panjasi"
     },
     {
       "id": "ar-day37-08",
       "term": "الرُّكْبَة",
       "romanization": "ar-rukba",
-      "english": "knee"
+      "english": "knee",
+      "uzbek": "tizza"
     },
     {
       "id": "ar-day37-09",
       "term": "الْأَسْنَان",
       "romanization": "al-asnaan",
-      "english": "teeth"
+      "english": "teeth",
+      "uzbek": "tishlar"
     },
     {
       "id": "ar-day37-10",
       "term": "اللِّسَان",
       "romanization": "al-lisaan",
-      "english": "tongue"
+      "english": "tongue",
+      "uzbek": "til (aʼzo)"
     }
   ]
 }

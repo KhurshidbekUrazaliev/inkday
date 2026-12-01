@@ -4,6 +4,7 @@
   "number": 21,
   "slug": "shopping",
   "title": "Shopping",
+  "titleUz": "Xarid",
   "titleNative": "التَّسَوُّق",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day21-01",
       "term": "اِشْتَرَى",
       "romanization": "ishtaraa",
-      "english": "to buy"
+      "english": "to buy",
+      "uzbek": "sotib olmoq"
     },
     {
       "id": "ar-day21-02",
       "term": "دَفَعَ",
       "romanization": "dafa‘a",
-      "english": "to pay"
+      "english": "to pay",
+      "uzbek": "toʻlamoq"
     },
     {
       "id": "ar-day21-03",
       "term": "السِّعْر",
       "romanization": "as-si‘r",
-      "english": "price"
+      "english": "price",
+      "uzbek": "narx"
     },
     {
       "id": "ar-day21-04",
       "term": "النُّقُود",
       "romanization": "an-nuquud",
-      "english": "money, cash"
+      "english": "money, cash",
+      "uzbek": "pul, naqd pul"
     },
     {
       "id": "ar-day21-05",
       "term": "الْبِطَاقَةُ الِائْتِمَانِيَّة",
       "romanization": "al-bitaaqa al-i’timaaniyya",
-      "english": "credit card"
+      "english": "credit card",
+      "uzbek": "kredit karta"
     },
     {
       "id": "ar-day21-06",
       "term": "الْإِيصَال",
       "romanization": "al-iisaal",
-      "english": "receipt"
+      "english": "receipt",
+      "uzbek": "chek, kvitansiya"
     },
     {
       "id": "ar-day21-07",
       "term": "الْكِيس",
       "romanization": "al-kiis",
-      "english": "bag"
+      "english": "bag",
+      "uzbek": "paket, xalta"
     },
     {
       "id": "ar-day21-08",
       "term": "الْفَكَّة",
       "romanization": "al-fakka",
-      "english": "change, small coins"
+      "english": "change, small coins",
+      "uzbek": "mayda pul, qaytim"
     },
     {
       "id": "ar-day21-09",
       "term": "السَّلَّة",
       "romanization": "as-salla",
-      "english": "basket"
+      "english": "basket",
+      "uzbek": "savat"
     },
     {
       "id": "ar-day21-10",
       "term": "الْمَرْكَزُ التِّجَارِيّ",
       "romanization": "al-markaz at-tijaarii",
-      "english": "shopping centre, mall"
+      "english": "shopping centre, mall",
+      "uzbek": "savdo markazi"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "number": 35,
   "slug": "playing-music",
   "title": "Playing music",
+  "titleUz": "Musiqa chalish",
   "titleNative": "악기 연주",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day35-01",
       "term": "악기",
       "romanization": "akgi",
-      "english": "musical instrument"
+      "english": "musical instrument",
+      "uzbek": "cholgʻu asbobi"
     },
     {
       "id": "day35-02",
       "term": "연주하다",
       "romanization": "yeonjuhada",
-      "english": "to play an instrument"
+      "english": "to play an instrument",
+      "uzbek": "chalmoq (cholgʻu)"
     },
     {
       "id": "day35-03",
       "term": "기타",
       "romanization": "gita",
-      "english": "guitar"
+      "english": "guitar",
+      "uzbek": "gitara"
     },
     {
       "id": "day35-04",
       "term": "장구",
       "romanization": "janggu",
-      "english": "Korean hourglass-shaped drum"
+      "english": "Korean hourglass-shaped drum",
+      "uzbek": "janggu (koreys qum soati shaklidagi barabani)"
     },
     {
       "id": "day35-05",
       "term": "피아노",
       "romanization": "piano",
-      "english": "piano"
+      "english": "piano",
+      "uzbek": "pianino"
     },
     {
       "id": "day35-06",
       "term": "악보",
       "romanization": "akbo",
-      "english": "sheet music"
+      "english": "sheet music",
+      "uzbek": "nota"
     },
     {
       "id": "day35-07",
       "term": "박자",
       "romanization": "bakja",
-      "english": "beat or meter"
+      "english": "beat or meter",
+      "uzbek": "ritm, oʻlchov"
     },
     {
       "id": "day35-08",
       "term": "음정",
       "romanization": "eumjeong",
-      "english": "interval between notes"
+      "english": "interval between notes",
+      "uzbek": "tovush balandligi, interval"
     },
     {
       "id": "day35-09",
       "term": "합주",
       "romanization": "hapju",
-      "english": "ensemble performance"
+      "english": "ensemble performance",
+      "uzbek": "ansambl boʻlib ijro etish"
     },
     {
       "id": "day35-10",
       "term": "조율하다",
       "romanization": "joyulhada",
-      "english": "to tune an instrument"
+      "english": "to tune an instrument",
+      "uzbek": "sozlamoq (cholgʻuni)"
     }
   ]
 }

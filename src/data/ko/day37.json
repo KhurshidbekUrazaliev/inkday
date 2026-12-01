@@ -4,6 +4,7 @@
   "number": 37,
   "slug": "a-pottery-class",
   "title": "A pottery class",
+  "titleUz": "Kulolchilik darsi",
   "titleNative": "도예 수업",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day37-01",
       "term": "도예",
       "romanization": "doye",
-      "english": "ceramic art"
+      "english": "ceramic art",
+      "uzbek": "kulolchilik sanʼati"
     },
     {
       "id": "day37-02",
       "term": "점토",
       "romanization": "jeomto",
-      "english": "clay"
+      "english": "clay",
+      "uzbek": "loy"
     },
     {
       "id": "day37-03",
       "term": "물레",
       "romanization": "mulle",
-      "english": "potter's wheel"
+      "english": "potter's wheel",
+      "uzbek": "kulolchilik charxi"
     },
     {
       "id": "day37-04",
       "term": "가마",
       "romanization": "gama",
-      "english": "kiln"
+      "english": "kiln",
+      "uzbek": "xumdon"
     },
     {
       "id": "day37-05",
       "term": "유약",
       "romanization": "yuyak",
-      "english": "glaze for pottery"
+      "english": "glaze for pottery",
+      "uzbek": "sir (kulolchilik qoplamasi)"
     },
     {
       "id": "day37-06",
       "term": "항아리",
       "romanization": "hangari",
-      "english": "earthenware jar"
+      "english": "earthenware jar",
+      "uzbek": "sopol koʻza"
     },
     {
       "id": "day37-07",
       "term": "꽃병",
       "romanization": "kkotbyeong",
-      "english": "flower vase"
+      "english": "flower vase",
+      "uzbek": "guldon"
     },
     {
       "id": "day37-08",
       "term": "그릇",
       "romanization": "geureut",
-      "english": "bowl or dish"
+      "english": "bowl or dish",
+      "uzbek": "idish, kosa"
     },
     {
       "id": "day37-09",
       "term": "빚다",
       "romanization": "bitda",
-      "english": "to shape by hand"
+      "english": "to shape by hand",
+      "uzbek": "qoʻlda shakl bermoq"
     },
     {
       "id": "day37-10",
       "term": "굽다",
       "romanization": "gupda",
-      "english": "to fire pottery"
+      "english": "to fire pottery",
+      "uzbek": "pishirmoq (xumdonda)"
     }
   ]
 }

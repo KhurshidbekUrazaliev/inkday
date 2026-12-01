@@ -4,6 +4,7 @@
   "number": 40,
   "slug": "chuseok-traditions",
   "title": "Chuseok traditions",
+  "titleUz": "Chusok anʼanalari",
   "titleNative": "추석 풍습",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day40-01",
       "term": "추석",
       "romanization": "chuseok",
-      "english": "Chuseok, the Korean harvest festival"
+      "english": "Chuseok, the Korean harvest festival",
+      "uzbek": "Chusok, koreyslarning hosil bayrami"
     },
     {
       "id": "day40-02",
       "term": "송편",
       "romanization": "songpyeon",
-      "english": "half-moon rice cake"
+      "english": "half-moon rice cake",
+      "uzbek": "songpyon (yarim oy shaklidagi guruch pirogi)"
     },
     {
       "id": "day40-03",
       "term": "명절",
       "romanization": "myeongjeol",
-      "english": "traditional holiday"
+      "english": "traditional holiday",
+      "uzbek": "anʼanaviy bayram"
     },
     {
       "id": "day40-04",
       "term": "보름달",
       "romanization": "boreumdal",
-      "english": "full moon"
+      "english": "full moon",
+      "uzbek": "toʻlin oy"
     },
     {
       "id": "day40-05",
       "term": "차례",
       "romanization": "charye",
-      "english": "ancestral rite held on a major holiday"
+      "english": "ancestral rite held on a major holiday",
+      "uzbek": "bayramda ajdodlarni yod etish marosimi"
     },
     {
       "id": "day40-06",
       "term": "성묘",
       "romanization": "seongmyo",
-      "english": "visit to an ancestor's grave"
+      "english": "visit to an ancestor's grave",
+      "uzbek": "ajdodlar qabrini ziyorat qilish"
     },
     {
       "id": "day40-07",
       "term": "고향",
       "romanization": "gohyang",
-      "english": "hometown"
+      "english": "hometown",
+      "uzbek": "tugʻilgan yurt, ona qishloq"
     },
     {
       "id": "day40-08",
       "term": "친척",
       "romanization": "chincheok",
-      "english": "relative"
+      "english": "relative",
+      "uzbek": "qarindosh"
     },
     {
       "id": "day40-09",
       "term": "한복",
       "romanization": "hanbok",
-      "english": "traditional Korean clothing"
+      "english": "traditional Korean clothing",
+      "uzbek": "hanbok (koreys milliy kiyimi)"
     },
     {
       "id": "day40-10",
       "term": "보자기",
       "romanization": "bojagi",
-      "english": "wrapping cloth"
+      "english": "wrapping cloth",
+      "uzbek": "oʻrovchi mato (bojagi)"
     }
   ]
 }

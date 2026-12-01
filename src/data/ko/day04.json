@@ -4,6 +4,7 @@
   "number": 4,
   "slug": "entertainment",
   "title": "Entertainment",
+  "titleUz": "Koʻngilochar tadbirlar",
   "titleNative": "공연과 여가",
   "status": "verified",
   "source": "owner-notes",
@@ -13,61 +14,71 @@
       "id": "day04-01",
       "term": "공연",
       "romanization": "gongyeon",
-      "english": "performance"
+      "english": "performance",
+      "uzbek": "tomosha, konsert"
     },
     {
       "id": "day04-02",
       "term": "용돈",
       "romanization": "yongdon",
-      "english": "allowance"
+      "english": "allowance",
+      "uzbek": "choʻntak puli"
     },
     {
       "id": "day04-03",
       "term": "예매하다",
       "romanization": "yemaehada",
-      "english": "to book/reserve"
+      "english": "to book/reserve",
+      "uzbek": "oldindan chipta olmoq, bron qilmoq"
     },
     {
       "id": "day04-04",
       "term": "마침",
       "romanization": "machim",
-      "english": "just in time, coincidentally"
+      "english": "just in time, coincidentally",
+      "uzbek": "aynan oʻz vaqtida, tasodifan"
     },
     {
       "id": "day04-05",
       "term": "관객",
       "romanization": "gwangaek",
-      "english": "audience"
+      "english": "audience",
+      "uzbek": "tomoshabin"
     },
     {
       "id": "day04-06",
       "term": "떠들다",
       "romanization": "tteodeulda",
-      "english": "to make noise, chatter"
+      "english": "to make noise, chatter",
+      "uzbek": "shovqin qilmoq, valdiramoq"
     },
     {
       "id": "day04-07",
       "term": "집중하다",
       "romanization": "jipjunghada",
-      "english": "to focus, concentrate"
+      "english": "to focus, concentrate",
+      "uzbek": "diqqatni jamlamoq"
     },
     {
       "id": "day04-08",
       "term": "제대로",
       "romanization": "jedaero",
-      "english": "properly, correctly"
+      "english": "properly, correctly",
+      "uzbek": "joyida, toʻgʻri"
     },
     {
       "id": "day04-09",
       "term": "감상하다",
       "romanization": "gamsanghada",
-      "english": "to appreciate, enjoy"
+      "english": "to appreciate, enjoy",
+      "uzbek": "zavqlanmoq, bahramand boʻlmoq"
     },
     {
       "id": "day04-10",
       "term": "아쉽다",
       "romanization": "aswipda",
-      "english": "to be regrettable, unfortunate"
+      "english": "to be regrettable, unfortunate",
+      "uzbek": "afsuslanarli, achinarli"
     }
   ]
 }

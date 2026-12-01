@@ -4,6 +4,7 @@
   "number": 38,
   "slug": "doctor",
   "title": "At the doctor's",
+  "titleUz": "Shifokor qabulida",
   "titleNative": "عِنْدَ الطَّبِيب",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day38-01",
       "term": "الْمَرِيض",
       "romanization": "al-mariid",
-      "english": "patient"
+      "english": "patient",
+      "uzbek": "bemor"
     },
     {
       "id": "ar-day38-02",
       "term": "الدَّوَاء",
       "romanization": "ad-dawaa’",
-      "english": "medicine"
+      "english": "medicine",
+      "uzbek": "dori"
     },
     {
       "id": "ar-day38-03",
       "term": "الْأَلَم",
       "romanization": "al-alam",
-      "english": "pain"
+      "english": "pain",
+      "uzbek": "ogʻriq"
     },
     {
       "id": "ar-day38-04",
       "term": "الْمَوْعِد",
       "romanization": "al-maw‘id",
-      "english": "appointment"
+      "english": "appointment",
+      "uzbek": "uchrashuv vaqti, qabul"
     },
     {
       "id": "ar-day38-05",
       "term": "الْوَصْفَةُ الطِّبِّيَّة",
       "romanization": "al-wasfa at-tibbiyya",
-      "english": "prescription"
+      "english": "prescription",
+      "uzbek": "retsept"
     },
     {
       "id": "ar-day38-06",
       "term": "الْحُمَّى",
       "romanization": "al-hummaa",
-      "english": "fever"
+      "english": "fever",
+      "uzbek": "isitma"
     },
     {
       "id": "ar-day38-07",
       "term": "الزُّكَام",
       "romanization": "az-zukaam",
-      "english": "cold"
+      "english": "cold",
+      "uzbek": "shamollash"
     },
     {
       "id": "ar-day38-08",
       "term": "الصُّدَاع",
       "romanization": "as-sudaa‘",
-      "english": "headache"
+      "english": "headache",
+      "uzbek": "bosh ogʻrigʻi"
     },
     {
       "id": "ar-day38-09",
       "term": "السُّعَال",
       "romanization": "as-su‘aal",
-      "english": "cough"
+      "english": "cough",
+      "uzbek": "yoʻtal"
     },
     {
       "id": "ar-day38-10",
       "term": "الْعِيَادَة",
       "romanization": "al-‘iyaada",
-      "english": "clinic"
+      "english": "clinic",
+      "uzbek": "klinika"
     }
   ]
 }

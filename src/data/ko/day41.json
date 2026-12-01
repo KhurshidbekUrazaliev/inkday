@@ -4,6 +4,7 @@
   "number": 41,
   "slug": "at-the-hair-salon",
   "title": "At the hair salon",
+  "titleUz": "Sartaroshxonada",
   "titleNative": "미용실에서",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day41-01",
       "term": "미용실",
       "romanization": "miyongsil",
-      "english": "hair salon"
+      "english": "hair salon",
+      "uzbek": "goʻzallik saloni, sartaroshxona"
     },
     {
       "id": "day41-02",
       "term": "미용사",
       "romanization": "miyongsa",
-      "english": "hairstylist"
+      "english": "hairstylist",
+      "uzbek": "sartarosh, stilist"
     },
     {
       "id": "day41-03",
       "term": "앞머리",
       "romanization": "ammeori",
-      "english": "bangs (fringe)"
+      "english": "bangs (fringe)",
+      "uzbek": "chakka soch (peshonaga tushgan)"
     },
     {
       "id": "day41-04",
       "term": "염색",
       "romanization": "yeomsaek",
-      "english": "hair coloring"
+      "english": "hair coloring",
+      "uzbek": "soch boʻyash"
     },
     {
       "id": "day41-05",
       "term": "파마",
       "romanization": "pama",
-      "english": "perm"
+      "english": "perm",
+      "uzbek": "perma (soch jingalak qilish)"
     },
     {
       "id": "day41-06",
       "term": "단발머리",
       "romanization": "danbalmeori",
-      "english": "bobbed hair"
+      "english": "bobbed hair",
+      "uzbek": "kalta kesilgan soch (kare)"
     },
     {
       "id": "day41-07",
       "term": "곱슬머리",
       "romanization": "gopseulmeori",
-      "english": "curly hair"
+      "english": "curly hair",
+      "uzbek": "jingalak soch"
     },
     {
       "id": "day41-08",
       "term": "빗",
       "romanization": "bit",
-      "english": "comb"
+      "english": "comb",
+      "uzbek": "taroq"
     },
     {
       "id": "day41-09",
       "term": "자르다",
       "romanization": "jareuda",
-      "english": "to cut"
+      "english": "to cut",
+      "uzbek": "kesmoq"
     },
     {
       "id": "day41-10",
       "term": "다듬다",
       "romanization": "dadeumda",
-      "english": "to trim or tidy up"
+      "english": "to trim or tidy up",
+      "uzbek": "tekislamoq, tartibga keltirmoq"
     }
   ]
 }

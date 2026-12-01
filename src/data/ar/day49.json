@@ -4,6 +4,7 @@
   "number": 49,
   "slug": "garden",
   "title": "The garden",
+  "titleUz": "Bogʻ",
   "titleNative": "الْحَدِيقَة",
   "status": "reviewed",
   "source": "collins-3000",
@@ -13,61 +14,71 @@
       "id": "ar-day49-01",
       "term": "الْحَدِيقَة",
       "romanization": "al-hadiiqa",
-      "english": "garden, park"
+      "english": "garden, park",
+      "uzbek": "bogʻ, park"
     },
     {
       "id": "ar-day49-02",
       "term": "الشَّجَرَة",
       "romanization": "ash-shajara",
-      "english": "tree"
+      "english": "tree",
+      "uzbek": "daraxt"
     },
     {
       "id": "ar-day49-03",
       "term": "الزَّهْرَة",
       "romanization": "az-zahra",
-      "english": "flower"
+      "english": "flower",
+      "uzbek": "gul"
     },
     {
       "id": "ar-day49-04",
       "term": "الْوَرْدَة",
       "romanization": "al-warda",
-      "english": "rose"
+      "english": "rose",
+      "uzbek": "atirgul"
     },
     {
       "id": "ar-day49-05",
       "term": "النَّخْلَة",
       "romanization": "an-nakhla",
-      "english": "palm tree"
+      "english": "palm tree",
+      "uzbek": "xurmo daraxti"
     },
     {
       "id": "ar-day49-06",
       "term": "الْوَرَقَة",
       "romanization": "al-waraqa",
-      "english": "leaf"
+      "english": "leaf",
+      "uzbek": "barg"
     },
     {
       "id": "ar-day49-07",
       "term": "الْبَذْرَة",
       "romanization": "al-badhra",
-      "english": "seed"
+      "english": "seed",
+      "uzbek": "urugʻ"
     },
     {
       "id": "ar-day49-08",
       "term": "الْعُشْب",
       "romanization": "al-‘ushb",
-      "english": "grass"
+      "english": "grass",
+      "uzbek": "maysa, oʻt"
     },
     {
       "id": "ar-day49-09",
       "term": "زَرَعَ",
       "romanization": "zara‘a",
-      "english": "to plant"
+      "english": "to plant",
+      "uzbek": "ekmoq"
     },
     {
       "id": "ar-day49-10",
       "term": "سَقَى",
       "romanization": "saqaa",
-      "english": "to water"
+      "english": "to water",
+      "uzbek": "sugʻormoq"
     }
   ]
 }

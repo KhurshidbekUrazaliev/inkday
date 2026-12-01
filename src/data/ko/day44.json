@@ -4,6 +4,7 @@
   "number": 44,
   "slug": "caring-for-a-pet",
   "title": "Caring for a pet",
+  "titleUz": "Uy hayvoniga qarash",
   "titleNative": "반려동물 돌보기",
   "status": "reviewed",
   "source": "generated",
@@ -13,61 +14,71 @@
       "id": "day44-01",
       "term": "반려동물",
       "romanization": "ballyeodongmul",
-      "english": "companion animal"
+      "english": "companion animal",
+      "uzbek": "uy hayvoni"
     },
     {
       "id": "day44-02",
       "term": "강아지",
       "romanization": "gangaji",
-      "english": "puppy"
+      "english": "puppy",
+      "uzbek": "kuchukcha"
     },
     {
       "id": "day44-03",
       "term": "고양이",
       "romanization": "goyangi",
-      "english": "cat"
+      "english": "cat",
+      "uzbek": "mushuk"
     },
     {
       "id": "day44-04",
       "term": "사료",
       "romanization": "saryo",
-      "english": "animal feed, pet food"
+      "english": "animal feed, pet food",
+      "uzbek": "hayvon ozuqasi, yem"
     },
     {
       "id": "day44-05",
       "term": "간식",
       "romanization": "gansik",
-      "english": "snack or treat"
+      "english": "snack or treat",
+      "uzbek": "yengil tamaddi, shirinlik"
     },
     {
       "id": "day44-06",
       "term": "목줄",
       "romanization": "mokjul",
-      "english": "dog leash"
+      "english": "dog leash",
+      "uzbek": "it bogʻichi"
     },
     {
       "id": "day44-07",
       "term": "꼬리",
       "romanization": "kkori",
-      "english": "tail"
+      "english": "tail",
+      "uzbek": "dum"
     },
     {
       "id": "day44-08",
       "term": "발바닥",
       "romanization": "balbadak",
-      "english": "sole of a foot, underside of a paw"
+      "english": "sole of a foot, underside of a paw",
+      "uzbek": "oyoq kafti, panja osti"
     },
     {
       "id": "day44-09",
       "term": "쓰다듬다",
       "romanization": "sseudadeumda",
-      "english": "to stroke or pet"
+      "english": "to stroke or pet",
+      "uzbek": "silamoq, erkalamoq"
     },
     {
       "id": "day44-10",
       "term": "짖다",
       "romanization": "jitda",
-      "english": "to bark"
+      "english": "to bark",
+      "uzbek": "vovullamoq, hurmoq"
     }
   ]
 }
