@@ -1,4 +1,4 @@
-import exam from '../data/ko/topik/exam.json';
+import { exam } from './content.js';
 import { formatDate, sittingName } from './dates.js';
 import { LevelScale, TopikPage } from './Shell.jsx';
 

@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
-import resources from '../data/ko/topik/resources.json';
+import { resources } from './content.js';
 import { ArrowRight, Check } from '../components/Icons.jsx';
 import { useTopik } from '../hooks/useTopik.js';
 import NotFound from '../pages/NotFound.jsx';

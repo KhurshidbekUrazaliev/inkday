@@ -1,6 +1,6 @@
 import { useId, useState } from 'react';
 import { Link } from 'react-router-dom';
-import exam from '../data/ko/topik/exam.json';
+import { exam } from './content.js';
 import { countChars } from '../lib/topik.js';
 import { TopikPage } from './Shell.jsx';
 import { WongojiGrid } from './Writing.jsx';

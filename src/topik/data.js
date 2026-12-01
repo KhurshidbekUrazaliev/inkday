@@ -1,10 +1,19 @@
 // TOPIK content: the small catalog is bundled with the TOPIK pages; each lesson and test
 // file loads only when it is opened, so the section stays light.
-import catalog from '../data/ko/topik/catalog.json';
+import { locale } from '../i18n/index.js';
+import { overlay, overlayTest } from '../i18n/overlay.js';
+import { catalog } from './content.js';
 
 const lessonFiles = import.meta.glob('../data/ko/topik/lessons/*.json', { import: 'default' });
 const testFiles = import.meta.glob('../data/ko/topik/tests/*.json', { import: 'default' });
 const fileFor = (files, dir, slug) => files[`../data/ko/topik/${dir}/${slug}.json`];
+// Uzbek text for lessons and tests, loaded only on Uzbek pages and only for the file opened.
+const uzLessons = import.meta.glob('../data/ko/topik/uz/lessons/*.json', { import: 'default' });
+const uzTests = import.meta.glob('../data/ko/topik/uz/tests/*.json', { import: 'default' });
+const translation = async (files, dir, slug) => {
+  const load = locale() === 'uz' && files[`../data/ko/topik/uz/${dir}/${slug}.json`];
+  return load ? load() : null;
+};
 
 export const SKILLS = catalog.skills;
 export const LEVEL_NAME = { I: 'TOPIK I', II: 'TOPIK II' };
@@ -24,12 +33,16 @@ export const lessonId = (slug) => `lesson:${slug}`;
 
 export async function loadLesson(slug) {
   const load = fileFor(lessonFiles, 'lessons', slug);
-  return load ? { ...(await load()), meta: lessonMeta(slug) } : null;
+  if (!load) return null;
+  const [lesson, uz] = await Promise.all([load(), translation(uzLessons, 'lessons', slug)]);
+  return { ...overlay(lesson, uz), meta: lessonMeta(slug) };
 }
 
 export async function loadTest(slug) {
   const load = fileFor(testFiles, 'tests', slug);
-  return load ? { ...(await load()), meta: testMeta(slug) } : null;
+  if (!load) return null;
+  const [test, uz] = await Promise.all([load(), translation(uzTests, 'tests', slug)]);
+  return { ...overlayTest(test, uz), meta: testMeta(slug) };
 }
 
 /** Find an item by id in a lesson or test, for the notebook. */

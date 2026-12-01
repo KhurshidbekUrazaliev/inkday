@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import data from '../data/ko/topik/resources.json';
+import { resources as data } from './content.js';
 import { TopikPage } from './Shell.jsx';
 
 const FILTERS = [

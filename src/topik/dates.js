@@ -1,4 +1,4 @@
-import exam from '../data/ko/topik/exam.json';
+import { exam } from './content.js';
 
 const DAY = 24 * 60 * 60 * 1000;
 const TEST_NAME = { PBT: 'Paper TOPIK', IBT: 'Computer TOPIK (IBT)', Speaking: 'TOPIK Speaking' };

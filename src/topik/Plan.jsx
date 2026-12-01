@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import exam from '../data/ko/topik/exam.json';
+import { exam } from './content.js';
 import { topikStore, useTopik } from '../hooks/useTopik.js';
 import { lessonsFor } from './data.js';
 import { daysUntil, formatDate, nextSittings, sittingName } from './dates.js';

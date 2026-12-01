@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 import './styles/base.css';
 import { installBundleRecovery } from './lib/recoverBundle.js';
+import { UZBEK_LIVE, localeInfo, preferredLocaleRedirect } from './i18n/index.js';
 import { Layout } from './App.jsx';
 import Home from './pages/Home.jsx';
 import Day from './pages/Day.jsx';
@@ -15,6 +16,11 @@ import Welcome from './pages/Welcome.jsx';
 import { Privacy, Terms } from './pages/Legal.jsx';
 import Install from './pages/Install.jsx';
 import NotFound from './pages/NotFound.jsx';
+
+// Opening the app at its start address goes to the interface language chosen before.
+const redirect = UZBEK_LIVE ? preferredLocaleRedirect(location.pathname) : null;
+if (redirect) location.replace(redirect + location.search + location.hash);
+document.documentElement.lang = localeInfo().id;
 
 installBundleRecovery();
 
@@ -75,13 +81,14 @@ const router = createBrowserRouter(
       ],
     },
   ],
-  { basename: import.meta.env.BASE_URL.replace(/\/$/, '') },
+  // Uzbek pages run the same routes under /uz, so every link inside them stays in Uzbek.
+  { basename: import.meta.env.BASE_URL.replace(/\/$/, '') + localeInfo().prefix },
 );
 
 // PageHead takes ownership of the prerendered metadata on startup.
 document.head.querySelectorAll('title, meta[name="description"], [data-route-head]').forEach(el => el.remove());
 
-createRoot(document.getElementById('root')).render(
+if (!redirect) createRoot(document.getElementById('root')).render(
   <StrictMode>
     <RouterProvider router={router} />
   </StrictMode>,

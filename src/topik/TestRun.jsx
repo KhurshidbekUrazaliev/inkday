@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import exam from '../data/ko/topik/exam.json';
+import { exam } from './content.js';
 import { ArrowLeft, ArrowRight, Close } from '../components/Icons.jsx';
 import { topikStore } from '../hooks/useTopik.js';
 import { clock, isCorrect, isSelfScored, nextLevelGap, scoreTest } from '../lib/topik.js';

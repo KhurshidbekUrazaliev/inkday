@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import exam from '../data/ko/topik/exam.json';
+import { exam } from './content.js';
 import { ArrowRight } from '../components/Icons.jsx';
 import { dueEntries, useTopik } from '../hooks/useTopik.js';
 import { LESSONS, LEVEL_NAME, SKILLS, TESTS, lessonId, lessonsFor } from './data.js';

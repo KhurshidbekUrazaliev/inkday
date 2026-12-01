@@ -958,3 +958,21 @@ html {
     bottom: calc(76px + env(safe-area-inset-bottom, 0px)); /* above the tab bar */
   }
 }
+
+/* ---------- Interface language (src/components/LocaleSwitch.jsx) ---------- */
+.locale-link {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+.locale-switch {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+  padding: 0;
+  list-style: none;
+}
+.locale-switch [aria-current] {
+  font-weight: 600;
+}

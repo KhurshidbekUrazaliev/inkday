@@ -1,5 +1,5 @@
 import { useId, useMemo, useState } from 'react';
-import exam from '../data/ko/topik/exam.json';
+import { exam } from './content.js';
 import { checkWriting, countChars, wongoji } from '../lib/topik.js';
 
 /** Text laid out on manuscript paper, with the length markers TOPIK asks for. */
