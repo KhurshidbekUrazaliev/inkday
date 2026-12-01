@@ -1,6 +1,6 @@
 # Inkday
 
-> A free website for learning Korean and Arabic vocabulary in daily sets of 10 words: 500 Korean words and 500 Arabic (Modern Standard) words, 50 days each. Every word has the native script, a romanization, an English meaning and a recorded pronunciation. Learners sign in with a name on their own device, practice with flashcards, multiple choice (both directions), typing, listening and a match game, and missed words come back through spaced review (Leitner boxes: 1, 3, 7 and 16 days). No account or server; progress stays in the browser. The Arabic word selection comes from Collins Arabic: 3000 Words and Phrases.
+> A free website for learning Korean and Arabic vocabulary in daily sets of 10 words: 500 Korean words and 500 Arabic (Modern Standard) words, 50 days each. Every word has the native script, a romanization, an English meaning, an Uzbek meaning and a recorded pronunciation. Learners sign in with a name on their own device, practice with flashcards, multiple choice (both directions), typing, listening and a match game, and missed words come back through spaced review (Leitner boxes: 1, 3, 7 and 16 days). No account or server; progress stays in the browser. The interface is in English and Uzbek. The Arabic word selection comes from Collins Arabic: 3000 Words and Phrases.
 
 ## Korean (50 days, 500 words)
 - [Korean course index](https://khurshidbekurazaliev.github.io/inkday/course)
@@ -157,6 +157,14 @@ Lessons for every TOPIK I and TOPIK II listening, reading and writing question t
 - [Q53: describe a chart: TOPIK II writing Q53](https://khurshidbekurazaliev.github.io/inkday/topik/lesson/topik2-writing-53)
 - [Q54: argumentative essay: TOPIK II writing Q54](https://khurshidbekurazaliev.github.io/inkday/topik/lesson/topik2-writing-54)
 - [원고지 rules: TOPIK II writing Q53–54](https://khurshidbekurazaliev.github.io/inkday/topik/lesson/topik2-writing-wongoji)
+
+## Uzbek interface (Oʻzbekcha)
+Every page above is also available with an Uzbek (Latin script) interface under https://khurshidbekurazaliev.github.io/inkday/uz: the same address with /uz after /inkday. Word meanings, day titles, the TOPIK guide and the TOPIK lesson pages are shown in Uzbek; TOPIK lesson text that has not been translated yet appears in English.
+- [Inkday in Uzbek](https://khurshidbekurazaliev.github.io/inkday/uz)
+- [Korean course in Uzbek](https://khurshidbekurazaliev.github.io/inkday/uz/course)
+- [Arabic course in Uzbek](https://khurshidbekurazaliev.github.io/inkday/uz/ar/course)
+- [TOPIK preparation in Uzbek](https://khurshidbekurazaliev.github.io/inkday/uz/topik)
+- [TOPIK exam guide in Uzbek](https://khurshidbekurazaliev.github.io/inkday/uz/topik/guide)
 
 ## Other pages
 - [Privacy](https://khurshidbekurazaliev.github.io/inkday/privacy)
