@@ -14,6 +14,7 @@ Run:
 """
 
 import argparse
+import difflib
 import glob
 import importlib.util
 import json
@@ -103,8 +104,8 @@ def main():
             ok, heard = listener.hears(path, ''.join(l['text'] for l in script))
             want = norm(''.join(l['text'] for l in script))
             got = norm(heard)
-            # Whisper writes numbers as digits; compare loosely and report only real differences.
-            same = sum(a == b for a, b in zip(want, got)) / max(len(want), 1)
+            # Whisper writes numbers as digits (오백 → 500), so compare as sequences, not position by position.
+            same = difflib.SequenceMatcher(None, want, got).ratio()
             if same < 0.8:
                 off += 1
                 print(f'  {rid}: {round(same * 100)}% match\n    want {want}\n    heard {got}')
