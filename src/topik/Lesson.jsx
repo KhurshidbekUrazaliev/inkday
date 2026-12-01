@@ -3,33 +3,33 @@ import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from '../components/Icons.jsx';
 import { topikStore, useTopik } from '../hooks/useTopik.js';
 import NotFound from '../pages/NotFound.jsx';
-import { LEVEL_NAME, lessonId, lessonMeta, lessonsFor, loadLesson, nextLesson } from './data.js';
+import { LEVEL_NAME, lessonId, lessonMeta, lessonsFor, loadLesson, nextLesson, skillName } from './data.js';
+import { t } from '../i18n/index.js';
 import { ItemView } from './Item.jsx';
 import { PracticeRun, PracticeSummary } from './PracticeRun.jsx';
 import { OriginalNote, TopikPage } from './Shell.jsx';
 
-const SKILL_NAME = { listening: 'Listening', reading: 'Reading', writing: 'Writing' };
 
 function Teach({ teach }) {
   return (
     <div className="teach">
       <section className="teach__block" aria-labelledby="t-tests">
-        <h2 className="h3" id="t-tests">What it tests</h2>
+        <h2 className="h3" id="t-tests">{t('What it tests')}</h2>
         <p>{teach.tests}</p>
       </section>
       <section className="teach__block" aria-labelledby="t-method">
-        <h2 className="h3" id="t-method">How to answer</h2>
+        <h2 className="h3" id="t-method">{t('How to answer')}</h2>
         <ol className="method__steps">{teach.method.map((m) => <li key={m}>{m}</li>)}</ol>
       </section>
       {teach.traps?.length > 0 && (
         <section className="teach__block teach__traps" aria-labelledby="t-traps">
-          <h2 className="h3" id="t-traps">Traps in the wrong options</h2>
-          <ul>{teach.traps.map((t) => <li key={t}>{t}</li>)}</ul>
+          <h2 className="h3" id="t-traps">{t('Traps in the wrong options')}</h2>
+          <ul>{teach.traps.map((trap) => <li key={trap}>{trap}</li>)}</ul>
         </section>
       )}
       {teach.phrases?.length > 0 && (
         <section className="teach__block" aria-labelledby="t-phrases">
-          <h2 className="h3" id="t-phrases">Words and phrases to know</h2>
+          <h2 className="h3" id="t-phrases">{t('Words and phrases to know')}</h2>
           <dl className="phrases">
             {teach.phrases.map((p) => <div key={p.ko}><dt lang="ko">{p.ko}</dt><dd>{p.en}</dd></div>)}
           </dl>
@@ -42,8 +42,8 @@ function Teach({ teach }) {
 function Example({ example }) {
   return (
     <section className="example card" aria-labelledby="t-example">
-      <p className="eyebrow">Worked example</p>
-      <h2 className="h3" id="t-example">Watch the method on one question</h2>
+      <p className="eyebrow">{t('Worked example')}</p>
+      <h2 className="h3" id="t-example">{t('Watch the method on one question')}</h2>
       <ItemView item={example.item} mode="example" answer={example.item.answer} writing={example.item.model ? { text: example.item.model, blanks: example.item.model, checked: true } : undefined} />
       <ol className="walk">
         {example.walkthrough.map((w, i) => <li key={i}>{w}</li>)}
@@ -89,22 +89,22 @@ export default function Lesson() {
 
   return (
     <TopikPage
-      eyebrow={`${LEVEL_NAME[meta.level]} · ${SKILL_NAME[meta.skill]} · ${meta.types}`}
+      eyebrow={`${LEVEL_NAME[meta.level]} · ${skillName(meta.skill)} · ${meta.types}`}
       title={meta.title}
       titleKo={meta.titleKo}
       lede={meta.summary}
       aside={
         <div className="lesson-aside card">
-          <span className="muted">{lesson ? `${lesson.items.length} practice questions` : 'Loading…'} · about {meta.minutes} min</span>
-          {record && <span>Your best: <b className="num">{record.best}/{record.total}</b></span>}
+          <span className="muted">{lesson ? t('{n} practice questions', { n: lesson.items.length }) : t('Loading…')} · {t('about {n} min', { n: meta.minutes })}</span>
+          {record && <span>{t('Your best:')} <b className="num">{record.best}/{record.total}</b></span>}
           <button type="button" className="btn btn--accent" onClick={start} disabled={!lesson}>
-            {record ? 'Practise again' : 'Start practice'} <ArrowRight />
+            {record ? t('Practise again') : t('Start practice')} <ArrowRight />
           </button>
         </div>
       }
     >
       {!lesson ? (
-        <p className="muted" role="status">Loading the lesson…</p>
+        <p className="muted" role="status">{t('Loading the lesson…')}</p>
       ) : (
         <>
           <Teach teach={lesson.teach} />
@@ -112,23 +112,23 @@ export default function Lesson() {
 
           <section className="tsection practice-area" ref={practiceRef} aria-labelledby="practice-title">
             <div className="section-head">
-              <h2 className="h2" id="practice-title">Practice</h2>
-              <span className="muted">{lesson.items.length} questions, instant feedback</span>
+              <h2 className="h2" id="practice-title">{t('Practice')}</h2>
+              <span className="muted">{t('{n} questions, instant feedback', { n: lesson.items.length })}</span>
             </div>
             {run === 0 && (
               <div className="card practice-start">
-                <p>Answer each question, read the explanation, then move on. Missed questions go to your notebook.</p>
-                <button type="button" className="btn btn--lg btn--accent" onClick={start}>Start practice <ArrowRight /></button>
+                <p>{t('Answer each question, read the explanation, then move on. Missed questions go to your notebook.')}</p>
+                <button type="button" className="btn btn--lg btn--accent" onClick={start}>{t('Start practice')} <ArrowRight /></button>
               </div>
             )}
             {run > 0 && !result && <PracticeRun key={run} items={lesson.items} onFinish={finish} />}
             {result && (
               <PracticeSummary result={result} items={lesson.items}>
-                <button type="button" className="btn" onClick={start}>Practise again</button>
+                <button type="button" className="btn" onClick={start}>{t('Practise again')}</button>
                 {next ? (
-                  <Link className="btn btn--accent" to={`/topik/lesson/${next.slug}`}>Next lesson: {next.title} <ArrowRight /></Link>
+                  <Link className="btn btn--accent" to={`/topik/lesson/${next.slug}`}>{t('Next lesson: {title}', { title: next.title })} <ArrowRight /></Link>
                 ) : (
-                  <Link className="btn btn--accent" to="/topik/tests">Take a mock test <ArrowRight /></Link>
+                  <Link className="btn btn--accent" to="/topik/tests">{t('Take a mock test')} <ArrowRight /></Link>
                 )}
               </PracticeSummary>
             )}
@@ -136,9 +136,9 @@ export default function Lesson() {
         </>
       )}
 
-      <nav className="lesson-nav" aria-label="Lessons in this track">
+      <nav className="lesson-nav" aria-label={t('Lessons in this track')}>
         {prev ? <Link to={`/topik/lesson/${prev.slug}`} className="link"><ArrowLeft /> {prev.title}</Link> : <span />}
-        <Link to={`/topik/${meta.skill}`} className="link">All {SKILL_NAME[meta.skill].toLowerCase()} lessons</Link>
+        <Link to={`/topik/${meta.skill}`} className="link">{t('All {skill} lessons', { skill: skillName(meta.skill).toLocaleLowerCase() })}</Link>
         {next ? <Link to={`/topik/lesson/${next.slug}`} className="link">{next.title} <ArrowRight /></Link> : <span />}
       </nav>
       <OriginalNote />

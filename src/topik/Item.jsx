@@ -4,9 +4,10 @@ import { Chart } from './Chart.jsx';
 import { Clip } from './Clip.jsx';
 import { imageUrl } from './data.js';
 import { WritingTask } from './Writing.jsx';
+import { t } from '../i18n/index.js';
 
 export const MARKS = ['①', '②', '③', '④'];
-const SPEAKER = { 남: 'Man', 여: 'Woman', 안내: 'Announcer' };
+const SPEAKER = { 남: () => t('Man'), 여: () => t('Woman'), 안내: () => t('Announcer') };
 
 /** A notice, ticket, message or ad, laid out like the printed ones in the test. */
 function Notice({ notice }) {
@@ -49,7 +50,7 @@ export function Script({ script }) {
     <ol className="script" lang="ko">
       {script.map((line, i) => (
         <li key={i}>
-          <span className="script__who" aria-label={SPEAKER[line.who] ?? line.who}>{line.who}</span>
+          <span className="script__who" aria-label={SPEAKER[line.who]?.() ?? line.who}>{line.who}</span>
           <span>{line.text}</span>
         </li>
       ))}
@@ -94,7 +95,7 @@ function Options({ item, answer, onAnswer, revealed, disabled }) {
               onClick={() => onAnswer(i)}
             >
               <span className="choice__mark" aria-hidden="true">{MARKS[i]}</span>
-              <span className="visually-hidden">Option {i + 1}: </span>
+              <span className="visually-hidden">{t('Option {n}:', { n: i + 1 })} </span>
               {item.type === 'picture' ? (
                 <img src={imageUrl(opt.img)} alt={opt.alt} width="320" height="240" loading="lazy" className="choice__img" />
               ) : item.type === 'chart-choice' ? (
@@ -102,8 +103,8 @@ function Options({ item, answer, onAnswer, revealed, disabled }) {
               ) : (
                 <span className="choice__text" lang="ko"><Rich text={opt} /></span>
               )}
-              {state === 'right' && <Check className="choice__icon" role="img" aria-hidden={false} aria-label="Correct answer" />}
-              {state === 'wrong' && <Close className="choice__icon" role="img" aria-hidden={false} aria-label="Your answer" />}
+              {state === 'right' && <Check className="choice__icon" role="img" aria-hidden={false} aria-label={t('Correct answer')} />}
+              {state === 'wrong' && <Close className="choice__icon" role="img" aria-hidden={false} aria-label={t('Your answer')} />}
             </button>
           </li>
         );
@@ -118,7 +119,7 @@ export function Explain({ item, answer, example = false }) {
   return (
     <div className="explain" data-correct={example ? undefined : right}>
       <p className="explain__verdict">
-        {example ? `Answer ${MARKS[item.answer]}` : answer == null ? `Not answered. The answer is ${MARKS[item.answer]}.` : right ? 'Correct.' : `Not quite. The answer is ${MARKS[item.answer]}.`}
+        {example ? t('Answer {mark}', { mark: MARKS[item.answer] }) : answer == null ? t('Not answered. The answer is {mark}.', { mark: MARKS[item.answer] }) : right ? t('Correct.') : t('Not quite. The answer is {mark}.', { mark: MARKS[item.answer] })}
       </p>
       {item.explain && <p className="explain__text">{item.explain}</p>}
       {item.vocab?.length > 0 && (
@@ -130,7 +131,7 @@ export function Explain({ item, answer, example = false }) {
       )}
       {item.audio && (
         <details className="explain__script">
-          <summary>Read the script</summary>
+          <summary>{t('Read the script')}</summary>
           <Script script={item.audio.script} />
         </details>
       )}
@@ -157,12 +158,12 @@ export function ItemView({ item, number, mode = 'practice', answer, onAnswer, pl
         {number != null && <span className="item__num num" aria-hidden="true">{number}</span>}
         <div>
           <Heading className="item__prompt" id={`q-${item.id}`} lang="ko">
-            {number != null && <span className="visually-hidden">Question {number}. </span>}
+            {number != null && <span className="visually-hidden">{t('Question {n}.', { n: number })} </span>}
             {item.prompt}
           </Heading>
           {item.promptEn && <p className="item__prompt-en muted">{item.promptEn}</p>}
         </div>
-        {mode !== 'practice' && item.points && <span className="item__points muted">{item.points} pts</span>}
+        {mode !== 'practice' && item.points && <span className="item__points muted">{t('{n} pts', { n: item.points })}</span>}
       </header>
 
       {item.audio && (

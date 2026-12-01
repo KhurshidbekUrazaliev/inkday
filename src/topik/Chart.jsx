@@ -1,3 +1,4 @@
+import { t } from '../i18n/index.js';
 // Charts for TOPIK graph questions and Q53, drawn from data so they stay exact and readable
 // in both themes. Each chart also carries its numbers as a table for screen readers.
 const W = 480;
@@ -119,7 +120,7 @@ export function Chart({ spec, compact = false, label }) {
   return (
     <figure className={`chart${compact ? ' chart--compact' : ''}`}>
       {spec.title && !compact && <figcaption className="chart__title ko-ui" lang="ko">{spec.title}</figcaption>}
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label ?? `${spec.title ?? 'Chart'}: ${summary(spec)}`} lang="ko">
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label ?? `${spec.title ?? t('Chart')}: ${summary(spec)}`} lang="ko">
         <Draw spec={spec} compact={compact} />
       </svg>
       {legend && (

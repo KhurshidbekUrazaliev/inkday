@@ -24,12 +24,14 @@ function files(dir, out = []) {
 const literal = String.raw`'((?:[^'\\]|\\.)*)'`;
 const callT = new RegExp(String.raw`\bt[x]?\(\s*${literal}`, 'g');
 const callTn = new RegExp(String.raw`\btn\([^,]+,\s*${literal}\s*,\s*${literal}`, 'g');
+const callTc = new RegExp(String.raw`\btc\(\s*${literal}\s*,\s*${literal}`, 'g');
 const unescape = (s) => s.replace(/\\'/g, "'").replace(/\\\\/g, '\\');
 
 const keys = new Map();
 for (const file of files(SRC)) {
   const text = readFileSync(file, 'utf8');
   for (const m of text.matchAll(callT)) keys.set(unescape(m[1]), file);
+  for (const m of text.matchAll(callTc)) keys.set(`${unescape(m[1])}|${unescape(m[2])}`, file);
   for (const m of text.matchAll(callTn)) {
     keys.set(unescape(m[1]), file);
     keys.set(unescape(m[2]), file);
@@ -44,11 +46,12 @@ if (args.has('--unused')) for (const k of unused) console.log(`  unused   ${JSON
 
 // ---------- TOPIK content overlays ----------
 // Fields that hold codes, Korean or numbers, never English prose.
-const SKIP = new Set(['id', 'slug', 'type', 'skill', 'skillTag', 'kind', 'level', 'levels', 'img', 'url', 'who', 'style', 'clip',
+const SKIP = new Set(['id', 'slug', 'type', 'skill', 'skillTag', 'kind', 'level', 'img', 'url', 'who', 'style', 'clip',
   'group', 'checked', 'date', 'round', 'test', 'mode', 'ko', 'term', 'prompt', 'passage', 'notice', 'audio', 'options', 'answer',
-  'model', 'given', 'chart', 'title_ko', 'titleKo', 'native', 'sources', 'register', 'results', 'fee', 'minutes', 'points', 'max', 'min', 'questions',
-  'limits', 'no', 'plays', 'band', 'order', 'types', 'cost', 'official']);
-const ENGLISH = /[A-Za-z]{2,}\s+[A-Za-z]{2,}/; // prose: two words in Latin letters
+  'model', 'given', 'chart', 'title_ko', 'titleKo', 'native', 'sources', 'fee', 'minutes', 'points', 'max', 'min', 'questions',
+  'limits', 'no', 'plays', 'band', 'order', 'types', 'official', 'name']);
+// Prose: two words in Latin letters, or one ordinary English word ("Beginners", "Free").
+const ENGLISH = /[A-Za-z]{2,}\s+[A-Za-z]{2,}|^[A-Z]?[a-z]{3,}$/;
 
 /** Paths of English prose in a source file, with the overlay key path used for each. */
 function prose(value, path = [], out = []) {
@@ -60,7 +63,11 @@ function prose(value, path = [], out = []) {
       prose(item, [...path, key ?? i], out);
     });
   } else if (value && typeof value === 'object') {
-    for (const [k, v] of Object.entries(value)) if (!SKIP.has(k)) prose(v, [...path, k], out);
+    for (const [k, v] of Object.entries(value)) {
+      // A resource's `skills` lists skill ids; a catalog's `skills` holds records with prose.
+      const ids = k === 'skills' && Array.isArray(v) && v.every((s) => typeof s === 'string');
+      if (!SKIP.has(k) && !ids) prose(v, [...path, k], out);
+    }
   }
   return out;
 }

@@ -1,6 +1,6 @@
 // TOPIK content: the small catalog is bundled with the TOPIK pages; each lesson and test
 // file loads only when it is opened, so the section stays light.
-import { locale } from '../i18n/index.js';
+import { locale, tc } from '../i18n/index.js';
 import { overlay, overlayTest } from '../i18n/overlay.js';
 import { catalog } from './content.js';
 
@@ -16,6 +16,8 @@ const translation = async (files, dir, slug) => {
 };
 
 export const SKILLS = catalog.skills;
+/** A TOPIK skill's name in the interface language. */
+export const skillName = (id) => ({ listening: tc('skill', 'Listening'), reading: tc('skill', 'Reading'), writing: tc('skill', 'Writing') })[id];
 export const LEVEL_NAME = { I: 'TOPIK I', II: 'TOPIK II' };
 
 /** Lessons that have content, in track order. Catalog entries without a file are not listed. */

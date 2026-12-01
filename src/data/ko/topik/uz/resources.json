@@ -1,1 +1,314 @@
-{}
+{
+  "note": "2026-yil 30-noyabrda tekshirilgan. Tashqi xizmatlarning narxi va mavjudligi oʻzgarishi mumkin.",
+  "groups": {
+    "official": {
+      "title": "Rasmiy TOPIK materiallari",
+      "intro": "Shu yerdan boshlang. Eʼlon qilingan haqiqiy savollar, rasmiy namunalar va baholash qoidalarining yagona manbalari shular."
+    },
+    "learn": {
+      "title": "Bepul rasmiy koreys tili kurslari va lugʻatlar",
+      "intro": "Imtihon ostidagi koreys tili asosini quring: Koreya davlat institutlarining darsliklari, darajalangan lugʻat va oʻquv lugʻatlari."
+    },
+    "practice": {
+      "title": "Qoʻshimcha mashqlar va sinov testlari",
+      "intro": "Koʻproq savollar, vaqtli sinov testlari va izohlar. Bularning barchasi norasmiy: koʻp mashq qilish uchun foydali, lekin haqiqiy imtihonlar emas."
+    },
+    "writing": {
+      "title": "Yozishda yordam va tuzatish",
+      "intro": "Oʻrta darajadagi oʻrganuvchilar eng koʻp ballni yozishda yoʻqotadi, oʻz inshoingizni esa ishonchli baholay olmaysiz."
+    },
+    "listening": {
+      "title": "Tinglash va oʻqish uchun materiallar",
+      "intro": "Sinov testlari orasida har kuni oʻz darajangizga mos material."
+    },
+    "courses": {
+      "title": "Kurslar va kitoblar",
+      "intro": "Pullik darslar va imtihon topshiruvchilar eng koʻp tavsiya qiladigan kitoblar."
+    },
+    "register": {
+      "title": "Koreyadan tashqarida roʻyxatdan oʻtish",
+      "intro": "Xorijdagi sanalar, toʻlovlar va qoidalar mahalliy belgilanadi. Mamlakatingizdagi rasmiy tashkilotni tekshiring."
+    }
+  },
+  "searchTerms": [
+    {
+      "en": "eʼlon qilingan oʻtgan yillar savollari"
+    },
+    {
+      "en": "tinglash matni"
+    },
+    {
+      "en": "javoblar kaliti"
+    },
+    {
+      "en": "namunaviy yozma javob"
+    },
+    {
+      "en": "yozishni baholash mezonlari"
+    },
+    {
+      "en": "원고지 (katakli qogʻoz)"
+    },
+    {
+      "en": "sinov imtihoni"
+    },
+    {
+      "en": "kompyuterdagi imtihonni sinab koʻrish"
+    },
+    {
+      "en": "xatolar daftari"
+    },
+    {
+      "en": "xorijdagi imtihon tashkilotchisi"
+    }
+  ],
+  "items": {
+    "topik-past": {
+      "name": "TOPIK oʻtgan yillar savollari",
+      "cost": "Bepul",
+      "bestFor": "Audio va javoblar kaliti bilan eʼlon qilingan haqiqiy imtihonlar",
+      "note": "Haqiqiy oʻtgan yillar imtihonlarining yagona manbasi. Eng yangilarini imtihon kuni yaqinlashganda toʻliq sinov uchun saqlab qoʻying."
+    },
+    "topik-main": {
+      "name": "TOPIK rasmiy sayti",
+      "cost": "Bepul",
+      "bestFor": "Roʻyxatdan oʻtish, jadval, natijalar va eʼlonlar",
+      "note": "Koreyadagi sanalar, toʻlovlar va natijalar boʻyicha asosiy rasmiy manba."
+    },
+    "ibt-listening": {
+      "name": "IBT qoʻllanmasi: TOPIK I tinglab tushunish",
+      "cost": "Bepul",
+      "bestFor": "Kompyuterdagi imtihon interfeysi va quloqchin bilan ishlash tartibi",
+      "note": "Kompyuterdagi imtihondan oldin sinab koʻring: u haqiqiy ekranni aynan takrorlaydi."
+    },
+    "ibt-reading": {
+      "name": "IBT qoʻllanmasi: TOPIK II oʻqib tushunish",
+      "cost": "Bepul",
+      "bestFor": "Sudrab tashlanadigan va ekranda oʻqiladigan savol turlari",
+      "note": "Kompyuterdagi imtihonda ishlash usuli qogʻozdagidan farq qiladi."
+    },
+    "ibt-writing": {
+      "name": "IBT qoʻllanmasi: TOPIK II yozish",
+      "cost": "Bepul",
+      "bestFor": "Haqiqiy yozish interfeysida koreyscha terish",
+      "note": "Kompyuterda topshirsangiz, koreyscha terishni shu yerda mashq qiling."
+    },
+    "writing-guide": {
+      "name": "TOPIK II rasmiy yozish qoʻllanmasi (PDF)",
+      "cost": "Bepul",
+      "bestFor": "51–54-savollar uchun baholash mantigʻi, qabul qilinadigan javoblar va mezonlar",
+      "note": "Faqat javoblarni emas, nima ball keltirishi va nima ball yoʻqotishini ham tushuntiradi."
+    },
+    "wongoji-guide": {
+      "name": "Rasmiy 원고지 qoʻllanmasi (PDF)",
+      "cost": "Bepul",
+      "bestFor": "Qogʻozdagi imtihon uchun 원고지 kataklarida boʻshliq qoldirish",
+      "note": "Uni shu boʻlimdagi 원고지 vositasi bilan birga ishlating."
+    },
+    "niied": {
+      "name": "NIIED: TOPIK haqida umumiy maʼlumot",
+      "cost": "Bepul",
+      "bestFor": "Rasmiy format, baholash va qoʻllanish sohalari (ingliz tilida)",
+      "note": "TOPIKni oʻtkazadigan tashkilotning qisqa rasmiy maʼlumotnomasi."
+    },
+    "eps": {
+      "cost": "Bepul",
+      "levels": "Alohida imtihon",
+      "bestFor": "Ish ruxsatnomasi tizimi (EPS) uchun boshqa imtihon",
+      "note": "TOPIK I yoki II bilan bir xil imtihon emas."
+    },
+    "nuri": {
+      "name": "Nuri: King Sejong instituti",
+      "cost": "Asosan bepul",
+      "bestFor": "Darsliklar, audio, testlar va daraja testi bilan toʻliq bepul koreys tili dasturi",
+      "note": "TOPIK saytidan tashqaridagi eng yaxshi bepul tizimli kurs. Baʼzi imkoniyatlar uchun tizimga kirish kerak."
+    },
+    "nuri-practice": {
+      "name": "Nuri: koreys tili mashqlari",
+      "cost": "Bepul",
+      "bestFor": "Har kunlik grammatika va lugʻat mashqlari",
+      "note": "Imtihon hiylalari uchun emas, har kuni koʻnikma oshirish uchun yaxshi."
+    },
+    "nuri-level": {
+      "name": "Nuri: koreys tili daraja testi",
+      "cost": "Bepul",
+      "bestFor": "Reja tuzishdan oldin darajani aniqlash",
+      "note": "King Sejong institutining onlayn diagnostikasi."
+    },
+    "iksi": {
+      "name": "Onlayn King Sejong instituti",
+      "cost": "Koʻp kurslar bepul",
+      "bestFor": "Tizimli onlayn koreys tili kurslari",
+      "note": "Mustaqil oʻqiladigan kurslar sertifikat bermaydi."
+    },
+    "krdict": {
+      "name": "NIKL koreyscha-inglizcha oʻquv lugʻati",
+      "cost": "Bepul",
+      "bestFor": "Oʻrganuvchilar uchun taʼriflar, talaffuz va misol gaplar",
+      "note": "Milliy koreys tili instituti tomonidan yaratilgan."
+    },
+    "nikl-vocab": {
+      "name": "NIKL darajalangan lugʻat qidiruvi",
+      "cost": "Bepul",
+      "bestFor": "Mavzular boʻyicha boshlangʻich, oʻrta va yuqori daraja soʻzlar roʻyxatlari",
+      "note": "Tasodifiy «TOPIK 6000 soʻz» PDF fayllaridan ancha mustahkam asos."
+    },
+    "practice-topik": {
+      "cost": "Bepul",
+      "bestFor": "Audio va oʻzini oʻzi baholash bilan vaqtli toʻliq sinov testlari",
+      "note": "Saytda yozilishicha, savollar original, haqiqiy TOPIK imtihonlari emas."
+    },
+    "topik-guide-papers": {
+      "name": "TOPIK GUIDE: oʻtgan yillar imtihonlari",
+      "cost": "Bepul + pullik kurslar",
+      "bestFor": "Izohlar bilan eʼlon qilingan imtihonlarni qulay yuklab olish",
+      "note": "Uzoq yillardan beri ishlab kelayotgan mustaqil sayt. Eʼlon qilingan imtihonlar boʻyicha asosiy manba baribir topik.go.kr."
+    },
+    "topik-prep": {
+      "cost": "Bepul",
+      "bestFor": "Taymerli sinov testlari, savol turlari boʻyicha mashqlar va gapirish topshiriqlari",
+      "note": "NIIEDga aloqasi yoʻq; uning ballari rasmiy emas."
+    },
+    "korean-path": {
+      "cost": "Bepul imkoniyatlar",
+      "bestFor": "Audio bilan darajalarga ajratilgan lugʻat va grammatika",
+      "note": "Har kuni soʻz yodlash uchun yaxshi."
+    },
+    "korean-path-mock": {
+      "name": "Korean Path: TOPIK II sinov testlari",
+      "cost": "Bepul kirish",
+      "bestFor": "Eʼlon qilingan materiallar bilan ekranda vaqtli mashq",
+      "note": "Muhim boʻlsa, manba imtihonni rasmiy arxiv bilan solishtiring."
+    },
+    "seongwoo": {
+      "name": "Seongwoo Korean: TOPIK mashqlari",
+      "cost": "Bepul",
+      "bestFor": "Darhol baholanadigan, bitta savol turiga qaratilgan mashq",
+      "note": "Zaif savol turini alohida ishlash uchun foydali."
+    },
+    "boochi": {
+      "name": "Boochi: TOPIK mashqlari",
+      "cost": "Bepul",
+      "bestFor": "Juda koʻp grammatika va lugʻat mashqlari",
+      "note": "TOPIK uslubidagi savollar, rasmiy savollar bazasi emas."
+    },
+    "migii": {
+      "cost": "Asosiy qismi bepul",
+      "bestFor": "Telefoningizda mashqlar va sinov testlari",
+      "note": "Mashq materiallari, rasmiy savollar bazasi emas."
+    },
+    "topikly": {
+      "cost": "Bepul qoʻllanmalar",
+      "bestFor": "Qaysi rasmiy imtihonlarni va qanday tartibda ishlash kerakligi",
+      "note": "Eʼlon qilingan 12 ta imtihonni ketma-ket ishlash boʻyicha qoʻllanma."
+    },
+    "korean-topik": {
+      "cost": "Bepul",
+      "bestFor": "Oʻtgan yillar imtihonlari, IBT sharhi va gapirish boʻyicha namunaviy test",
+      "note": "Norasmiy. Baʼzi uchinchi tomon saytlarida kompyuterdagi imtihonning eskirgan daraja chegaralari hali ham koʻrsatilgan."
+    },
+    "wongoji-rules": {
+      "name": "Wongoji.com qoidalari",
+      "cost": "Bepul",
+      "bestFor": "Misollar bilan 원고지 ning barcha qoidalari",
+      "note": "Uni rasmiy 원고지 qoʻllanmasi bilan birga oʻqing."
+    },
+    "koni-q53": {
+      "name": "Koni Korean: 53-savol boʻyicha qoʻllanma",
+      "cost": "Bepul",
+      "bestFor": "53-savol uchun diagramma tavsifidagi iboralar",
+      "note": "Iboralarni vaqtli mashq bilan birga ishlating."
+    },
+    "topikiq": {
+      "cost": "Tekshirilmagan",
+      "bestFor": "51–54-savollar boʻyicha format qoʻllanmalari va avtomatik izoh",
+      "note": "Avtomatik izoh grammatika va uslubda yordam beradi, lekin inson baholovchining oʻrnini bosmaydi."
+    },
+    "langcorrect": {
+      "cost": "Bepul",
+      "bestFor": "Ona tili koreys boʻlganlardan bepul tuzatishlar",
+      "note": "Evaziga siz ham boshqalarning yozganini tuzatasiz."
+    },
+    "tutors": {
+      "name": "Preply va italki repetitorlari",
+      "cost": "Har bir dars uchun toʻlov",
+      "bestFor": "Repetitor bilan insho tuzatish va gapirish mashqi",
+      "note": "Koʻp repetitorlar TOPIK II yozish boʻlimiga ixtisoslashgan. italki: https://www.italki.com"
+    },
+    "ttmik": {
+      "name": "Talk To Me In Korean (IYAGI ham)",
+      "cost": "Bepul + pullik",
+      "bestFor": "Matni bilan tabiiy suhbatlar va grammatika darslari",
+      "note": "Sinov testlari orasida har kuni tinglash uchun yaxshi."
+    },
+    "naver-news": {
+      "cost": "Bepul",
+      "bestFor": "TOPIK II ning 40–50-savollariga oʻxshash tahririyat maqolalari va izohli matnlar",
+      "note": "Har kuni 20–30 daqiqa haqiqiy matn oʻqing."
+    },
+    "naver-dict": {
+      "cost": "Bepul",
+      "bestFor": "Misol gaplar va koreyscha-koreyscha taʼriflar",
+      "note": "Uni NIKL oʻquv lugʻati bilan birga ishlating."
+    },
+    "ttmik-topik1": {
+      "name": "TTMIK: TOPIK I kursi",
+      "cost": "Pullik",
+      "bestFor": "Ingliz tilidagi izohlar bilan yoʻl-yoʻriqli TOPIK I mashqi",
+      "note": "Faqat imtihon savollari emas, ular atrofidagi taʼlim."
+    },
+    "ttmik-topik2-lw": {
+      "name": "TTMIK: TOPIK II tinglab tushunish va yozish",
+      "cost": "Pullik",
+      "bestFor": "Imtihon sharoitida savol turlari boʻyicha mashgʻulot",
+      "note": "Darslar va toʻliq oʻtgan yillar imtihonlari orasidagi koʻprik."
+    },
+    "ttmik-topik2-r": {
+      "name": "TTMIK: TOPIK II oʻqib tushunish",
+      "cost": "Pullik",
+      "bestFor": "Izohlar bilan 50 savollik vaqtli oʻqish mashqi",
+      "note": "Oʻqish strategiyasini ingliz tilida oʻrganish uchun foydali."
+    },
+    "yonsei": {
+      "name": "Yonsei universiteti koreys tili instituti",
+      "cost": "Pullik",
+      "bestFor": "TOPIKga tayyorlanish uchun mos, universitetdagi jadal koreys tili kursi",
+      "note": "Tizimli taʼlim, savollar bazasi emas."
+    },
+    "snu": {
+      "name": "Seul milliy universiteti LEI",
+      "cost": "Pullik",
+      "bestFor": "Oʻqituvchi izohlari bilan rasmiy kurslar",
+      "note": "Mashqdan koʻra koʻproq oʻqituvchi kerak boʻlganlar uchun."
+    },
+    "books": {
+      "name": "Imtihon topshiruvchilar tavsiya qiladigan kitoblar",
+      "cost": "Pullik",
+      "bestFor": "Korean Grammar in Use (Darakwon), TOPIK MASTER Final Actual Tests (Darakwon) va Complete Guide to the TOPIK kitoblari",
+      "note": "Havola Korean Grammar in Use: Intermediate kitobiga olib boradi. Oʻnta emas, bitta sinov testlari kitobi va bitta grammatika kitobini oling."
+    },
+    "us-embassy": {
+      "name": "AQShdagi Koreya elchixonasi",
+      "cost": "Bepul",
+      "bestFor": "AQShdagi imtihon eʼlonlari va ariza qoidalari",
+      "note": "Har bir mamlakat oʻz qoidalarini eʼlon qiladi."
+    },
+    "kec-dc": {
+      "name": "Vashingtondagi Koreya taʼlim markazi",
+      "cost": "Bepul",
+      "bestFor": "Oʻz hududidagi AQSh imtihonlariga roʻyxatdan oʻtish",
+      "note": "Mahalliy imtihon markazi haqida maʼlumot."
+    },
+    "kec-uk": {
+      "name": "Buyuk Britaniyadagi Koreya taʼlim markazi",
+      "cost": "Bepul",
+      "bestFor": "Buyuk Britaniyadagi sanalar, imtihon joylari, toʻlovlar va eʼlonlar",
+      "note": "Buyuk Britaniyadagi toʻlov va qoidalar Koreyanikidan farq qiladi."
+    },
+    "niied-main": {
+      "cost": "Bepul",
+      "bestFor": "Yillik rejalar va rasmiy eʼlonlar",
+      "note": "Yillik rejani topish uchun 한국어능력시험 시행계획 deb qidiring."
+    }
+  }
+}

@@ -1,6 +1,7 @@
 import { useId, useMemo, useState } from 'react';
 import { exam } from './content.js';
 import { checkWriting, countChars, wongoji } from '../lib/topik.js';
+import { t } from '../i18n/index.js';
 
 /** Text laid out on manuscript paper, with the length markers TOPIK asks for. */
 export function WongojiGrid({ text, columns = 20, marks = [] }) {
@@ -35,7 +36,7 @@ function Meter({ length, limits }) {
         <span className="meter__fill" style={{ width: `${Math.min(100, (length / max) * 100)}%` }} />
         <span className="meter__min" style={{ left: `${(min / max) * 100}%` }} />
       </div>
-      <span className="meter__text num">{length} / {min}–{max} characters</span>
+      <span className="meter__text num">{t('{n} / {min}–{max} characters', { n: length, min, max })}</span>
     </div>
   );
 }
@@ -51,12 +52,12 @@ function SelfScore({ item, value, onChange }) {
     };
     return (
       <fieldset className="selfscore">
-        <legend>Score your answer against the model ({rubric.points} points)</legend>
+        <legend>{t('Score your answer against the model ({n} points)', { n: rubric.points })}</legend>
         {rubric.parts.map((part, i) => (
           <label key={part.name} className="selfscore__row">
             <span>{part.name} <span className="muted">/ {part.points}</span></span>
             <select value={parts[i] ?? ''} onChange={(e) => set(i, e.target.value === '' ? null : Number(e.target.value))}>
-              <option value="">Choose</option>
+              <option value="">{t('Choose')}</option>
               {Array.from({ length: part.points + 1 }, (_, n) => <option key={n} value={n}>{n}</option>)}
             </select>
           </label>
@@ -73,11 +74,11 @@ function SelfScore({ item, value, onChange }) {
   };
   return (
     <fieldset className="selfscore">
-      <legend>Mark each blank against the model answer</legend>
+      <legend>{t('Mark each blank against the model answer')}</legend>
       {['㉠', '㉡'].map((g, i) => (
-        <div key={g} className="selfscore__row" role="radiogroup" aria-label={`Blank ${g}`}>
+        <div key={g} className="selfscore__row" role="radiogroup" aria-label={t('Blank {mark}', { mark: g })}>
           <span lang="ko">{g}</span>
-          {[[per, 'Same idea, good grammar'], [per / 2, 'Right idea, small errors'], [0, 'Missing or wrong']].map(([pts, label]) => (
+          {[[per, t('Same idea, good grammar')], [per / 2, t('Right idea, small errors')], [0, t('Missing or wrong')]].map(([pts, label]) => (
             <label key={label} className="selfscore__opt">
               <input type="radio" name={`${item.id}-${i}`} checked={marks[i] === pts} onChange={() => set(i, pts)} />
               {label} <span className="muted">({pts})</span>
@@ -125,7 +126,7 @@ export function WritingTask({ item, value = {}, onChange, mode }) {
         ))}
         {!exam && !checked && (
           <button type="button" className="btn" onClick={() => set({ checked: true })} disabled={!blanks.some((b) => b.trim())}>
-            Compare with the model answer
+            {t('Compare with the model answer')}
           </button>
         )}
         {checked && (
@@ -151,12 +152,12 @@ export function WritingTask({ item, value = {}, onChange, mode }) {
     <div className="writing">
       {item.outline && !exam && (
         <details className="writing__plan">
-          <summary>Plan before you write</summary>
+          <summary>{t('Plan before you write')}</summary>
           <ol>{item.outline.map((o, i) => <li key={i}>{o}</li>)}</ol>
         </details>
       )}
       <div className="field">
-        <label htmlFor={id}>Your answer <span className="muted">(in Korean, plain -다 style)</span></label>
+        <label htmlFor={id}>{t('Your answer')} <span className="muted">{t('(in Korean, plain -다 style)')}</span></label>
         <textarea
           id={id}
           lang="ko"
@@ -176,17 +177,17 @@ export function WritingTask({ item, value = {}, onChange, mode }) {
         </ul>
       )}
       <button type="button" className="link-btn" onClick={() => setPaper((p) => !p)} aria-expanded={paper}>
-        {paper ? 'Hide the 원고지 view' : 'Show it on 원고지'}
+        {paper ? t('Hide the 원고지 view') : t('Show it on 원고지')}
       </button>
       {paper && <WongojiGrid text={text} marks={item.limits} />}
       {!exam && !checked && (
         <button type="button" className="btn" onClick={() => set({ checked: true })} disabled={!text.trim()}>
-          Compare with the model answer
+          {t('Compare with the model answer')}
         </button>
       )}
       {checked && (
         <div className="explain">
-          <p className="explain__verdict">Model answer</p>
+          <p className="explain__verdict">{t('Model answer')}</p>
           <p className="model__essay" lang="ko">{item.model}</p>
           {item.explain && <p className="explain__text">{item.explain}</p>}
           {mode !== 'review' && <SelfScore item={item} value={value} onChange={onChange} />}

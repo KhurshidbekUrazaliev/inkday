@@ -52,6 +52,15 @@ export function tx(text, nodes) {
   });
 }
 
+/**
+ * For an English word with two meanings in the app: `tc('skill', 'Listening')` looks up
+ * "skill|Listening" first, so a TOPIK skill and a practice mode can read differently in Uzbek.
+ */
+export function tc(context, text, vars) {
+  const dict = DICTIONARIES[current];
+  return fill((current !== 'en' && (dict?.[`${context}|${text}`] || dict?.[text])) || text, vars);
+}
+
 /** Count-aware text: English picks `one` or `other`, then the result is translated. */
 export function tn(n, one, other, vars = {}) {
   return t(n === 1 ? one : other, { n, ...vars });

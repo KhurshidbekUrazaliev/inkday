@@ -1,17 +1,18 @@
 import { NavLink } from 'react-router-dom';
 import { dueEntries, useTopik } from '../hooks/useTopik.js';
 import '../styles/topik.css';
+import { t, tc, tx } from '../i18n/index.js';
 
 const LINKS = [
-  { to: '/topik', label: 'Overview', end: true },
-  { to: '/topik/listening', label: 'Listening' },
-  { to: '/topik/reading', label: 'Reading' },
-  { to: '/topik/writing', label: 'Writing' },
-  { to: '/topik/tests', label: 'Mock tests' },
-  { to: '/topik/notebook', label: 'Notebook', due: true },
-  { to: '/topik/plan', label: 'Study plan' },
-  { to: '/topik/guide', label: 'Exam guide' },
-  { to: '/topik/resources', label: 'Resources' },
+  { to: '/topik', label: () => t('Overview'), end: true },
+  { to: '/topik/listening', label: () => tc('skill', 'Listening') },
+  { to: '/topik/reading', label: () => tc('skill', 'Reading') },
+  { to: '/topik/writing', label: () => tc('skill', 'Writing') },
+  { to: '/topik/tests', label: () => t('Mock tests') },
+  { to: '/topik/notebook', label: () => t('Notebook'), due: true },
+  { to: '/topik/plan', label: () => t('Study plan') },
+  { to: '/topik/guide', label: () => t('Exam guide') },
+  { to: '/topik/resources', label: () => t('Resources') },
 ];
 
 /** The TOPIK section's own navigation, under the app bar. */
@@ -23,8 +24,8 @@ export function TopikNav() {
       <div className="wrap tnav__inner">
         {LINKS.map(({ to, label, end, due: showDue }) => (
           <NavLink key={to} to={to} end={end} className="tnav__link">
-            {label}
-            {showDue && due > 0 && <span className="count">{due}<span className="visually-hidden"> due</span></span>}
+            {label()}
+            {showDue && due > 0 && <span className="count">{due}<span className="visually-hidden"> {t('due')}</span></span>}
           </NavLink>
         ))}
       </div>
@@ -59,8 +60,7 @@ export function TopikPage({ eyebrow, title, titleKo, lede, children, aside, clas
 export function OriginalNote() {
   return (
     <p className="original-note">
-      Original practice in the TOPIK format, not official TOPIK questions. For real released papers, use the{' '}
-      <a href="https://www.topik.go.kr/TWSTDY/TWSTDY0090.do" target="_blank" rel="noopener noreferrer">official past-paper archive on topik.go.kr</a>.
+      {tx('Original practice in the TOPIK format, not official TOPIK questions. For real released papers, use the {archive}.', { archive: <a href="https://www.topik.go.kr/TWSTDY/TWSTDY0090.do" target="_blank" rel="noopener noreferrer">{t('official past-paper archive on topik.go.kr')}</a> })}
     </p>
   );
 }
@@ -68,9 +68,9 @@ export function OriginalNote() {
 /** Horizontal score scale with the official level bands. */
 export function LevelScale({ format, score }) {
   const { max, thresholds } = format;
-  const bands = thresholds.map((t, i) => ({ ...t, end: thresholds[i + 1]?.min ?? max }));
+  const bands = thresholds.map((band, i) => ({ ...band, end: thresholds[i + 1]?.min ?? max }));
   return (
-    <div className="scale" role="img" aria-label={`${format.name} levels: ${bands.map((b) => `Level ${b.level} from ${b.min}`).join(', ')}, out of ${max}${score != null ? `. Your score: ${score}` : ''}`}>
+    <div className="scale" role="img" aria-label={`${t('{exam} levels: {bands}, out of {max}', { exam: format.name, bands: bands.map((b) => t('Level {level} from {min}', b)).join(', '), max })}${score != null ? `. ${t('Your score: {n}', { n: score })}` : ''}`}>
       <div className="scale__track">
         <span className="scale__none" style={{ width: `${(bands[0].min / max) * 100}%` }} />
         {bands.map((b) => (

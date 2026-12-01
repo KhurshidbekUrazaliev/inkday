@@ -7,8 +7,9 @@ import { lessonMeta, loadItem, testMeta } from './data.js';
 import { MARKS } from './Item.jsx';
 import { PracticeRun, PracticeSummary } from './PracticeRun.jsx';
 import { TopikPage } from './Shell.jsx';
+import { t, tn } from '../i18n/index.js';
 
-const sourceName = (s) => (s.kind === 'test' ? testMeta(s.slug)?.title : lessonMeta(s.slug)?.title) ?? 'Practice';
+const sourceName = (s) => (s.kind === 'test' ? testMeta(s.slug)?.title : lessonMeta(s.slug)?.title) ?? t('Practice');
 
 /** Load the questions for notebook entries, one file per source. */
 function useItems(entries) {
@@ -27,7 +28,7 @@ function useItems(entries) {
 
 const when = (ts) => {
   const days = Math.ceil((ts - Date.now()) / 86400000);
-  return days <= 0 ? 'Due now' : days === 1 ? 'Tomorrow' : `In ${days} days`;
+  return days <= 0 ? t('Due now') : days === 1 ? t('Tomorrow') : t('In {n} days', { n: days });
 };
 
 export default function Notebook() {
@@ -50,19 +51,19 @@ export default function Notebook() {
 
   return (
     <TopikPage
-      eyebrow="TOPIK preparation"
-      title="Wrong-answer notebook"
+      eyebrow={t('TOPIK preparation')}
+      title={t('Wrong-answer notebook')}
       titleKo="오답 노트"
-      lede={`Every question you miss is saved here. It comes back after ${NOTEBOOK_STEPS[0]} days, then ${NOTEBOOK_STEPS[1]} days, then ${NOTEBOOK_STEPS[2]} days. Get it right three times in a row and it is cleared.`}
+      lede={t('Every question you miss is saved here. It comes back after {a} days, then {b} days, then {c} days. Get it right three times in a row and it is cleared.', { a: NOTEBOOK_STEPS[0], b: NOTEBOOK_STEPS[1], c: NOTEBOOK_STEPS[2] })}
     >
       {run && !result && (
-        <section className="tsection" aria-label="Re-test">
-          <PracticeRun items={run} onFinish={finish} finishLabel="Finish the re-test" />
+        <section className="tsection" aria-label={t('Re-test')}>
+          <PracticeRun items={run} onFinish={finish} finishLabel={t('Finish the re-test')} />
         </section>
       )}
       {result && (
         <PracticeSummary result={{ ...result, missed: result.missed }} items={run}>
-          <button type="button" className="btn" onClick={() => { setRun(null); setResult(null); }}>Back to the notebook</button>
+          <button type="button" className="btn" onClick={() => { setRun(null); setResult(null); }}>{t('Back to the notebook')}</button>
         </PracticeSummary>
       )}
 
@@ -70,44 +71,44 @@ export default function Notebook() {
         <>
           <section className="start card" aria-labelledby="due-title">
             <div>
-              <p className="eyebrow">{due.length ? 'Due now' : 'Nothing due'}</p>
+              <p className="eyebrow">{due.length ? t('Due now') : t('Nothing due')}</p>
               <h2 className="h2" id="due-title">
-                {due.length ? `${due.length} question${due.length > 1 ? 's' : ''} to re-test` : open.length ? 'All caught up for today.' : 'Your notebook is empty.'}
+                {due.length ? tn(due.length, '{n} question to re-test', '{n} questions to re-test') : open.length ? t('All caught up for today.') : t('Your notebook is empty.')}
               </h2>
               <p className="muted">
                 {open.length
-                  ? `${open.length} saved in total${cleared ? `, ${cleared} cleared so far` : ''}.`
-                  : 'Practise a lesson or take a mock test. Questions you miss will appear here.'}
+                  ? (cleared ? t('{n} saved in total, {cleared} cleared so far.', { n: open.length, cleared }) : t('{n} saved in total.', { n: open.length }))
+                  : t('Practise a lesson or take a mock test. Questions you miss will appear here.')}
               </p>
             </div>
             {due.length > 0 ? (
               <button type="button" className="btn btn--lg btn--accent" onClick={start} disabled={due.some(([id]) => !items[id])}>
-                Start the re-test <ArrowRight />
+                {t('Start the re-test')} <ArrowRight />
               </button>
             ) : (
-              <Link to="/topik/listening" className="btn btn--lg btn--accent">Practise a lesson <ArrowRight /></Link>
+              <Link to="/topik/listening" className="btn btn--lg btn--accent">{t('Practise a lesson')} <ArrowRight /></Link>
             )}
           </section>
 
           {open.length > 0 && (
             <section className="tsection" aria-labelledby="saved-title">
-              <h2 className="h2" id="saved-title">Saved questions</h2>
+              <h2 className="h2" id="saved-title">{t('Saved questions')}</h2>
               <ul className="notes" role="list">
                 {open.map(([id, e]) => {
                   const item = items[id];
                   return (
                     <li key={id} className="note card">
                       <div className="note__main">
-                        <span className="muted tsmall">{sourceName(e.source)} · missed {e.misses} {e.misses === 1 ? 'time' : 'times'}</span>
-                        <b lang="ko">{item?.prompt ?? 'Loading…'}</b>
+                        <span className="muted tsmall">{sourceName(e.source)} · {tn(e.misses, 'missed {n} time', 'missed {n} times')}</span>
+                        <b lang="ko">{item?.prompt ?? t('Loading…')}</b>
                         {item && typeof item.options?.[item.answer] === 'string' && (
-                          <span className="muted">Answer: {MARKS[item.answer]} <span lang="ko">{item.options[item.answer]}</span></span>
+                          <span className="muted">{t('Answer:')} {MARKS[item.answer]} <span lang="ko">{item.options[item.answer]}</span></span>
                         )}
                       </div>
                       <div className="note__side">
                         <span className="chip" data-due={e.dueAt <= Date.now()}>{when(e.dueAt)}</span>
-                        <span className="muted tsmall">Step {e.box + 1} of {NOTEBOOK_STEPS.length}</span>
-                        <button type="button" className="link-btn" onClick={() => topikStore.remove(id)}>Remove</button>
+                        <span className="muted tsmall">{t('Step {n} of {total}', { n: e.box + 1, total: NOTEBOOK_STEPS.length })}</span>
+                        <button type="button" className="link-btn" onClick={() => topikStore.remove(id)}>{t('Remove')}</button>
                       </div>
                     </li>
                   );

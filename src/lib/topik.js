@@ -1,3 +1,4 @@
+import { t, tn } from '../i18n/index.js';
 // TOPIK practice engine: level thresholds, scoring, the writing checker, 원고지 layout
 // and the wrong-answer notebook schedule. Pure functions; the UI and storage live elsewhere.
 // Thresholds are the official ones (NIIED, as of 2026-11-30; see src/data/ko/topik/exam.json).
@@ -130,8 +131,8 @@ export function checkWriting(text, task) {
   if (!value) return { length, sentences, warnings };
 
   const [min, max] = task.limits ?? [];
-  if (min && length < min) add('short', `${length} characters. The answer needs at least ${min}.`);
-  if (max && length > max) add('long', `${length} characters. Keep it to ${max} or fewer.`);
+  if (min && length < min) add('short', t('{n} characters. The answer needs at least {min}.', { n: length, min }));
+  if (max && length > max) add('long', t('{n} characters. Keep it to {max} or fewer.', { n: length, max }));
 
   const written = task.kind === 'q52' || task.kind === 'q53' || task.kind === 'q54';
   if (written) {
@@ -139,21 +140,21 @@ export function checkWriting(text, task) {
       const ending = sentence.replace(/[.!?]+$/, '');
       return isPoliteEnding(ending);
     });
-    if (polite.length) add('register', `${polite.length} sentence${polite.length > 1 ? 's end' : ' ends'} in -요 or -습니다. Use the plain written style (-다).`);
+    if (polite.length) add('register', tn(polite.length, '{n} sentence ends in -요 or -습니다. Use the plain written style (-다).', '{n} sentences end in -요 or -습니다. Use the plain written style (-다).'));
     const spoken = [...new Set(value.match(SPOKEN))];
-    if (spoken.length) add('spoken', `Spoken words in a written answer: ${spoken.join(', ')}.`);
+    if (spoken.length) add('spoken', t('Spoken words in a written answer: {words}.', { words: spoken.join(', ') }));
   }
-  if (task.kind === 'q53' && OPINION.test(value)) add('opinion', 'Q53 describes the data only. Leave out your own opinion.');
+  if (task.kind === 'q53' && OPINION.test(value)) add('opinion', t('Q53 describes the data only. Leave out your own opinion.'));
   if (task.kind === 'q54') {
     const paragraphs = value.split(/\n\s*\n|\n/).filter((p) => p.trim()).length;
-    if (paragraphs < 3) add('paragraphs', `${paragraphs} paragraph${paragraphs === 1 ? '' : 's'}. Use an introduction, a body and a conclusion.`);
+    if (paragraphs < 3) add('paragraphs', tn(paragraphs, '{n} paragraph. Use an introduction, a body and a conclusion.', '{n} paragraphs. Use an introduction, a body and a conclusion.'));
   }
   if (task.prompt) {
     const source = task.prompt.replace(/\s+/g, '');
     const plain = value.replace(/\s+/g, '');
     for (let i = 0; i + 20 <= plain.length; i++) {
       if (source.includes(plain.slice(i, i + 20))) {
-        add('copied', 'Part of the answer copies the question. Say it in your own words.');
+        add('copied', t('Part of the answer copies the question. Say it in your own words.'));
         break;
       }
     }

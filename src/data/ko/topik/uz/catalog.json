@@ -1,1 +1,200 @@
-{}
+{
+  "skills": {
+    "listening": {
+      "title": "Tinglab tushunish",
+      "intro": "Qisqa suhbatlar, eʼlonlar, TOPIK II da esa maʼruza va munozaralar. Har bir savol turida nimaga quloq solish kerakligini oʻrganing, keyin yozib olingan dialoglar bilan mashq qiling."
+    },
+    "reading": {
+      "title": "Oʻqib tushunish",
+      "intro": "TOPIK I dagi eʼlon va boʻsh joylardan TOPIK II dagi tahririyat maqolalari va gap joylashtirishgacha. Har bir dars vaqt cheklangan sharoitda bitta qarorni toʻgʻri qabul qilishga oʻrgatadi."
+    },
+    "writing": {
+      "title": "Yozish",
+      "intro": "Faqat TOPIK II da boʻladi va eng koʻp ball yoʻqotiladigan boʻlim. Yozma uslub, toʻrtta topshiriq va 원고지 qoidalarini oʻrganing, keyin oʻz javoblaringizni yozib tekshiring."
+    }
+  },
+  "lessons": {
+    "topik1-listening-answer": {
+      "title": "Savolga javob berish",
+      "summary": "Savolni eshiting va mos javobni tanlang: ha yoki yoʻq savollari, shuningdek 뭐, 어디, 언제 va 누구 bilan berilgan savollar."
+    },
+    "topik1-listening-next": {
+      "title": "Keyingi gapni tanlash",
+      "summary": "Kundalik qolip iboralar: minnatdorchilik, uzr, telefonda va eshik oldida salomlashish hamda koreyslar ularga qanday javob berishi."
+    },
+    "topik1-listening-place": {
+      "title": "Ular qayerda?",
+      "summary": "Odamlar nima soʻrayotganidan joyni aniqlang: bank, dorixona, kutubxona yoki chipta kassasi."
+    },
+    "topik1-listening-topic": {
+      "title": "Nima haqida gaplashyapti?",
+      "summary": "Qisqa suhbat mavzusini bir soʻz bilan ayting: ob-havo, sevimli mashgʻulot, oila, narx yoki reja."
+    },
+    "topik1-listening-picture": {
+      "title": "Rasmni tanlash",
+      "summary": "Qisqa dialogni toʻrtta manzaradan biriga moslang: kim qayerda va nima qilyapti."
+    },
+    "topik1-listening-match": {
+      "title": "Mazmuni bir xil",
+      "summary": "Dialogga mos keladigan fikrni tanlang. Notoʻgʻri variantlarni yuzaga keltiradigan almashtirishlarni oʻrganing: kim, qachon, hali yoki allaqachon."
+    },
+    "topik1-listening-thought": {
+      "title": "Soʻzlovchining asosiy fikri",
+      "summary": "Ayol aslida nima deb oʻylashini toping. Uning oxirgi gapiga va -는 게 좋겠어요, -아야 해요 kabi qoʻshimchalarga quloq soling."
+    },
+    "topik1-listening-long": {
+      "title": "Eʼlonlar va uzunroq suhbatlar",
+      "summary": "Bitta audioyozuvga ikkita savol: kim nima uchun gapiryapti, soʻzlovchilar nima haqida gaplashyapti, biror narsa nima sababdan yuz berdi va tafsilotlar."
+    },
+    "topik1-reading-topic": {
+      "title": "Bu nima haqida?",
+      "summary": "Ikki qisqa gap va bitta mavzu soʻzi. Qayta-qayta uchraydigan mavzu guruhlarini oʻrganing."
+    },
+    "topik1-reading-blank": {
+      "title": "Boʻsh joyni toʻldirish",
+      "summary": "Kontekstdagi kelishik qoʻshimchalari, feʼllar, ravishlar va bogʻlovchilar. Tanlashdan oldin butun gapni oʻqing."
+    },
+    "topik1-reading-notice": {
+      "title": "Eʼlonlar, chiptalar va reklamalar",
+      "summary": "Eʼlon, chipta yoki xabar haqida toʻgʻri boʻlmagan bitta fikrni toping. Raqamlar, kunlar va narxlarni birma-bir tekshiring."
+    },
+    "topik1-reading-match": {
+      "title": "Mazmuni bir xil",
+      "summary": "Uch-toʻrt gap va toʻrtta fikr. Toʻgʻri javobni yashiradigan maʼnodosh ifodalarni oʻrganing."
+    },
+    "topik1-reading-main": {
+      "title": "Asosiy fikr",
+      "summary": "Tafsilot emas, muallifning asosiy fikri. -고 싶다, -아야 하다 yoki -는 것이 좋다 qatnashgan gapni izlang."
+    },
+    "topik1-reading-order": {
+      "title": "Gaplarni tartiblash",
+      "summary": "Birinchi gapni toping, keyin bogʻlanishlarga ergashing: 그래서, 그런데, 그리고 va oldingi gapga ishora qiluvchi soʻzlar."
+    },
+    "topik1-reading-long": {
+      "title": "Uzunroq matnlar",
+      "summary": "Bitta matnga ikkita savol: boʻsh joy, mavzu, matn nima uchun yozilgani, mos keladigan fikr va chiqarish mumkin boʻlgan xulosa. Avval savollarni oʻqing."
+    },
+    "topik2-listening-picture": {
+      "title": "Rasmlar va grafiklar",
+      "summary": "Ikki manzara va bitta grafik. Grafikda mavzu, oʻzgarish yoʻnalishi va elementlar tartibiga quloq soling."
+    },
+    "topik2-listening-next": {
+      "title": "Keyingi gapni tanlash",
+      "summary": "Qisqa suhbat toʻxtaydi. Suhbatni toʻgʻri zamon va ohangda davom ettiradigan javobni tanlang."
+    },
+    "topik2-listening-action": {
+      "title": "Ayol keyin nima qiladi?",
+      "summary": "Javob odatda oxirgi ikki gapda boʻladi: qabul qilingan taklif, berilgan iltimos yoki oʻzgargan reja."
+    },
+    "topik2-listening-match": {
+      "title": "Mazmuni bir xil",
+      "summary": "Dialoglar, eʼlonlar va yangiliklar. Raqamlar, sabablar va kim nima qilganini kuzatib boring."
+    },
+    "topik2-listening-thought": {
+      "title": "Erkakning asosiy fikri",
+      "summary": "Fikr suhbat ichida yashiringan. Uning nima deb oʻylashini nimani tasvirlayotganidan ajrating."
+    },
+    "topik2-listening-paired": {
+      "title": "Intervyu, maʼruza va munozaralar",
+      "summary": "Bitta audioyozuvga ikkita savol: asosiy fikr, soʻzlovchining maqsadi, roli yoki munosabati, oldin nima haqida gap borgani va tafsilotlar. Audio boshlanishidan oldin ikkala savolni ham oʻqib chiqing."
+    },
+    "topik2-reading-grammar": {
+      "title": "Kontekstdagi grammatika",
+      "summary": "Mos qoʻshimchani va xuddi shu maʼnoni bildiradiganini tanlang. Maʼnodosh guruhlarni oʻrganing: -는 바람에, -는 탓에, -는 덕분에."
+    },
+    "topik2-reading-ads": {
+      "title": "Nima reklama qilinyapti?",
+      "summary": "Shiorlar, aksiyalar va qisqa eʼlonlar. Ikki-uch kalit soʻzdan mahsulot, joy, aksiya yoki eʼlon nima uchunligini aniqlang."
+    },
+    "topik2-reading-graph": {
+      "title": "Grafiklar va eʼlonlar",
+      "summary": "Toʻrtta fikrni eʼlon, grafik yoki qisqa yangilik bilan solishtiring. Xatolar koʻpincha oʻrinlar, foizlar va sanalarda boʻladi."
+    },
+    "topik2-reading-order": {
+      "title": "Gaplar tartibi",
+      "summary": "Variantlardan foydalaning: faqat ikkita gap boshlanishi mumkin. Keyin olmoshlar, 이, 그 va bogʻlovchilarga ergashing."
+    },
+    "topik2-reading-blank": {
+      "title": "Boʻsh joyni toʻldirish",
+      "summary": "Boʻsh joydan oldingi va keyingi gaplar javobni belgilaydi. Qarama-qarshilik, sabab va qayta ifodalashni izlang."
+    },
+    "topik2-reading-linking": {
+      "title": "Bogʻlovchi soʻzlar va mavzu",
+      "summary": "Bitta matn, ikkita savol: boʻsh joyga mos bogʻlovchi soʻz, keyin butun matn nima haqida ekani. Tanlashdan oldin gaplar qanday bogʻlanganini aniqlang."
+    },
+    "topik2-reading-idiom": {
+      "title": "Kontekstdagi iboralar",
+      "summary": "발이 넓다 va 눈코 뜰 새 없다 kabi tana aʼzolari bilan bogʻliq iboralar qisqa matnda, keyin shu matndan tafsilot."
+    },
+    "topik2-reading-story": {
+      "title": "Hikoyalar: his-tuygʻular va xulosalar",
+      "summary": "Shaxsiy esselar va hikoyalardan parchalar. Tagiga chizilgan gapda qahramon nimani his qilayotganini aniqlang, keyin tafsilotlarni va hikoyadan qanday xulosa chiqarish mumkinligini tekshiring."
+    },
+    "topik2-reading-headline": {
+      "title": "Gazeta sarlavhalari",
+      "summary": "Sarlavhalarda qoʻshimchalar tushib qoladi va iboralar ishlatiladi. Sarlavha soʻzlarini oʻrganing: 들썩, 주춤, 껑충, 발목 잡혀."
+    },
+    "topik2-reading-agree": {
+      "title": "Qaysi fikr mos keladi?",
+      "summary": "Fan, tarix va madaniyatga oid qisqa maʼlumot matnlari. Har bir variantni matndagi bitta gap bilan solishtiring."
+    },
+    "topik2-reading-main": {
+      "title": "Asosiy fikr",
+      "summary": "Tahririyat uslubidagi xatboshilar. Mavzu odatda misolda emas, 그러나 yoki 따라서 dan keyingi fikrda boʻladi."
+    },
+    "topik2-reading-insert": {
+      "title": "Gapni joylashtirish",
+      "summary": "Berilgan gapda ilgak bor: 이러한, 그 결과 yoki 또한. Shu ilgak ulanadigan boʻsh joyni toping."
+    },
+    "topik2-reading-long": {
+      "title": "Uzun matnlar: munosabat va maqsad",
+      "summary": "Badiiy parchalar va esselar. His-tuygʻuni, muallifning munosabati va maqsadini aniqlang, boʻsh joyni toʻldiring va mavzuni toping."
+    },
+    "topik2-writing-style": {
+      "title": "Yozma uslub",
+      "summary": "52–54-savollar -요 yoki -습니다 emas, oddiy -다 uslubida yoziladi. Gaplarni oʻzgartiring va ogʻzaki soʻzlarni yozma soʻzlar bilan almashtiring."
+    },
+    "topik2-writing-51": {
+      "title": "51-savol: amaliy matnlar",
+      "summary": "Eʼlon, elektron xat yoki postdagi ikki boʻsh joyni toʻldiring. Matn uslubiga moslang va boʻsh joy nima talab qilayotganiga javob bering."
+    },
+    "topik2-writing-52": {
+      "title": "52-savol: izohlovchi xatboshilar",
+      "summary": "-다 uslubidagi qisqa xatboshidagi ikki boʻsh joyni toʻldiring. Ishoralardan foydalaning: qarama-qarshilik, sabab, shart."
+    },
+    "topik2-writing-53": {
+      "title": "53-savol: diagrammani tasvirlash",
+      "summary": "Soʻrov natijalari va oʻzgarishlar haqida 200–300 belgi. Qayta ishlatsa boʻladigan tuzilish hamda oʻsish, kamayish va solishtirishni bildiradigan feʼllar."
+    },
+    "topik2-writing-54": {
+      "title": "54-savol: dalilli insho",
+      "summary": "Ijtimoiy mavzuda 600–700 belgi. Besh daqiqada reja tuzing, har bir kichik savolga javob bering va fikrni olib boradigan bogʻlovchilardan foydalaning."
+    },
+    "topik2-writing-wongoji": {
+      "title": "원고지 qoidalari",
+      "summary": "Qogʻozdagi imtihonning katakli qogʻozi qanday ishlaydi: chekinishlar, boʻshliqlar, raqamlar va tinish belgilari."
+    }
+  },
+  "tests": {
+    "diagnostic": {
+      "title": "Darajani tez aniqlash",
+      "summary": "Boshlangʻichdan oʻrta darajagacha 20 ta savol. Qaysi yoʻnalishdan boshlash kerakligini koʻrsatadi."
+    },
+    "topik1-mock-a": {
+      "title": "TOPIK I: A sinov testi",
+      "summary": "58 daqiqada 17 ta tinglab tushunish va 24 ta oʻqib tushunish savoli, TOPIK I ning 200 ballik shkalasiga moslangan."
+    },
+    "topik1-mock-b": {
+      "title": "TOPIK I: B sinov testi",
+      "summary": "Yangi savollar bilan ikkinchi qisqartirilgan TOPIK I. Uni A testidan bir-ikki hafta keyin topshiring."
+    },
+    "topik2-mock-a": {
+      "title": "TOPIK II: A sinov testi",
+      "summary": "21 ta tinglab tushunish, 4 ta yozish va 30 ta oʻqib tushunish savoli. Yozma javoblar baholash mezonlari va namunaviy javoblar asosida oʻzingiz tomonidan baholanadi."
+    },
+    "topik2-reading-sprint": {
+      "title": "TOPIK II: tezkor oʻqish mashqi",
+      "summary": "17 daqiqada 12 ta oʻqib tushunish savoli: haqiqiy oʻqish boʻlimi talab qiladigan surʼat."
+    }
+  }
+}
