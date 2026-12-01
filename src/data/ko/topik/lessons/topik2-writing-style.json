@@ -1,0 +1,60 @@
+{
+  "teach": {
+    "tests": "TOPIK II writing Q52–54 must be written in the plain written style that ends in -다, the style of newspapers and essays. Answers in -요 or -습니다 lose points even when the content is good, and spoken words such as 근데 or 되게 sound wrong in a written answer. Q51 is the exception: it completes a notice or message, so it follows that text's style.",
+    "method": [
+      "Verbs in the present take -ㄴ다 / -는다: 가요 → 간다, 먹어요 → 먹는다.",
+      "Adjectives and 이다 take only -다: 좋아요 → 좋다, 학생이에요 → 학생이다, 효과적이에요 → 효과적이다.",
+      "Past: -았다 / -었다 (올랐다, 많았다). Future and prediction: -(으)ㄹ 것이다.",
+      "Swap spoken words for written ones: 근데 → 그런데, 되게 · 진짜 → 매우, 하고 · 이랑 → 와 / 과, 저 → 나 (or leave it out)."
+    ],
+    "traps": [
+      "Dictionary forms are not the written style for verbs: 줄어들다 is wrong in a sentence; write 줄어든다.",
+      "Adjectives never take -는다: 효과적인다 and 좋는다 do not exist.",
+      "Mixing styles in one answer: keep every sentence in -다."
+    ],
+    "phrases": [
+      { "ko": "간다 · 먹는다", "en": "goes · eats (verbs, present)" }, { "ko": "좋다 · 많다", "en": "is good · is many (adjectives)" },
+      { "ko": "학생이다", "en": "is a student" }, { "ko": "늘었다", "en": "increased (past)" }, { "ko": "늘 것이다", "en": "will increase" },
+      { "ko": "해야 한다", "en": "must do" }, { "ko": "그런데 (not 근데)", "en": "but" }, { "ko": "매우 (not 되게)", "en": "very" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t2ws-ex", "type": "choice", "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
+        "passage": "요즘 혼자 사는 사람이 많아요.",
+        "options": ["요즘 혼자 사는 사람이 많다.", "요즘 혼자 사는 사람이 많습니다.", "요즘 혼자 사는 사람이 많네.", "요즘 혼자 사는 사람이 많지요."], "answer": 0,
+        "explain": "많다 is an adjective, so the written form is simply 많다."
+      },
+      "walkthrough": [
+        "많아요 comes from 많다, an adjective.",
+        "Adjectives in the written style end in -다 with nothing added: 많다.",
+        "② is formal speech, ③ and ④ are spoken endings. Answer ①."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t2ws-01", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
+      "passage": "운동을 하면 스트레스가 줄어들어요.", "options": ["운동을 하면 스트레스가 줄어들다.", "운동을 하면 스트레스가 줄어든다.", "운동을 하면 스트레스가 줄어듭니다.", "운동을 하면 스트레스가 줄어들거든."], "answer": 1,
+      "explain": "줄어들다 is a verb, so the present written form adds -ㄴ다: 줄어든다. The dictionary form is not a sentence ending." },
+    { "id": "tk-t2ws-02", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
+      "passage": "이 방법이 더 효과적이에요.", "options": ["이 방법이 더 효과적입니다.", "이 방법이 더 효과적인다.", "이 방법이 더 효과적이다.", "이 방법이 더 효과적이야."], "answer": 2,
+      "explain": "효과적이에요 is noun + 이다, so it becomes 효과적이다. -인다 does not exist." },
+    { "id": "tk-t2ws-03", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
+      "passage": "작년보다 가격이 많이 올랐어요.", "options": ["작년보다 가격이 많이 오른다.", "작년보다 가격이 많이 올랐습니다.", "작년보다 가격이 많이 올라.", "작년보다 가격이 많이 올랐다."], "answer": 3,
+      "explain": "Keep the past tense and end in -다: 올랐다." },
+    { "id": "tk-t2ws-04", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
+      "passage": "앞으로 이런 경향은 계속될 거예요.", "options": ["앞으로 이런 경향은 계속될 것이다.", "앞으로 이런 경향은 계속될 거다.", "앞으로 이런 경향은 계속될 겁니다.", "앞으로 이런 경향은 계속되겠어요."], "answer": 0,
+      "explain": "-ㄹ 거예요 becomes -ㄹ 것이다 in writing. 거다 is a spoken contraction." },
+    { "id": "tk-t2ws-05", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "쓰기 답안에 가장 알맞은 문장을 고르십시오.", "promptEn": "Which sentence is right for a written answer?",
+      "options": ["근데 이 방법에는 문제가 있다.", "그런데 이 방법에는 문제가 있다.", "근데 이 방법에는 문제가 있어요.", "그런데 이 방법에는 문제가 있거든."], "answer": 1,
+      "explain": "Only ② uses the written connector 그런데 and the -다 ending. 근데 is spoken." },
+    { "id": "tk-t2ws-06", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
+      "passage": "우리는 환경을 보호해야 해요.", "options": ["우리는 환경을 보호해야 하다.", "우리는 환경을 보호해야 됩니다.", "우리는 환경을 보호해야 한다.", "우리는 환경을 보호해야지."], "answer": 2,
+      "explain": "-아/어야 해요 becomes -아/어야 한다: 하다 is a verb, so 한다." },
+    { "id": "tk-t2ws-07", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "다음 문장을 쓰기 답안에 알맞은 문체로 바꾼 것을 고르십시오.", "promptEn": "Choose the sentence rewritten in the written -다 style.",
+      "passage": "저는 그 의견에 찬성해요.", "options": ["저는 그 의견에 찬성합니다.", "나는 그 의견에 찬성한다.", "저는 그 의견에 찬성하다.", "나는 그 의견에 찬성해."], "answer": 1,
+      "explain": "In the -다 style use 나 instead of the humble 저, and a verb takes -ㄴ다: 나는 ... 찬성한다." },
+    { "id": "tk-t2ws-08", "type": "choice", "skillTag": "topik2-writing-style", "points": 2, "prompt": "쓰기 답안에 가장 알맞은 문장을 고르십시오.", "promptEn": "Which sentence is right for a written answer?",
+      "options": ["스마트폰은 되게 편리하지만 문제도 있다.", "스마트폰은 진짜 편리하지만 문제도 있다.", "스마트폰은 너무너무 편리하지만 문제도 있다.", "스마트폰은 매우 편리하지만 문제도 있다."], "answer": 3,
+      "explain": "되게, 진짜 and 너무너무 are spoken intensifiers. Write 매우 or 아주." }
+  ]
+}
