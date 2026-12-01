@@ -2,76 +2,80 @@
 
 This file is how the two coding agents on this repo coordinate. Read all of it before you start, and again before each new task.
 
-- **Lead**: content, data, all UI, the course refactor, reviews and merges every pull request.
-- **Builder**: artwork, language review, engine functions, tests, CI, sharing images.
+- **Lead**: content, data, all UI, reviews and merges every pull request.
+- **Builder**: artwork, language review, verification, tests, CI, sharing images, performance.
 
-The owner tells each agent which role it has. Architecture, data format, design system and past decisions are in [docs/PROJECT.md](docs/PROJECT.md).
+The owner tells each agent which role it has. Architecture, data format, design system and past decisions are in [docs/PROJECT.md](docs/PROJECT.md). Finished phases are in [docs/history/](docs/history/).
 
 ## Rules
 
-1. Work only on tasks assigned to your role, in the files your role owns (section 5). If you need a change elsewhere, add a line under "Requests" and keep going.
-2. One branch per task, named `<area>/<task-id>-<short-name>`, for example `art/B1-arabic-covers`. Areas: `art`, `review`, `engine`, `build`, `test`, `ui`, `data`. **No agent or tool names** in branch names, commit messages, file contents, code comments or pull request text. Commits are authored as the owner, with no AI attribution lines.
+1. Work only on tasks assigned to your role, in the files your role owns (see "File ownership"). If you need a change elsewhere, add a line under "Requests" and keep going.
+2. One branch per task, named `<area>/<task-id>-<short-name>`, for example `review/B10-topik-bank`. Areas: `art`, `review`, `engine`, `build`, `test`, `ui`, `data`. **No agent or tool names** in branch names, commit messages, file contents, code comments or pull request text. Commits are authored as the owner (Khurshidbek Urazaliev, GitHub noreply address), with no AI attribution lines.
 3. Open a pull request into `main`. The Lead reviews and merges.
 4. When you start, finish or get blocked on a task, update its row in the task board and add one line to the status log. Never delete other lines.
-5. Never invent facts: no made-up testimonials, prices, user counts, names or claims. Write `TODO(owner): ...` and list it under "Open questions".
-6. No secrets in the repo.
+5. Never invent facts: no made-up testimonials, prices, user counts, names, exam rules or claims. Write `TODO(owner): ...` and list it under "Open questions".
+6. No secrets in the repo, in this file or in pull requests. If the owner gives you a key, keep it out of every committed file.
 7. `npm test`, `npm run build` and `npm run test:a11y` pass on every pull request.
 
-## Goal of this phase
+## Project context (keep this current)
 
-Add an **Arabic** course next to the Korean one, under the site name **Inkday** (named Essential Vocabulary until 2026-11-28):
+- **Site**: Inkday, https://khurshidbekurazaliev.github.io/inkday/ (GitHub Pages, repo `KhurshidbekUrazaliev/inkday`; it was `korean-vocab-app` until 2026-11-28 and the old address now returns 404).
+- **What it is**: ten words a day. Korean (50 days, 500 words, URLs without prefix) and Arabic (50 days, 500 words, under `/ar`). Device-only sign-in (name, language, daily goal), spaced review, Letters page, five practice modes (flashcards, choice, typing, listening, match), recorded audio for every word.
+- **Stack**: Vite 8, React 19, React Router 7 (`basename` `/inkday`), GSAP + Lenis for motion, Vitest + Testing Library, Playwright + axe for `test:a11y`. No server: everything is static, progress lives in `localStorage`.
+- **Build**: `npm run build` runs `vite build` and `scripts/postbuild.js`, which writes a static HTML page per public route (title, description, canonical, sharing tags, JSON-LD, plain-HTML content), `sitemap.xml`, `robots.txt`, `llms.txt`, `404.html` and the service worker `sw.js`.
+- **Installable app**: `public/manifest.json` plus the generated `sw.js` (offline for opened pages). Install banner and `/install` page.
+- **Brand**: name and logo mark in `src/data/brand.js`. `CHROME_PATH=/path/to/chromium node scripts/make-images.cjs` redraws favicons, app icons and every sharing card.
+- **Audio**: `scripts/make-audio.py` (Supertonic 3 voices, Whisper check). Word clips in `public/audio/<word id>.mp3`.
+- **Local checks**: `npm test`; `npm run build`; `CHROME_PATH=/path/to/chromium A11Y_STRICT=1 npm run test:a11y` (192 scans today, all clean).
+- **Deploy**: every push to `main` runs CI (tests, build, accessibility) and publishes `dist` to `gh-pages`.
+- **Design rules**: one seal-red accent on warm paper, no gradients, glass, glow, emoji or sparkle icons; real `<a href>` links; every text pair meets WCAG AA; honour `prefers-reduced-motion`; button labels say what happens; few em dashes in copy.
 
-- A sign-in page at the start: the learner enters a name, picks a language (Korean or Arabic) and a daily goal. The profile is saved on the device only; there is no server and no password (owner's decision, 2026-11-28).
-- After signing in, the learner can switch language from the app bar at any time.
-- **500 Arabic words in 50 days of 10**, selected from the owner's copy of *Collins Arabic: 3000 Words and Phrases*. Lists are in `src/data/ar/`.
-- Same design system as Korean, with its own illustrations.
-- New features borrowed from established language apps: a daily goal chosen at sign-in, a Letters page (Hangul and the Arabic alphabet), slow replay of audio, and a Match game.
+## Goal of this phase: TOPIK preparation (Korean course)
+
+A deep, interactive TOPIK section inside the Korean course: lessons by question type for **listening, reading and writing**, practice with instant feedback and explanations, timed **mock tests with scored results and an estimated level**, a **wrong-answer notebook** with spaced re-tests, a **study plan**, an **exam guide** and a **resource directory** that sends learners to the official and best outside materials.
+
+Sources (owner's research, 2026-11-30): the TOPIK deep-research guide (pasted in the owner's request), "TOPIK in 2026–2027: The Complete Practice-First Guide" and the 36-source catalog. Their facts are copied into `src/data/ko/topik/exam.json` and `src/data/ko/topik/resources.json`, each with the source URL.
+
+**The copyright rule (most important).** NIIED forbids reproducing TOPIK questions, and books and commercial sites own theirs. Every practice question, passage, script and model answer in this app is **original**, written in the format of an official question type. Never copy items, passages, audio or model answers from topik.go.kr, NIIED PDFs, books or prep sites. Link to them instead. The UI says so: "Original practice in the TOPIK format, not official TOPIK questions."
 
 ## Contract (both roles build against this)
 
-**Courses.** `ko` (Korean) keeps its current URLs. `ar` (Arabic) lives under `/ar`.
+**Routes** (Korean course only; nothing under `/ar`):
 
-| Route | Korean | Arabic |
+| Route | Page | Index |
 | --- | --- | --- |
-| Today (signed in) / landing | `/` | `/ar` |
-| Course index | `/course` | `/ar/course` |
-| Day | `/day/:n` | `/ar/day/:n` |
-| Practice (noindex) | `/day/:n/practice/:mode` | `/ar/day/:n/practice/:mode` |
-| Review | `/review` | `/ar/review` |
-| Progress (noindex) | `/progress` | `/ar/progress` |
-| Letters | `/letters` | `/ar/letters` |
-| Sign in (noindex) | `/welcome` | |
+| `/topik` | Hub: exam at a glance, your progress, tracks, next step | yes |
+| `/topik/guide` | Exam guide: format, scoring, PBT vs IBT, levels, schedule, fees, registration, validity, legitimate materials | yes |
+| `/topik/listening`, `/topik/reading`, `/topik/writing` | Skill tracks: lessons for TOPIK I and TOPIK II | yes |
+| `/topik/lesson/:slug` | Lesson: what it tests, method, traps, worked example, practice set, summary | yes |
+| `/topik/tests` | Mock tests and your score history | yes |
+| `/topik/test/:slug` | Timed test runner and results | noindex |
+| `/topik/notebook` | Wrong-answer notebook (오답 노트) with re-tests | noindex |
+| `/topik/plan` | Study plan by current and target level, exam countdown | yes |
+| `/topik/resources` | Directory of official and outside resources with honest labels | yes |
+| `/topik/wongoji` | 원고지 (manuscript paper) practice tool | yes |
 
-Modes: `flashcards`, `choice`, `typing`, `listening`, `match`.
+**Data** in `src/data/ko/topik/`:
 
-**Data.** One JSON file per day:
+- `exam.json`: formats (PBT/IBT, TOPIK I/II, Speaking), sections, question counts, minutes, points, level thresholds, 2027 schedule, fees, validity. Each block has `source` URLs and `checked: "2026-11-30"`.
+- `resources.json`: `{ id, name, url, kind, official, cost, skills[], levels, bestFor, note }`.
+- `lessons/<slug>.json`: `{ meta: { id, slug, level: "I"|"II", skill, types: "Q34–39", title, titleKo, minutes, summary, order }, teach: { tests, method[], traps[], phrases[{ ko, en }], example: { itemId, walkthrough[] } }, items: [Item] }`.
+- `tests/<slug>.json`: `{ meta: { id, slug, kind: "diagnostic"|"mock"|"section", level, title, minutes, plays }, sections: [{ skill, minutes, items: [Item] }] }`.
+- **Item**: `{ id, type, prompt, points, passage?, passageKind?: "text"|"notice"|"dialogue"|"chart", audio?: { script: [{ who: "남"|"여"|"안내", text }] }, chart?: ChartSpec, options?: string[] | ImageOption[], answer?: number (0-based), accept?: string[][], model?: string, rubric?: string, limits?: [min, max], explain, skillTag }`. Types: `choice`, `picture`, `chart-choice`, `order`, `insert`, `fill` (Q51–52, two blanks), `essay` (Q53–54).
+- Item ids are `tk-<lesson or test>-NN` and never change once published (progress and audio use them).
 
-- Korean: `src/data/ko/dayNN.json`. Task L2 moves the files from `src/data/days/` and renames the fields: `korean` → `term`, `titleKo` → `titleNative`.
-- Arabic: `src/data/ar/dayNN.json`. Day ids are `ar-dayNN`, word ids `ar-dayNN-MM`, so both courses share one progress store with no collisions.
+**Engine** `src/lib/topik.js` (pure functions, Lead writes v1 in L7, Builder owns tests):
 
-```json
-{ "id": "ar-day07", "course": "ar", "number": 7, "slug": "time-of-day", "title": "Time of day",
-  "titleNative": "أَوْقَاتُ الْيَوْم", "status": "draft", "source": "collins-3000", "cover": null,
-  "words": [{ "id": "ar-day07-01", "term": "الصَّبَاح", "romanization": "as-sabaah", "english": "morning" }] }
-```
+- `THRESHOLDS`, `levelFor(score, exam)` where `exam` is `"I-PBT" | "II-PBT" | "I-IBT" | "II-IBT"`.
+- `scoreSection(items, answers)` returns `{ correct, total, points, maxPoints, scaled }` (scaled to the section's official maximum).
+- `scoreTest(test, answers, selfScores)` returns `{ sections, total, max, level, byType }`.
+- `checkWriting(text, task)` returns warnings: length outside limits, `-요`/`-습니다` endings in Q53–54, opinion phrases in Q53, copied prompt, missing paragraphs.
+- `wongoji(text, columns)` returns rows of cells using the 원고지 rules (paragraph indent, two digits or two Latin letters per cell, punctuation placement at line end).
+- `notebookDue(entry, now)` and `nextReview(entry, correct, now)` with re-tests after 3, 7 and 21 days.
 
-`src/data/courses.js` (from L2) exports `COURSES.ko` and `COURSES.ar`, each with `id, name, nativeName, lang, dir, base ('' or '/ar'), days, allWords, getDay(n)`.
+**Storage**: `localStorage["kv.topik"] = { lessons: { [id]: { best, attempts, doneAt } }, tests: [{ id, at, answers, result }], notebook: { [itemId]: { box, dueAt, misses, lastAt } }, plan: { current, target, examId } }`.
 
-**Arabic text conventions.** Modern Standard Arabic with full vowel marks. Nouns carry the article, as in the source. Verbs are given in the past tense (huwa form), the source's convention for English infinitives. Transliteration uses:
-
-- aa, ii, uu for long vowels;
-- ‘ for ع and ’ for hamza;
-- th = ث, dh = ذ and ظ, kh, gh, sh;
-- sun-letter assimilation (`ash-shams`);
-- `-at` for ة in a construct phrase (`sayyaarat al-ujra`).
-
-**Profile.** `localStorage["kv.profile"] = { name, course: "ko" | "ar", goal: 10 | 20 | 30, createdAt }`.
-
-**Assets.**
-
-- Arabic covers go in `public/images/ar/days/dayNN.webp`, and the Arabic home scene is `public/images/ar/hero.webp`.
-- Arabic sharing cards go in `public/og/ar/dayNN.jpg` and `public/og/ar/home.jpg`.
-- Word audio: `public/audio/<word id>.mp3`. The Lead records it with `scripts/make-audio.py`.
+**Assets**: listening audio `public/audio/topik/<item id>.mp3` (Lead, `scripts/make-topik-audio.py`, two voices per dialogue). Picture-choice images `public/images/topik/<item id>-<1..4>.webp` (Lead). TOPIK sharing cards `public/og/topik/<page>.jpg` (Builder).
 
 ## Task board
 
@@ -79,26 +83,35 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 | ID | Task | Role | Depends on | Status |
 |----|------|------|-----------|--------|
-| L1 | Select 500 Arabic words from Collins into 50 themed days with vowel marks, transliteration and English; cross-check letters against the book | Lead | | done (status `draft` until B2) |
-| L2 | Multi-course refactor: data move and rename, `courses.js`, course-aware routes and pages, Arabic font and right-to-left text, titles, metadata, sitemap and llms.txt for `/ar` | Lead | | done |
-| L3 | Sign-in page (device profile: name, language, daily goal), language switcher in the app bar, `/` and `/ar` routing by profile | Lead | L2 | done |
-| L4 | Arabic word audio for all 500 words, checked with Whisper | Lead | L1 | done. 500 words + 58 letter clips; see docs/AUDIO.md |
-| L5 | Letters page for both scripts, slow replay, Match game UI | Lead | L2, B4 | done |
-| L6 | Merge every Builder pull request, full QA in both courses and themes, deploy | Lead | all | done. Live 2026-11-28 |
-| B1 | **Arabic artwork**: 50 day covers and the home scene, following [docs/ASSETS-AR.md](docs/ASSETS-AR.md). Set each day's `cover` field when its image lands | Builder | L1 | done. Merged 2026-11-28 |
-| B2 | **Arabic language review** of all 500 entries: spelling, vowel marks, transliteration (conventions above), meaning. Correct in place, record each change in `docs/VOCABULARY-REVIEW-AR.md`, then set every day's `status` to `reviewed` | Builder | L1 | done. Merged 2026-11-28 (15 corrections) |
-| B3 | **Sharing cards** for both courses in `scripts/make-images.cjs`: site name "Essential Vocabulary", Arabic titles in Noto Naskh Arabic rendered right to left, outputs listed under Assets, JPEG under 60 KB | Builder | B1, L2 | done. Merged 2026-11-28 |
-| B4 | **Match engine**: `src/lib/match.js` with `buildMatchRound(words, { pairs = 5, random })` returning `{ left: [{ id, text }], right: [{ id, text }] }` (Arabic or Korean term on the left, English on the right, each shuffled) and `isPair(leftId, rightId)`. Unit tests | Builder | | done. Merged 2026-11-28 |
-| B5 | **Tests and accessibility** for the new screens: Testing Library tests for sign-in, language switch and Match. Extend `e2e/` scans to `/welcome`, `/ar`, `/ar/day/1`, every Arabic practice mode, `/ar/letters`, both themes and viewports | Builder | L3, L5 | done. Merged 2026-11-28; found two bugs, both fixed |
-| B6 | **Performance** with the Arabic font: measure Home, `/ar` and `/ar/day/1` on mobile Lighthouse; keep Home at 80 or above; report in `.github/PERFORMANCE.md` | Builder | L2, L3 | done. Merged 2026-11-28; the layout shift it found is fixed |
-| B7 | Use the saved profile language in the welcome header and verify language switching | Builder | | done |
+| L7 | TOPIK data schema, `exam.json`, `resources.json`, engine v1 `src/lib/topik.js`, store hook `useTopik` | Lead | | doing |
+| L8 | Hub, exam guide, study plan, resources directory, 원고지 tool; nav entry for TOPIK in the Korean course | Lead | L7 | todo |
+| L9 | Lesson player and question renderers: text, notice cards, dialogue audio with play limits, picture and chart choices, order and insertion, fill and essay with the writing checker | Lead | L7 | todo |
+| L10 | TOPIK I listening and reading lessons (about 14 lessons, 100+ original items) | Lead | L9 | todo |
+| L11 | TOPIK II listening and reading lessons (about 13 lessons, 80+ original items) | Lead | L9 | todo |
+| L12 | Writing lessons: Q51, Q52, Q53 chart description, Q54 essay, written style (-다), 원고지 rules, with model answers and self-scoring by the published rubric | Lead | L9 | todo |
+| L13 | Mock tests: diagnostic, TOPIK I mocks, TOPIK II mock with writing; runner with timer, answer sheet, flags; results with estimated level and type breakdown; wrong-answer notebook | Lead | L9 | todo |
+| L14 | Listening audio for every item and picture sets for picture questions; static pages, sitemap, llms.txt; QA and deploy | Lead | L10–L13 | todo |
+| B8 | **Verify the question-type map** before content lands: compare the lesson list in the "Lesson plan" below with released official papers on topik.go.kr (for example the 91st, 96th and 102nd) and the official TOPIK II writing guide. Record per question number what it tests in `docs/TOPIK-QUESTION-TYPES.md`, with the paper you checked. Add a Request for every mismatch. Do not copy question text into the repo | Builder | | todo |
+| B9 | **Engine tests** for `src/lib/topik.js`: every threshold boundary for the four formats, section scaling, `checkWriting` cases, each 원고지 rule, notebook scheduling | Builder | L7 | todo |
+| B10 | **Korean and answer-key review** of every TOPIK item: natural Korean at the stated level, exactly one correct option, explanation matches the answer, script matches the recorded audio, model answers in plain written style. Correct in place, log each change in `docs/TOPIK-REVIEW.md` | Builder | L10–L13 | todo |
+| B11 | **Tests and accessibility**: Testing Library tests for the lesson player, test runner (timer, submit, results) and notebook; extend `e2e/` scans to every TOPIK route, both themes and viewports | Builder | L9, L13 | todo |
+| B12 | **Sharing cards** for `/topik`, the three skill tracks, guide, tests, plan and resources in `scripts/make-images.cjs`, JPEG under 60 KB | Builder | L8 | todo |
+| B13 | **Performance**: TOPIK code and data load only on TOPIK pages; the main bundle must not grow by more than 5 KB gzip. Measure Home and `/topik` on mobile Lighthouse and report in `.github/PERFORMANCE.md` | Builder | L9 | todo |
+
+### Lesson plan (L10–L12; B8 checks it)
+
+- **TOPIK I listening**: answer the question (Q1–4), next line (Q5–6), where are they (Q7–10), what are they talking about (Q11–14), choose the picture (Q15–16), same content (Q17–21), the speaker's main thought (Q22–24), longer talks: purpose, reason and details (Q25–30).
+- **TOPIK I reading**: what is it about (Q31–33), fill the blank (Q34–39), notices and ads: which is not true (Q40–42), same content (Q43–45), main idea (Q46–48), longer passages: blanks, order, insertion, purpose and details (Q49–70).
+- **TOPIK II listening**: pictures and graphs (Q1–3), next line (Q4–8), next action (Q9–12), same content (Q13–16), central thought (Q17–20), paired items: interviews, lectures, debates, documentaries (Q21–50).
+- **TOPIK II reading**: grammar in context and similar meaning (Q1–4), ads and notices (Q5–8), graphs and notices (Q9–12), sentence order (Q13–15), blanks (Q16–18, Q28–31), headlines (Q25–27), central idea (Q35–38), sentence insertion (Q39–41), long passages: attitude, purpose, details (Q42–50).
+- **TOPIK II writing**: Q51 practical text, Q52 explanatory paragraph, Q53 describe a chart in 200–300 characters, Q54 argumentative essay in 600–700 characters, written style, 원고지 rules.
 
 ## File ownership
 
 | Role | Owns |
 |------|------|
-| Lead | `AGENTS.md` structure, `src/data/**`, `src/styles/**`, `src/components/**`, `src/pages/**`, `src/hooks/**`, `src/main.jsx`, `src/App.jsx`, `index.html`, `docs/**`, `README.md`, `scripts/postbuild.js`, `scripts/make-audio.py`, `public/audio/**`. L2 also edits `src/lib/pageMetadata.js` for the new routes |
-| Builder | `.github/**`, `src/lib/**` (keep the contract in docs/PROJECT.md), `**/__tests__/**`, `e2e/**`, `vite.config.*`, `scripts/make-images.cjs`, `public/og/**`, `public/images/**`, `package.json` and lockfile. For B2, also `src/data/ar/**` and `docs/VOCABULARY-REVIEW-AR.md`. For B1, the `cover` field in `src/data/ar/**` |
+| Lead | `AGENTS.md` structure, `src/data/**`, `src/styles/**`, `src/components/**`, `src/pages/**`, `src/topik/**`, `src/hooks/**`, `src/main.jsx`, `src/App.jsx`, `index.html`, `docs/**` (except files a Builder task names), `README.md`, `scripts/postbuild.js`, `scripts/make-audio.py`, `scripts/make-topik-audio.py`, `public/audio/**`, `public/images/topik/**`. For L7, also `src/lib/topik.js` v1 and `src/lib/pageMetadata.js` for the new routes |
+| Builder | `.github/**`, `src/lib/**` (keep the contract above), `**/__tests__/**`, `e2e/**`, `vite.config.*`, `scripts/make-images.cjs`, `public/og/**`, `public/images/**` (except `topik/`), `package.json` and lockfile. For B8, `docs/TOPIK-QUESTION-TYPES.md`. For B10, also `src/data/ko/topik/**` and `docs/TOPIK-REVIEW.md` |
 
 ## Decisions
 
@@ -110,6 +123,9 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | 2026-11-28 | One progress store for both courses; ids are prefixed per course |
 | 2026-11-28 | Site renamed **Inkday** with a new logo: a lowercase i whose dot is a brush dot of ink (owner's choice). The mark lives in `src/data/brand.js` |
 | 2026-11-28 | Repository renamed `inkday` (owner's request), so the site moved from `/korean-vocab-app/` to https://khurshidbekurazaliev.github.io/inkday/ |
+| 2026-12-01 | TOPIK section in the Korean course (owner's request). All items are original in the official formats; official and commercial materials are linked, never copied |
+| 2026-12-01 | Writing is self-scored with the published rubric plus an automatic checker for length, register and Q53 opinions. AI essay scoring would need a server and a key, which a static site must not ship |
+| 2026-12-01 | Mock tests are shorter than the real exam; results are scaled to the official maximum and the level is shown as an estimate |
 
 ## Open questions for the owner
 
@@ -119,41 +135,10 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 _(format: `- [from → to] request (status)`)_
 
-- [Lead → Builder] L2, L3 and L5 are on `main`. Korean data is in `src/data/ko/` with the fields `term` and `titleNative`; Arabic is in `src/data/ar/`. Rebase B1 and B3 onto `main`. `src/lib/pageMetadata.js` already uses `/og/ar/dayNN.jpg` for Arabic days that have a cover. `main` fails `npm test` until the Arabic word and letter clips are pushed (in progress). (done)
-- [Lead → Builder] L2, L3 and L5 are on branch `ui/L2-multi-course` and land on `main` as soon as the Arabic audio finishes recording (about an hour). Korean data moves to `src/data/ko/` with the fields `term` and `titleNative`; Arabic stays in `src/data/ar/`. Build B3 against that branch, or rebase onto `main` once it lands. `src/lib/pageMetadata.js` already uses `/og/ar/dayNN.jpg` for Arabic days that have a cover. (done)
-- [Builder → Lead] On merge, set the Arabic home scene to `images/ar/hero.webp` and add alt text for the old-city lane with a carved doorway, mashrabiya balcony, bicycle and café chair. (done)
-- [Builder → Lead] On the signed-in home screen, an empty loading state shifts the footer when Today appears. A direct Today import in `src/pages/Home.jsx` removed the measured layout shift in both courses. (done)
-
-- [Builder → Lead] On /welcome, selecting Arabic in the app bar opens the missing /ar/welcome route. Keep an existing sign-in page open with Arabic selected. (done: `/ar/welcome` exists)
-- [Builder → Lead] On the signed-out Arabic home page in dark mode, the Day 2 preview glyph has 1.05:1 contrast when its cover is missing. Give the letter sufficient contrast on the fallback tile. (done: fallback text uses fixed ink on the light paper)
-- [Builder → Lead] Keep Match card positions stable until the board is complete. Selecting a correct pair currently reshuffles both columns. Initialize the board once per keyed round with `useState(() => buildMatchRound(words, { pairs: words.length }))`. (done)
-- [Builder → Lead] Render Today on the first signed-in Home render in `src/pages/Home.jsx`. A static import eliminated the mobile footer shift in a scratch production build. CLS fell from 0.469 to 0 on Korean Home and 0.482 to 0 on Arabic Home (done).
+_(none open)_
 
 ## Status log (append only, newest at bottom)
 
-_(format: `YYYY-MM-DD HH:MM UTC | role | task | note`)_
+_(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/history/](docs/history/))_
 
-- 2026-11-28 | Lead | setup | New phase: Arabic course, sign-in, language switch. Plan and task board written. L1 done: 500 Arabic entries in `src/data/ar/` (draft). B1, B2 and B4 can start now.
-- 2026-11-28 03:02 UTC | Builder | B4 | Started the Match round engine and tests for both course schemas.
-- 2026-11-28 03:04 UTC | Builder | B4 | Match engine ready for review. Verified 3,000 rounds across all 100 lessons. All 57 unit tests, the production build and 72 accessibility scans passed.
-- 2026-11-28 03:01 UTC | Builder | B2 | Started the entry-by-entry review of all 50 Arabic lessons.
-- 2026-11-28 03:09 UTC | Builder | B2 | Reviewed all 500 Arabic entries, corrected 15 and recorded each edit in docs/VOCABULARY-REVIEW-AR.md. Ready for review.
-- 2026-11-28 | Lead | B2, B4 | Reviewed and merged the Arabic language review (15 corrections, all 50 days `reviewed`) and the Match engine. The kasra added under silent initial alifs does not change pronunciation, so no clip needs re-recording.
-- 2026-11-28 | Lead | L2, L3, L5 | Multi-course app, sign-in, language switch, Letters page, slow replay and Match UI are on `ui/L2-multi-course`. Merging when the Arabic audio (L4) is recorded.
-- 2026-11-28 | Builder | B1 | Started the 50 Arabic lesson covers and the home illustration, using the course vocabulary and the existing paper-and-ink artwork as references.
-- 2026-11-28 | Builder | B1 | Added all 50 lesson covers and the home scene. Each 1600 × 1000 WebP is under 140 KB. The cover paths and thumbnail and sharing-card crops were checked across the set. Ready for review.
-- 2026-11-28 03:15 UTC | Builder | B3 | Started the Korean and Arabic sharing cards using the course data and illustrations.
-- 2026-11-28 03:20 UTC | Builder | B3 | Rendered and inspected 102 course sharing cards; verified both preview tags in all 102 generated pages and the 60 KB size limit.
-- 2026-11-28 03:11 UTC | Builder | B5 | Started sign-in and language-switch coverage against the multi-course screens.
-- 2026-11-28 03:33 UTC | Builder | B5 | Submitted screen and Match regression coverage for review. All 192 browser states ran. The welcome switch, Match card positions and dark preview contrast need UI fixes. The full suite also awaits L4 recordings.
-- 2026-11-28 03:12 UTC | Builder | B6 | Started mobile measurements on the public multi-course branch with device sign-in. Checking first visits, saved profiles and the rendered Arabic font.
-- 2026-11-28 03:35 UTC | Builder | B6 | Bundled the licensed Arabic font and measured cold mobile loads with the final lesson covers. Median scores were 93 on Home, 91 on Arabic Home and 96 on Arabic Day 1. Build and 72 accessibility scans passed. Two recording-presence tests await L4. Signed-in dashboard shifts are documented under Requests.
-- 2026-11-28 | Lead | B1, B3, B5, B6 | Merged the Arabic artwork, sharing cards, course-screen tests and the bundled Arabic font. Fixed what B5 and B6 found: switching language on the sign-in page now opens `/ar/welcome` instead of a 404, Match cards stay in place after a pair, and Today loads with the page so the footer no longer jumps (CLS 0.47 on signed-in Home). The Arabic street scene is wired into the Arabic home page.
-- 2026-11-28 | Lead | L4, L6 | Recorded all 500 Arabic words (Whisper-checked, six flagged for a human listen in docs/AUDIO.md) and the letters of both scripts. 73 unit tests and 192 strict accessibility scans (both courses, themes and viewports) pass. Deployed; verified sign-in, Arabic lessons, audio, Match and the language switch on the live site.
-- 2026-11-28 | Lead | requests | Closed every Builder request. Fallback lesson tiles keep dark ink on the light illustration paper in dark mode. The owner deleted the merged branches.
-- 2026-11-28 04:39 UTC | Builder | B7 | Started the saved-language welcome-header fix and regression test.
-- 2026-11-28 04:40 UTC | Builder | B7 | Unified the welcome header and form course selection; added regression coverage for saved Arabic and switching back to Korean on the same URL.
-- 2026-11-28 | Lead | QA | Merged the welcome-header fix (PR 14). Browser sweep of 144 routes x 4 states (desktop and phone, light and dark, signed in and out): no errors, broken assets, overflow or dead links. Played every mode in both courses. Fixed two switching bugs: Review kept the other course's due words, and Today sent a learner browsing Korean to Arabic.
-- 2026-11-28 | Lead | app | Made the site an installable web app: manifest with maskable icons, shortcuts and screenshots, a service worker that keeps opened pages working offline, an Install banner and an `/install` page with steps for iPhone, Android and computers.
-- 2026-11-28 | Lead | brand | Renamed the site Inkday and replaced the 한/ع seal with the Inkday mark in the app bar, favicon, app icons and all 102 sharing cards. `scripts/make-images.cjs` now draws the icons from `src/data/brand.js` and accepts `CHROME_PATH`.
-- 2026-11-28 | Lead | brand | Renamed the repository to `inkday` and moved every base path, canonical URL, manifest scope and sitemap entry to `/inkday/`. Tests, build and 192 strict accessibility scans pass at the new path.
+- 2026-12-01 | Lead | setup | New phase: TOPIK preparation in the Korean course. Plan, contract and lesson plan written; previous phase archived in `docs/history/phase-2-arabic.md`. B8 can start now; L7 started.
