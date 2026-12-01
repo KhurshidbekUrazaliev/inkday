@@ -2,12 +2,12 @@ import { createPortal } from 'react-dom';
 import { useLocation } from 'react-router-dom';
 import { COURSES } from '../data/index.js';
 import { useProfile } from '../hooks/useProfile.js';
-import { pageMetadata, socialTags } from '../lib/pageMetadata.js';
+import { courseMetadata, socialTags } from '../lib/courseMetadata.js';
 
-export function PageHead() {
+export function PageHead({ getMetadata = courseMetadata }) {
   const { pathname } = useLocation();
   const profile = useProfile();
-  const info = pageMetadata(pathname, COURSES, Boolean(profile) && (pathname === '/' || pathname === '/ar'));
+  const info = getMetadata(pathname, COURSES, Boolean(profile) && (pathname === '/' || pathname === '/ar'));
   return <>
     <title>{info.title}</title>
     <meta name="description" content={info.description} />

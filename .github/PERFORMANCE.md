@@ -112,3 +112,34 @@ try {
   await browser.close();
 }
 ```
+
+## TOPIK routes and bundle budget
+
+The application entry is 1,699 bytes smaller with TOPIK than it was before the feature. Counting the entry and its JavaScript preloads together, the increase is 1,632 bytes. Both measures are within the 5,000-byte gzip budget.
+
+| Production build | Main file | Main JS, gzip bytes | Main plus JS preloads, gzip bytes |
+| --- | --- | ---: | ---: |
+| Before TOPIK, `27eb6d5` | `index-DEzL2hOF.js` | 160,103 | 216,233 |
+| TOPIK on `a8ee776` with B13 | `index-DkZRnSlm.js` | 158,404 | 217,865 |
+
+Both revisions used the same lockfile, Node 22.18.0 and `npm ci && npm run build`. Each generated JavaScript file was compressed separately with Node's `gzipSync(bytes, { level: 6 })`. The preload column includes every JavaScript `modulepreload` in the generated Home HTML, including the separately emitted JSX runtime on the TOPIK build.
+
+### Route loading and offline checks
+
+The TOPIK route loader now supplies its own metadata. The vocabulary shell can render without the lesson catalogue or exam metadata. Comparing all 667 generated HTML paths with the previous metadata function gave the same titles, descriptions, canonical URLs, social tags and structured data. The service worker builds its install list from Vite's dependency graph. A first visit to a TOPIK URL also saves the feature modules that the browser fetched before the new worker took control.
+
+A local server recorded every request from each fresh Chromium profile, including service-worker traffic. Home, `/ar`, `/welcome` and `/day/1` each fetched the same six distinct build assets through worker activation. Inspection of the emitted JavaScript modules found no TOPIK screen, store, engine, metadata module or item bank in those assets. The TOPIK hub loaded its UI and catalogue without fetching any of the 36 lesson or five test banks. Direct visits to `/topik/lesson/topik1-reading-blank` and `/topik/test/diagnostic` each fetched exactly the requested bank.
+
+An offline reload restored the interactive hub and lesson after first visiting each URL directly. The lesson also reopened offline after navigating there from Home through the hub. These checks cleared and disabled Chromium's HTTP cache before taking the context offline, so the service worker had to supply the assets.
+
+### Mobile Lighthouse
+
+| Route and profile | Score, median (range) | FCP | LCP | TBT | CLS |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Home, signed out | 82 (54–96) | 2.28 s | 2.50 s | 472 ms | 0.001 |
+| Home, saved Korean profile | 82 (82–82) | 1.58 s | 4.43 s | 26 ms | 0.001 |
+| `/topik`, signed out | 100 (96–100) | 1.29 s | 1.29 s | 18 ms | <0.001 |
+
+Lighthouse 13.6.0 ran on Chrome 158.0.8127.37 on ARM64 macOS. Each navigation used a fresh Chrome profile, the default mobile viewport (412 × 823, device scale 1.75), simulated 150 ms round-trip latency, 1,638.4 Kbps throughput and 4× CPU slowdown. The local server used gzip level 6, served the production artifact under `/inkday/` and resolved clean routes to the generated HTML. Three rounds rotated the order of the three page states. The enrolled Home run seeded only the Korean device profile before navigation, as in the preceding measurement method.
+
+All nine runs reached the expected React page with no failed HTTP requests, page errors or Lighthouse warnings. A concurrent audio transcription job used CPU during the run. Signed-out Home had the widest range, including one sample with 1,551 ms of blocking time. The table reports the median of each metric and the full score range.

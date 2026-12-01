@@ -36,7 +36,10 @@ const coursePages = (prefix) => {
 };
 
 // The TOPIK section (Korean course) loads only when one of its pages is opened.
-const topik = (load) => async () => ({ Component: (await load()).default });
+const topik = (load) => async () => {
+  const [page, metadata] = await Promise.all([load(), import('./lib/pageMetadata.js')]);
+  return { Component: page.default, handle: { getMetadata: metadata.pageMetadata } };
+};
 const TOPIK_PAGES = [
   { path: '/topik', lazy: topik(() => import('./topik/Hub.jsx')) },
   { path: '/topik/guide', lazy: topik(() => import('./topik/Guide.jsx')) },
@@ -86,6 +89,23 @@ createRoot(document.getElementById('root')).render(
 
 // Offline support and installability: the service worker is written by scripts/postbuild.js.
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  if (!navigator.serviceWorker.controller && 'PerformanceObserver' in window) {
+    // Requests made before the first worker takes control bypass its fetch handler.
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      const worker = navigator.serviceWorker.controller;
+      if (!worker) return;
+      const controlledAt = performance.now();
+      const assetBase = new URL(import.meta.env.BASE_URL + 'assets/', location.origin).href;
+      const observer = new PerformanceObserver((entries) => {
+        const paths = entries.getEntries()
+          .filter((r) => r.startTime <= controlledAt && r.name.startsWith(assetBase))
+          .map((r) => new URL(r.name).pathname);
+        if (paths.length) worker.postMessage({ type: 'cache-opened-assets', paths });
+      });
+      observer.observe({ type: 'resource', buffered: true });
+      window.addEventListener('pagehide', () => observer.disconnect(), { once: true });
+    }, { once: true });
+  }
   window.addEventListener('load', () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {
       /* The site works without it; it only adds offline pages and faster repeat visits. */
