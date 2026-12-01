@@ -104,13 +104,14 @@ const TOPIK_PAGES = {
 
 /** Metadata for the TOPIK section (Korean course). */
 function topikMetadata(rest, route) {
+  const card = (page) => `${SITE}/og/topik/${page}.jpg`;
   const lesson = /^\/topik\/lesson\/([^/]+)$/.exec(rest);
   if (lesson) {
     const l = topikCatalog.lessons.find((x) => x.slug === lesson[1]);
     if (!l) return route(`Page not found | ${NAME}`, 'This page does not exist.', { noindex: true });
     const title = `${l.title}: ${TOPIK_LEVEL[l.level]} ${TOPIK_SKILL[l.skill].toLowerCase()} ${l.types}`;
     return route(`${title} | ${NAME}`, `${l.summary} The method, common traps, a worked example and original practice questions with explanations.`, {
-      jsonLd: [website, {
+      image: card(l.skill), jsonLd: [website, {
         '@context': 'https://schema.org', '@type': 'LearningResource', name: title, url: SITE + rest,
         description: l.summary, inLanguage: ['en', 'ko'], learningResourceType: 'Lesson', educationalLevel: TOPIK_LEVEL[l.level],
         teaches: `TOPIK ${TOPIK_SKILL[l.skill].toLowerCase()} ${l.types}`, isAccessibleForFree: true, timeRequired: `PT${l.minutes}M`,
@@ -121,24 +122,27 @@ function topikMetadata(rest, route) {
   if (test) {
     const t = topikCatalog.tests.find((x) => x.slug === test[1]);
     if (!t) return route(`Page not found | ${NAME}`, 'This page does not exist.', { noindex: true });
-    return route(`${t.title} | ${NAME}`, t.summary, { noindex: true });
+    return route(`${t.title} | ${NAME}`, t.summary, { noindex: true, image: card('tests') });
   }
   const skill = /^\/topik\/(listening|reading|writing)$/.exec(rest);
   if (skill) {
     const s = topikCatalog.skills.find((x) => x.id === skill[1]);
-    return route(`TOPIK ${s.title.toLowerCase()} practice: lessons by question type | ${NAME}`, s.intro);
+    return route(`TOPIK ${s.title.toLowerCase()} practice: lessons by question type | ${NAME}`, s.intro, { image: card(s.id) });
   }
-  if (rest === '/topik/notebook') return route(`Wrong-answer notebook | ${NAME}`, 'TOPIK questions you missed, scheduled for re-tests.', { noindex: true });
+  if (rest === '/topik/notebook') return route(`Wrong-answer notebook | ${NAME}`, 'TOPIK questions you missed, scheduled for re-tests.', { noindex: true, image: card('home') });
   const page = TOPIK_PAGES[rest];
   if (!page) return route(`Page not found | ${NAME}`, 'This page does not exist.', { noindex: true });
-  return route(page[0], page[1], rest === '/topik' ? {
-    jsonLd: [website, {
+  const slug = rest.slice('/topik/'.length) || 'home';
+  const extras = { image: card(slug === 'wongoji' ? 'writing' : slug) };
+  if (rest === '/topik') {
+    extras.jsonLd = [website, {
       '@context': 'https://schema.org', '@type': 'Course', name: 'TOPIK preparation', description: page[1], url: SITE + rest,
       inLanguage: 'en', teaches: 'TOPIK listening, reading and writing', isAccessibleForFree: true,
       provider: { '@type': 'Organization', name: NAME, url: SITE + '/' },
       hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'online', courseWorkload: 'PT20M' },
-    }],
-  } : {});
+    }];
+  }
+  return route(page[0], page[1], extras);
 }
 
 export function socialTags({ title, description, url, image }) {

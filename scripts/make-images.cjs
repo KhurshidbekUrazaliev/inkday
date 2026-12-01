@@ -1,5 +1,5 @@
 // Run after changing lesson titles, artwork or the logo. --previews-only skips app icons;
-// --days=8,16-50 regenerates just those lesson cards in both courses.
+// --days=8,16-50 regenerates selected lesson cards; --topik-only renders the TOPIK set.
 const fs = require('node:fs');
 const path = require('node:path');
 const { chromium } = require('playwright');
@@ -11,6 +11,16 @@ const esc = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replac
 const courses = [
   { id: 'ko', name: 'Korean', native: '한국어', dir: 'ltr', hero: 'images/hero.webp', out: 'og' },
   { id: 'ar', name: 'Arabic', native: 'الْعَرَبِيَّة', dir: 'rtl', hero: 'images/ar/hero.webp', out: 'og/ar' },
+];
+const topikCards = [
+  ['home', '한국어능력시험', 'TOPIK preparation', 'day03', 'Lessons · Mock tests · Study plan'],
+  ['listening', '듣기', 'TOPIK listening', 'day17', 'Dialogues · Announcements · Lectures'],
+  ['reading', '읽기', 'TOPIK reading', 'day33', 'Notices · Headlines · Passages'],
+  ['writing', '쓰기', 'TOPIK writing', 'day10', 'Sentence completion · Data summaries · Essays'],
+  ['guide', '시험 안내', 'TOPIK exam guide', 'day50', 'Exam formats · Levels · Dates'],
+  ['tests', '모의고사', 'TOPIK mock tests', 'day14', 'Timed practice · Scores · Feedback'],
+  ['plan', '학습 계획', 'TOPIK study plan', 'day09', 'Target level · Daily routine · Exam countdown'],
+  ['resources', '학습 자료', 'TOPIK resources', 'day04', 'Past papers · Writing guides · Courses'],
 ];
 // App icons: [file, size, corner radius on the 512 grid]. iOS and maskable icons are full bleed
 // because the system rounds them itself.
@@ -63,23 +73,31 @@ footer{bottom:41px;min-height:63px;border-top:1px solid #b9ac99;padding-top:19px
 .count{white-space:nowrap;font-size:21px;letter-spacing:-.015em}
 `;
 
-function card(course, days, day) {
-  const native = day ? day.titleNative : course.native;
-  const label = day ? day.title : 'Learn ' + course.name;
-  const cover = day ? day.cover : course.hero;
-  if (!cover) throw Error('Missing artwork for ' + (day?.id || course.id));
+function card({ native, label, cover, lang, kicker, samples, sampleLang = lang, detail }) {
   const image = fs.readFileSync(path.join(publicDir, cover)).toString('base64');
-  const lang = 'lang="' + course.id + '" dir="' + course.dir + '"';
-  const count = day ? day.words.length : days.reduce((total, d) => total + d.words.length, 0);
-  const samples = (day || days[0]).words.slice(0, 3).map(w => '<bdi>' + esc(w.term) + '</bdi>').join(' · ');
+  const sampleText = samples.map(s => '<bdi>' + esc(s) + '</bdi>').join(' · ');
   return `<main>
     <header>${brand.markSvg({ size: 46, radius: 100 })}${brand.BRAND}</header>
     <img class="art" src="data:image/webp;base64,${image}" alt="">
-    <div class="copy"><p class="kicker">${day ? course.name + ' · Day ' + pad(day.number) : course.name + ' course'}</p>
+    <div class="copy"><p class="kicker">${esc(kicker)}</p>
       <h1 class="native" ${lang}>${esc(native)}</h1><p class="english">${esc(label)}</p></div>
-    <footer><div class="samples" ${lang}>${samples}</div><div class="count">
-      ${day ? count + ' words' : days.length + ' days · ' + count + ' words'}
+    <footer><div class="samples" ${sampleLang}>${sampleText}</div><div class="count">
+      ${esc(detail)}
     </div></footer></main>`;
+}
+
+function courseCard(course, days, day) {
+  const cover = day ? day.cover : course.hero;
+  if (!cover) throw Error('Missing artwork for ' + (day?.id || course.id));
+  const count = day ? day.words.length : days.reduce((total, d) => total + d.words.length, 0);
+  return card({
+    cover, native: day ? day.titleNative : course.native,
+    label: day ? day.title : 'Learn ' + course.name,
+    lang: 'lang="' + course.id + '" dir="' + course.dir + '"',
+    kicker: day ? course.name + ' · Day ' + pad(day.number) : course.name + ' course',
+    samples: (day || days[0]).words.slice(0, 3).map(w => w.term),
+    detail: day ? count + ' words' : days.length + ' days · ' + count + ' words',
+  });
 }
 
 // Serve the pinned fonts to the rendering browser without an external service.
@@ -145,19 +163,34 @@ async function generate() {
     const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
     await loadTemplate(page);
     let total = 0;
-    for (const course of courses) {
+    const onlyTopik = process.argv.includes('--topik-only');
+    const selectDays = process.argv.some(arg => arg.startsWith('--days='));
+    for (const course of onlyTopik ? [] : courses) {
       const days = loadDays(course.id);
       const selected = requestedDays(days);
       const out = path.join(publicDir, course.out);
       fs.mkdirSync(out, { recursive: true });
       const cards = selected ? days.filter(day => selected.has(day.number)) : [null, ...days];
       for (const day of cards) {
-        await draw(page, card(course, days, day));
+        await draw(page, courseCard(course, days, day));
         await saveJpeg(page, path.join(out, day ? 'day' + pad(day.number) + '.jpg' : 'home.jpg'));
         total++;
       }
     }
-    if (!process.argv.some(arg => arg.startsWith('--days=') || arg === '--previews-only')) {
+    if (!selectDays) {
+      const out = path.join(publicDir, 'og/topik');
+      fs.mkdirSync(out, { recursive: true });
+      for (const [slug, native, label, artwork, summary] of topikCards) {
+        await draw(page, card({
+          native, label, cover: 'images/days/' + artwork + '.webp', lang: 'lang="ko"',
+          kicker: 'Korean course', samples: [summary], sampleLang: 'lang="en"',
+          detail: slug === 'writing' ? 'TOPIK II' : 'TOPIK I & II',
+        }));
+        await saveJpeg(page, path.join(out, slug + '.jpg'));
+        total++;
+      }
+    }
+    if (!onlyTopik && !selectDays && !process.argv.includes('--previews-only')) {
       fs.writeFileSync(path.join(publicDir, 'favicon.svg'), brand.markSvg({ size: 32, radius: 96 }) + '\n');
       for (const [file, size, radius] of ICONS) {
         await page.setViewportSize({ width: size, height: size });
