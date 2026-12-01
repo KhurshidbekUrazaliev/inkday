@@ -4,7 +4,7 @@
 // previews get real content and a 200 status. React replaces that markup on load.
 // Also writes 404.html, sitemap.xml, robots.txt, llms.txt and the service worker (sw.js).
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
 import { SITE, NAME, pageMetadata, socialTags } from '../src/lib/pageMetadata.js';
@@ -112,6 +112,52 @@ for (const path of ['install', 'privacy', 'terms']) {
   write(path, page('/' + path, `${nav(COURSES.ko)}<main><h1>${esc(title.split(' |')[0])}</h1><p>${esc(description)}</p></main>`));
   urls.push('/' + path);
 }
+// TOPIK section (Korean course): real HTML for every lesson, with the method, traps, phrases and the worked example.
+const TOPIK_DIR = 'src/data/ko/topik';
+const readJson = (file) => JSON.parse(readFileSync(join(TOPIK_DIR, file), 'utf8'));
+const topik = readJson('catalog.json');
+const exam = readJson('exam.json');
+const resources = readJson('resources.json');
+const LEVEL = { I: 'TOPIK I', II: 'TOPIK II' };
+const ko = (text) => `<span lang="ko">${esc(text)}</span>`;
+const list = (items, tag = 'ul') => `<${tag}>${items.map((i) => `<li>${i}</li>`).join('')}</${tag}>`;
+const tnav = `<nav><a href="${SITE}/topik">TOPIK preparation</a> <a href="${SITE}/topik/listening">Listening</a> <a href="${SITE}/topik/reading">Reading</a> <a href="${SITE}/topik/writing">Writing</a> <a href="${SITE}/topik/tests">Mock tests</a> <a href="${SITE}/topik/plan">Study plan</a> <a href="${SITE}/topik/guide">Exam guide</a> <a href="${SITE}/topik/resources">Resources</a> <a href="${SITE}/topik/wongoji">원고지 practice</a> <a href="${SITE}/">Korean course</a></nav>`;
+const lessonLink = (l) => `<a href="${SITE}/topik/lesson/${l.slug}">${esc(l.title)}</a> (${LEVEL[l.level]} ${esc(l.types)}): ${esc(l.summary)}`;
+const topikPage = (path, body) => {
+  const meta = pageMetadata(path, COURSES);
+  write(path.slice(1), page(path, `${tnav}<main><h1>${esc(meta.title.split(' |')[0])}</h1><p>${esc(meta.description)}</p>${body}</main>`));
+  urls.push(path);
+};
+const NOTE = '<p>Original practice in the TOPIK format, not official TOPIK questions.</p>';
+
+topikPage('/topik', `<h2>Lessons</h2>${list(topik.lessons.map(lessonLink))}<h2>Mock tests</h2>${list(topik.tests.map((t) => `<a href="${SITE}/topik/test/${t.slug}">${esc(t.title)}</a>: ${esc(t.summary)}`))}${NOTE}`);
+for (const s of topik.skills) topikPage(`/topik/${s.id}`, list(topik.lessons.filter((l) => l.skill === s.id).map(lessonLink)) + NOTE);
+topikPage('/topik/guide', exam.formats.map((f) =>
+  `<h2>${esc(f.name)} (${esc(f.mode)})</h2><p>${esc(f.levels)}, ${f.minutes} minutes, out of ${f.max}.</p>${list(f.sections.map((x) => `${x.skill}: ${x.questions} questions, ${x.minutes} minutes, ${x.points} points`))}<p>Levels: ${f.thresholds.map((t) => `Level ${t.level} from ${t.min}`).join(', ')}.</p>`).join('')
+  + `<h2>Facts</h2>${list(exam.facts.map(esc))}<h2>2027 dates in Korea</h2>${list(exam.schedule.sittings.map((x) => `${x.test} ${x.round}: test ${x.date}, register ${esc(x.register)}, results ${esc(x.results)}`))}<p>${esc(exam.schedule.note)}</p>`);
+topikPage('/topik/tests', list(topik.tests.map((t) => `<a href="${SITE}/topik/test/${t.slug}">${esc(t.title)}</a> (${t.minutes} minutes): ${esc(t.summary)}`)) + NOTE);
+topikPage('/topik/plan', '<p>Choose your current level, the level you need and your test date to see the work for each step, a daily routine and how often to test.</p>');
+topikPage('/topik/resources', resources.groups.map((g) =>
+  `<h2>${esc(g.title)}</h2><p>${esc(g.intro)}</p>${list(resources.items.filter((r) => r.group === g.id).map((r) => `<a href="${esc(r.url)}">${esc(r.name)}</a> (${r.official ? 'official' : 'unofficial'}, ${esc(r.cost)}): ${esc(r.bestFor)}`))}`).join(''));
+topikPage('/topik/wongoji', '<p>Type a Q53 or Q54 answer and see it laid out on manuscript paper with the spacing rules applied.</p>');
+
+let topikLessons = 0;
+for (const l of topik.lessons) {
+  if (!existsSync(join(TOPIK_DIR, 'lessons', `${l.slug}.json`))) continue;
+  const { teach, items } = readJson(`lessons/${l.slug}.json`);
+  const ex = teach.example?.item;
+  const exText = ex ? [ex.passage, ex.notice && [ex.notice.title, ex.notice.body, ...(ex.notice.lines ?? [])].filter(Boolean).join(' '), ex.given].filter(Boolean) : [];
+  const exOptions = ex?.options && typeof ex.options[0] === 'string' ? list(ex.options.map((o, i) => `${'①②③④'[i]} ${ko(o)}`), 'ol') : '';
+  topikPage(`/topik/lesson/${l.slug}`, `<p>${ko(l.titleKo)}</p><h2>What it tests</h2><p>${esc(teach.tests)}</p><h2>How to answer</h2>${list(teach.method.map(esc), 'ol')}`
+    + (teach.traps?.length ? `<h2>Traps in the wrong options</h2>${list(teach.traps.map(esc))}` : '')
+    + (teach.phrases?.length ? `<h2>Words and phrases</h2>${list(teach.phrases.map((p) => `${ko(p.ko)}: ${esc(p.en)}`))}` : '')
+    + (ex ? `<h2>Worked example</h2><p>${ko(ex.prompt)}</p>${exText.map((t) => `<p>${ko(t)}</p>`).join('')}${exOptions}${list(teach.example.walkthrough.map(esc), 'ol')}` : '')
+    + `<p>${items.length} practice questions with explanations.</p>${NOTE}`);
+  topikLessons += 1;
+}
+for (const t of topik.tests) write(`topik/test/${t.slug}`, page(`/topik/test/${t.slug}`));
+write('topik/notebook', page('/topik/notebook'));
+
 writeFileSync(join(DIST, '404.html'), page('/404'));
 
 // sitemap.xml
@@ -148,21 +194,32 @@ writeFileSync(
 
 ${courseBlock(COURSES.ko)}
 ${courseBlock(COURSES.ar)}
+## TOPIK preparation (Korean)
+Lessons for every TOPIK I and TOPIK II listening, reading and writing question type, with original practice questions in the TOPIK format (not official TOPIK questions), timed mock tests scaled to the official score, an exam guide with the 2027 dates and a study plan.
+- [TOPIK preparation](${SITE}/topik)
+- [Exam guide](${SITE}/topik/guide)
+- [Mock tests](${SITE}/topik/tests)
+- [Study plan](${SITE}/topik/plan)
+- [Resources](${SITE}/topik/resources)
+${topik.lessons.map((l) => `- [${l.title}: ${LEVEL[l.level]} ${l.skill} ${l.types}](${SITE}/topik/lesson/${l.slug})`).join('\n')}
+
 ## Other pages
 - [Privacy](${SITE}/privacy)
 - [Terms](${SITE}/terms)
 `,
 );
 
-console.log(`postbuild: ${urls.length} public routes + ${practiceRoutes} practice routes, sitemap, robots.txt, llms.txt, 404.html`);
+console.log(`postbuild: ${urls.length} public routes (${topikLessons} TOPIK lessons) + ${practiceRoutes} practice routes, sitemap, robots.txt, llms.txt, 404.html`);
 
 // Service worker: installable web app, faster repeat visits, offline use.
 // - The app shell (index.html, hashed JS/CSS/fonts, icons) is precached. Every lesson's words are in
-//   the JS bundle, so any page can render offline from the shell.
+//   the JS bundle, so any page can render offline from the shell. TOPIK lesson and test data load on
+//   demand and are cached the first time they are opened.
 // - Pages: network first, then the cached copy, then the shell.
 // - Images, sharing cards and word clips: served from cache, refreshed in the background.
+const topikData = new RegExp(`^(${[...topik.lessons, ...topik.tests].map((x) => x.slug).join('|')})-[\\w-]+\\.js$`);
 const precache = ['', 'manifest.json', 'favicon.svg', 'favicon-32.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png',
-  'apple-touch-icon.png', ...readdirSync(join(DIST, 'assets')).map((f) => `assets/${f}`)];
+  'apple-touch-icon.png', ...readdirSync(join(DIST, 'assets')).filter((f) => !topikData.test(f)).map((f) => `assets/${f}`)];
 const version = createHash('sha256');
 for (const f of precache) version.update(f ? readFileSync(join(DIST, f)) : readFileSync(join(DIST, 'index.html')));
 writeFileSync(join(DIST, 'sw.js'), `// Generated by scripts/postbuild.js. Do not edit.
@@ -197,7 +254,11 @@ async function networkFirst(request) {
 }
 
 async function cacheFirst(request) {
-  return (await match(request)) || fetch(request);
+  const cached = await match(request);
+  if (cached) return cached;
+  const response = await fetch(request);
+  if (cacheable(response)) (await caches.open(SHELL)).put(request, response.clone());
+  return response;
 }
 
 async function staleWhileRevalidate(request) {

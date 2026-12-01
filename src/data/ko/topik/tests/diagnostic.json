@@ -1,53 +1,451 @@
 {
   "sections": [
     {
-      "skill": "listening", "minutes": 7,
+      "skill": "listening",
+      "minutes": 7,
       "items": [
-        { "id": "tk-dg-l1", "band": "I-1", "type": "choice", "skillTag": "topik1-listening-answer", "points": 4, "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.", "audio": { "script": [{ "who": "남", "text": "우유 있어요?" }] },
-          "options": ["네, 우유가 있어요.", "네, 우유가 없어요.", "아니요, 우유예요.", "아니요, 우유를 좋아해요."], "answer": 0, "explain": "네 keeps the verb: 네, 우유가 있어요." },
-        { "id": "tk-dg-l2", "band": "I-1", "type": "choice", "skillTag": "topik1-listening-place", "points": 3, "prompt": "여기는 어디입니까? 알맞은 것을 고르십시오.", "audio": { "script": [{ "who": "여", "text": "이 사과 한 개에 얼마예요?" }, { "who": "남", "text": "천 원이에요. 다섯 개 사시면 사천 원에 드려요." }] },
-          "options": ["서점", "병원", "과일 가게", "학교"], "answer": 2, "explain": "Buying apples by the piece: a fruit shop." },
-        { "id": "tk-dg-l3", "band": "I-2", "type": "choice", "skillTag": "topik1-listening-match", "points": 3, "prompt": "다음을 듣고 대화 내용과 같은 것을 고르십시오.", "audio": { "script": [{ "who": "남", "text": "내일 시험이 몇 시에 시작해요?" }, { "who": "여", "text": "아홉 시요. 그런데 삼십 분 전까지 교실에 와야 해요." }] },
-          "options": ["시험은 여덟 시 반에 시작합니다.", "여덟 시 반까지 교실에 가야 합니다.", "시험은 오늘입니다.", "남자는 시험 시간을 압니다."], "answer": 1, "explain": "The test starts at nine, and students must arrive 30 minutes earlier: by 8:30." },
-        { "id": "tk-dg-l4", "band": "I-2", "type": "choice", "skillTag": "topik1-listening-thought", "points": 3, "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.", "audio": { "script": [{ "who": "남", "text": "주말에는 그냥 집에서 쉬고 싶어요." }, { "who": "여", "text": "주말에 집에만 있으면 더 피곤해요. 가까운 공원이라도 나가서 걷는 게 좋아요." }] },
-          "options": ["주말에는 집에서 쉬어야 합니다.", "주말에 밖에 나가서 걷는 것이 좋습니다.", "공원은 너무 멉니다.", "피곤하면 잠을 자야 합니다."], "answer": 1, "explain": "-는 게 좋아요: going out for a walk is better." },
-        { "id": "tk-dg-l5", "band": "II-3", "type": "choice", "skillTag": "topik2-listening-action", "points": 2, "prompt": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.", "audio": { "script": [{ "who": "남", "text": "손님이 오셨는데 회의실로 안내해 드릴까요?" }, { "who": "여", "text": "네, 그렇게 해 주세요. 저는 회의 자료를 챙겨서 바로 갈게요." }] },
-          "options": ["손님을 안내한다.", "회의 자료를 챙긴다.", "회의실을 예약한다.", "손님에게 전화한다."], "answer": 1, "explain": "He guides the guest; she gathers the documents first." },
-        { "id": "tk-dg-l6", "band": "II-4", "type": "choice", "skillTag": "topik2-listening-thought", "points": 2, "prompt": "다음을 듣고 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.", "audio": { "script": [{ "who": "남", "text": "요즘 일부러 휴대 전화 없이 산책을 해요." }, { "who": "여", "text": "불편하지 않아요?" }, { "who": "남", "text": "처음엔 불안했는데 알림에서 벗어나니까 오히려 생각이 정리돼요. 가끔은 연결을 끊는 시간이 필요하다고 봐요." }] },
-          "options": ["휴대 전화는 꼭 가지고 다녀야 한다.", "산책은 아침에 해야 한다.", "알림은 꼭 확인해야 한다.", "가끔은 휴대 전화에서 벗어나는 시간이 필요하다."], "answer": 3, "explain": "-다고 봐요 marks his view: we sometimes need time disconnected." }
+        {
+          "id": "tk-dg-l1",
+          "band": "I-1",
+          "type": "choice",
+          "skillTag": "topik1-listening-answer",
+          "points": 4,
+          "prompt": "다음을 듣고 물음에 맞는 대답을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "남",
+                "text": "우유 있어요?"
+              }
+            ]
+          },
+          "options": [
+            "네, 우유가 있어요.",
+            "네, 우유가 없어요.",
+            "아니요, 우유예요.",
+            "아니요, 우유를 좋아해요."
+          ],
+          "answer": 0,
+          "explain": "네 keeps the verb: 네, 우유가 있어요."
+        },
+        {
+          "id": "tk-dg-l2",
+          "band": "I-1",
+          "type": "choice",
+          "skillTag": "topik1-listening-place",
+          "points": 3,
+          "prompt": "여기는 어디입니까? 알맞은 것을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "여",
+                "text": "이 사과 한 개에 얼마예요?"
+              },
+              {
+                "who": "남",
+                "text": "천 원이에요. 다섯 개 사시면 사천 원에 드려요."
+              }
+            ]
+          },
+          "options": [
+            "서점",
+            "병원",
+            "과일 가게",
+            "학교"
+          ],
+          "answer": 2,
+          "explain": "Buying apples by the piece: a fruit shop."
+        },
+        {
+          "id": "tk-dg-l3",
+          "band": "I-2",
+          "type": "choice",
+          "skillTag": "topik1-listening-match",
+          "points": 3,
+          "prompt": "다음을 듣고 대화 내용과 같은 것을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "남",
+                "text": "내일 시험이 몇 시에 시작해요?"
+              },
+              {
+                "who": "여",
+                "text": "아홉 시요. 그런데 삼십 분 전까지 교실에 와야 해요."
+              }
+            ]
+          },
+          "options": [
+            "시험은 여덟 시 반에 시작합니다.",
+            "남자는 시험 시간을 압니다.",
+            "시험은 오늘입니다.",
+            "여덟 시 반까지 교실에 가야 합니다."
+          ],
+          "answer": 3,
+          "explain": "The test starts at nine, and students must arrive 30 minutes earlier: by 8:30."
+        },
+        {
+          "id": "tk-dg-l4",
+          "band": "I-2",
+          "type": "choice",
+          "skillTag": "topik1-listening-thought",
+          "points": 3,
+          "prompt": "다음을 듣고 여자의 중심 생각을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "남",
+                "text": "주말에는 그냥 집에서 쉬고 싶어요."
+              },
+              {
+                "who": "여",
+                "text": "주말에 집에만 있으면 더 피곤해요. 가까운 공원이라도 나가서 걷는 게 좋아요."
+              }
+            ]
+          },
+          "options": [
+            "주말에 밖에 나가서 걷는 것이 좋습니다.",
+            "주말에는 집에서 쉬어야 합니다.",
+            "공원은 너무 멉니다.",
+            "피곤하면 잠을 자야 합니다."
+          ],
+          "answer": 0,
+          "explain": "-는 게 좋아요: going out for a walk is better."
+        },
+        {
+          "id": "tk-dg-l5",
+          "band": "II-3",
+          "type": "choice",
+          "skillTag": "topik2-listening-action",
+          "points": 2,
+          "prompt": "다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "남",
+                "text": "손님이 오셨는데 회의실로 안내해 드릴까요?"
+              },
+              {
+                "who": "여",
+                "text": "네, 그렇게 해 주세요. 저는 회의 자료를 챙겨서 바로 갈게요."
+              }
+            ]
+          },
+          "options": [
+            "손님을 안내한다.",
+            "손님에게 전화한다.",
+            "회의실을 예약한다.",
+            "회의 자료를 챙긴다."
+          ],
+          "answer": 3,
+          "explain": "He guides the guest; she gathers the documents first."
+        },
+        {
+          "id": "tk-dg-l6",
+          "band": "II-4",
+          "type": "choice",
+          "skillTag": "topik2-listening-thought",
+          "points": 2,
+          "prompt": "다음을 듣고 남자의 중심 생각으로 가장 알맞은 것을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "남",
+                "text": "요즘 일부러 휴대 전화 없이 산책을 해요."
+              },
+              {
+                "who": "여",
+                "text": "불편하지 않아요?"
+              },
+              {
+                "who": "남",
+                "text": "처음엔 불안했는데 알림에서 벗어나니까 오히려 생각이 정리돼요. 가끔은 연결을 끊는 시간이 필요하다고 봐요."
+              }
+            ]
+          },
+          "options": [
+            "휴대 전화는 꼭 가지고 다녀야 한다.",
+            "산책은 아침에 해야 한다.",
+            "알림은 꼭 확인해야 한다.",
+            "가끔은 휴대 전화에서 벗어나는 시간이 필요하다."
+          ],
+          "answer": 3,
+          "explain": "-다고 봐요 marks his view: we sometimes need time disconnected."
+        }
       ]
     },
     {
-      "skill": "reading", "minutes": 13,
+      "skill": "reading",
+      "minutes": 13,
       "items": [
-        { "id": "tk-dg-r1", "band": "I-1", "type": "choice", "skillTag": "topik1-reading-topic", "points": 2, "prompt": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.", "passage": "저는 커피를 마십니다. 친구는 주스를 마십니다.",
-          "options": ["음식", "음료", "과일", "식당"], "answer": 1, "explain": "Coffee and juice are drinks: 음료." },
-        { "id": "tk-dg-r2", "band": "I-1", "type": "choice", "skillTag": "topik1-reading-blank", "points": 2, "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.", "passage": "저는 매일 아침 일곱 시에 (   ).",
-          "options": ["잡니다", "일어납니다", "쉽니다", "만납니다"], "answer": 1, "explain": "Seven in the morning, every day: you get up." },
-        { "id": "tk-dg-r3", "band": "I-1", "type": "choice", "skillTag": "topik1-reading-blank", "points": 2, "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.", "passage": "가방 안(   ) 책이 있습니다.",
-          "options": ["을", "에", "와", "로"], "answer": 1, "explain": "Location with 있다 takes 에: 가방 안에." },
-        { "id": "tk-dg-r4", "band": "I-2", "type": "choice", "skillTag": "topik1-reading-notice", "points": 3, "prompt": "다음을 읽고 맞지 않는 것을 고르십시오.", "notice": { "title": "수영 강습 안내", "lines": ["시간: 월, 수, 금 오전 7시~8시", "대상: 성인 초급", "수강료: 한 달 8만 원", "신청: 수영장 1층 안내 데스크"] },
-          "options": ["일주일에 세 번 수업이 있습니다.", "아침에 수업을 합니다.", "어린이도 신청할 수 있습니다.", "1층에서 신청합니다."], "answer": 2, "explain": "The class is for adults (성인) only." },
-        { "id": "tk-dg-r5", "band": "I-2", "type": "choice", "skillTag": "topik1-reading-match", "points": 3, "prompt": "다음의 내용과 같은 것을 고르십시오.", "passage": "저는 지난 방학에 처음으로 혼자 여행을 했습니다. 기차를 타고 경주에 갔습니다. 혼자라서 조금 심심했지만 마음대로 다닐 수 있어서 좋았습니다.",
-          "options": ["저는 친구와 여행했습니다.", "저는 경주에 비행기로 갔습니다.", "혼자 여행해서 원하는 곳에 갈 수 있었습니다.", "여행이 전혀 재미없었습니다."], "answer": 2, "explain": "마음대로 다닐 수 있어서: free to go where they wanted." },
-        { "id": "tk-dg-r6", "band": "I-2", "type": "choice", "skillTag": "topik1-reading-main", "points": 3, "prompt": "다음을 읽고 중심 생각을 고르십시오.", "passage": "저는 요즘 잠을 잘 못 잡니다. 그래서 자기 전에 따뜻한 우유를 마시고 휴대 전화를 보지 않기로 했습니다. 잠을 잘 자야 건강하게 생활할 수 있습니다.",
-          "options": ["건강하려면 잠을 잘 자야 합니다.", "우유는 맛있습니다.", "휴대 전화가 필요합니다.", "밤에 운동해야 합니다."], "answer": 0, "explain": "The general point in the last sentence: good sleep keeps you healthy." },
-        { "id": "tk-dg-r7", "band": "II-3", "type": "choice", "skillTag": "topik2-reading-grammar", "points": 2, "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.", "passage": "열심히 (   ) 결과가 좋지 않아서 실망했다.",
-          "options": ["준비했는데도", "준비하느라고", "준비하려고", "준비하자마자"], "answer": 0, "explain": "Despite preparing hard: -는데도 (even though)." },
-        { "id": "tk-dg-r8", "band": "II-3", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "notice": { "style": "ad", "body": "빨래 걱정 끝!\n세탁부터 건조까지 버튼 하나로" },
-          "options": ["청소기", "냉장고", "세탁기", "에어컨"], "answer": 2, "explain": "Washing and drying laundry: a washing machine." },
-        { "id": "tk-dg-r9", "band": "II-3", "type": "choice", "skillTag": "topik2-reading-graph", "points": 2, "prompt": "다음 그래프의 내용과 같은 것을 고르십시오.", "chart": { "type": "line", "title": "○○시 도서관 이용자 수", "unit": "만", "labels": ["2023년", "2024년", "2025년"], "series": [{ "values": [12, 15, 21] }], "source": "연습용 가상 자료" },
-          "options": ["이용자 수가 계속 줄었다.", "2025년에는 2023년보다 이용자가 9만 명 늘었다.", "2024년의 이용자 수가 가장 많다.", "이용자 수에 변화가 없다."], "answer": 1, "explain": "12만 to 21만: an increase of 9만 people." },
-        { "id": "tk-dg-r10", "band": "II-4", "type": "order", "skillTag": "topik2-reading-order", "points": 2, "prompt": "다음을 순서대로 맞게 배열한 것을 고르십시오.", "passage": "(가) 이 때문에 사람들은 걷는 대신 자동차를 이용하게 되었다.\n(나) 자동차가 늘면서 생활이 편리해졌다.\n(다) 하지만 걷는 시간이 줄면서 운동이 부족한 사람도 많아졌다.\n(라) 가까운 거리도 차를 타고 가는 경우가 많다.",
-          "options": ["(나)-(가)-(라)-(다)", "(나)-(다)-(가)-(라)", "(라)-(나)-(가)-(다)", "(라)-(가)-(나)-(다)"], "answer": 0, "explain": "More cars (나), so people drive instead of walking (가), even short trips (라), but less exercise (다)." },
-        { "id": "tk-dg-r11", "band": "II-4", "type": "choice", "skillTag": "topik2-reading-blank", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "passage": "사람들은 흔히 혼자 있는 시간을 외롭다고 생각한다. 그러나 혼자 있는 시간은 (   ). 다른 사람의 시선에서 벗어나 자신의 생각을 정리할 수 있기 때문이다.",
-          "options": ["낭비되는 시간이다", "빨리 끝내야 하는 시간이다", "자신을 돌아볼 수 있는 소중한 시간이다", "친구를 만나는 시간이다"], "answer": 2, "explain": "그러나 contrasts loneliness; the reason that follows (organising your thoughts) supports 'a precious time to reflect'." },
-        { "id": "tk-dg-r12", "band": "II-4", "type": "choice", "skillTag": "topik2-reading-headline", "points": 2, "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "passage": "개학 앞두고 문구 판매 '반짝'",
-          "options": ["문구 가격이 올랐다.", "개학이 미뤄졌다.", "문구점이 문을 닫았다.", "개학을 앞두고 문구 판매가 잠깐 크게 늘었다."], "answer": 3, "explain": "반짝 means a brief spike: stationery sales jumped before the new term." },
-        { "id": "tk-dg-r13", "band": "II-5", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "passage": "기술의 발전은 우리 삶을 편리하게 만들었다. 그러나 편리함에 익숙해질수록 스스로 해결하는 능력은 약해질 수 있다. 길 찾기 앱에 의존하다 보면 지도를 읽는 능력이 떨어지는 것처럼 말이다. 따라서 기술을 이용하되 그것에 지나치게 의존하지 않도록 균형을 찾는 지혜가 필요하다.",
-          "options": ["기술을 쓰지 말아야 한다.", "기술에 지나치게 의존하지 않도록 균형을 찾아야 한다.", "길 찾기 앱은 정확하다.", "기술 발전은 빠를수록 좋다."], "answer": 1, "explain": "The conclusion after 따라서: use technology, but in balance." },
-        { "id": "tk-dg-r14", "band": "II-5", "type": "choice", "skillTag": "topik2-reading-long", "points": 2, "prompt": "필자의 태도로 가장 알맞은 것을 고르십시오.", "passage": "최근 여러 지역에서 오래된 건물을 허물고 새 건물을 세우는 개발이 활발하다. 개발은 지역 경제를 살린다는 장점이 있다. 하지만 그 과정에서 지역의 역사와 기억을 담은 공간까지 사라지는 것은 안타까운 일이다. 오래된 건물을 고쳐 새로운 쓰임을 찾는 방법도 충분히 고려되어야 한다.",
-          "options": ["개발에 전적으로 찬성한다.", "모든 개발을 반대한다.", "새 건물이 더 아름답다고 강조한다.", "개발의 장점을 인정하면서도 오래된 공간을 살리는 방법을 함께 고려해야 한다고 본다."], "answer": 3, "explain": "The writer grants the benefit, regrets the loss, and asks that renovation also be considered." }
+        {
+          "id": "tk-dg-r1",
+          "band": "I-1",
+          "type": "choice",
+          "skillTag": "topik1-reading-topic",
+          "points": 2,
+          "prompt": "무엇에 대한 이야기입니까? 알맞은 것을 고르십시오.",
+          "passage": "저는 커피를 마십니다. 친구는 주스를 마십니다.",
+          "options": [
+            "음식",
+            "음료",
+            "과일",
+            "식당"
+          ],
+          "answer": 1,
+          "explain": "Coffee and juice are drinks: 음료."
+        },
+        {
+          "id": "tk-dg-r2",
+          "band": "I-1",
+          "type": "choice",
+          "skillTag": "topik1-reading-blank",
+          "points": 2,
+          "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.",
+          "passage": "저는 매일 아침 일곱 시에 (   ).",
+          "options": [
+            "잡니다",
+            "일어납니다",
+            "쉽니다",
+            "만납니다"
+          ],
+          "answer": 1,
+          "explain": "Seven in the morning, every day: you get up."
+        },
+        {
+          "id": "tk-dg-r3",
+          "band": "I-1",
+          "type": "choice",
+          "skillTag": "topik1-reading-blank",
+          "points": 2,
+          "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.",
+          "passage": "가방 안(   ) 책이 있습니다.",
+          "options": [
+            "을",
+            "에",
+            "와",
+            "로"
+          ],
+          "answer": 1,
+          "explain": "Location with 있다 takes 에: 가방 안에."
+        },
+        {
+          "id": "tk-dg-r4",
+          "band": "I-2",
+          "type": "choice",
+          "skillTag": "topik1-reading-notice",
+          "points": 3,
+          "prompt": "다음을 읽고 맞지 않는 것을 고르십시오.",
+          "notice": {
+            "title": "수영 강습 안내",
+            "lines": [
+              "시간: 월, 수, 금 오전 7시~8시",
+              "대상: 성인 초급",
+              "수강료: 한 달 8만 원",
+              "신청: 수영장 1층 안내 데스크"
+            ]
+          },
+          "options": [
+            "일주일에 세 번 수업이 있습니다.",
+            "아침에 수업을 합니다.",
+            "어린이도 신청할 수 있습니다.",
+            "1층에서 신청합니다."
+          ],
+          "answer": 2,
+          "explain": "The class is for adults (성인) only."
+        },
+        {
+          "id": "tk-dg-r5",
+          "band": "I-2",
+          "type": "choice",
+          "skillTag": "topik1-reading-match",
+          "points": 3,
+          "prompt": "다음의 내용과 같은 것을 고르십시오.",
+          "passage": "저는 지난 방학에 처음으로 혼자 여행을 했습니다. 기차를 타고 경주에 갔습니다. 혼자라서 조금 심심했지만 마음대로 다닐 수 있어서 좋았습니다.",
+          "options": [
+            "저는 친구와 여행했습니다.",
+            "저는 경주에 비행기로 갔습니다.",
+            "혼자 여행해서 원하는 곳에 갈 수 있었습니다.",
+            "여행이 전혀 재미없었습니다."
+          ],
+          "answer": 2,
+          "explain": "마음대로 다닐 수 있어서: free to go where they wanted."
+        },
+        {
+          "id": "tk-dg-r6",
+          "band": "I-2",
+          "type": "choice",
+          "skillTag": "topik1-reading-main",
+          "points": 3,
+          "prompt": "다음을 읽고 중심 생각을 고르십시오.",
+          "passage": "저는 요즘 잠을 잘 못 잡니다. 그래서 자기 전에 따뜻한 우유를 마시고 휴대 전화를 보지 않기로 했습니다. 잠을 잘 자야 건강하게 생활할 수 있습니다.",
+          "options": [
+            "건강하려면 잠을 잘 자야 합니다.",
+            "우유는 맛있습니다.",
+            "휴대 전화가 필요합니다.",
+            "밤에 운동해야 합니다."
+          ],
+          "answer": 0,
+          "explain": "The general point in the last sentence: good sleep keeps you healthy."
+        },
+        {
+          "id": "tk-dg-r7",
+          "band": "II-3",
+          "type": "choice",
+          "skillTag": "topik2-reading-grammar",
+          "points": 2,
+          "prompt": "(   )에 들어갈 가장 알맞은 것을 고르십시오.",
+          "passage": "열심히 (   ) 결과가 좋지 않아서 실망했다.",
+          "options": [
+            "준비했는데도",
+            "준비하느라고",
+            "준비하려고",
+            "준비하자마자"
+          ],
+          "answer": 0,
+          "explain": "Despite preparing hard: -는데도 (even though)."
+        },
+        {
+          "id": "tk-dg-r8",
+          "band": "II-3",
+          "type": "choice",
+          "skillTag": "topik2-reading-ads",
+          "points": 2,
+          "prompt": "다음은 무엇에 대한 글인지 고르십시오.",
+          "notice": {
+            "style": "ad",
+            "body": "빨래 걱정 끝!\n세탁부터 건조까지 버튼 하나로"
+          },
+          "options": [
+            "청소기",
+            "냉장고",
+            "세탁기",
+            "에어컨"
+          ],
+          "answer": 2,
+          "explain": "Washing and drying laundry: a washing machine."
+        },
+        {
+          "id": "tk-dg-r9",
+          "band": "II-3",
+          "type": "choice",
+          "skillTag": "topik2-reading-graph",
+          "points": 2,
+          "prompt": "다음 그래프의 내용과 같은 것을 고르십시오.",
+          "chart": {
+            "type": "line",
+            "title": "○○시 도서관 이용자 수",
+            "unit": "만",
+            "labels": [
+              "2023년",
+              "2024년",
+              "2025년"
+            ],
+            "series": [
+              {
+                "values": [
+                  12,
+                  15,
+                  21
+                ]
+              }
+            ],
+            "source": "연습용 가상 자료"
+          },
+          "options": [
+            "이용자 수가 계속 줄었다.",
+            "2025년에는 2023년보다 이용자가 9만 명 늘었다.",
+            "2024년의 이용자 수가 가장 많다.",
+            "이용자 수에 변화가 없다."
+          ],
+          "answer": 1,
+          "explain": "12만 to 21만: an increase of 9만 people."
+        },
+        {
+          "id": "tk-dg-r10",
+          "band": "II-4",
+          "type": "order",
+          "skillTag": "topik2-reading-order",
+          "points": 2,
+          "prompt": "다음을 순서대로 맞게 배열한 것을 고르십시오.",
+          "passage": "(가) 이 때문에 사람들은 걷는 대신 자동차를 이용하게 되었다.\n(나) 자동차가 늘면서 생활이 편리해졌다.\n(다) 하지만 걷는 시간이 줄면서 운동이 부족한 사람도 많아졌다.\n(라) 가까운 거리도 차를 타고 가는 경우가 많다.",
+          "options": [
+            "(나)-(가)-(라)-(다)",
+            "(나)-(다)-(가)-(라)",
+            "(라)-(나)-(가)-(다)",
+            "(라)-(가)-(나)-(다)"
+          ],
+          "answer": 0,
+          "explain": "More cars (나), so people drive instead of walking (가), even short trips (라), but less exercise (다)."
+        },
+        {
+          "id": "tk-dg-r11",
+          "band": "II-4",
+          "type": "choice",
+          "skillTag": "topik2-reading-blank",
+          "points": 2,
+          "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.",
+          "passage": "사람들은 흔히 혼자 있는 시간을 외롭다고 생각한다. 그러나 혼자 있는 시간은 (   ). 다른 사람의 시선에서 벗어나 자신의 생각을 정리할 수 있기 때문이다.",
+          "options": [
+            "낭비되는 시간이다",
+            "빨리 끝내야 하는 시간이다",
+            "자신을 돌아볼 수 있는 소중한 시간이다",
+            "친구를 만나는 시간이다"
+          ],
+          "answer": 2,
+          "explain": "그러나 contrasts loneliness; the reason that follows (organising your thoughts) supports 'a precious time to reflect'."
+        },
+        {
+          "id": "tk-dg-r12",
+          "band": "II-4",
+          "type": "choice",
+          "skillTag": "topik2-reading-headline",
+          "points": 2,
+          "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.",
+          "passage": "개학 앞두고 문구 판매 '반짝'",
+          "options": [
+            "문구 가격이 올랐다.",
+            "개학이 미뤄졌다.",
+            "문구점이 문을 닫았다.",
+            "개학을 앞두고 문구 판매가 잠깐 크게 늘었다."
+          ],
+          "answer": 3,
+          "explain": "반짝 means a brief spike: stationery sales jumped before the new term."
+        },
+        {
+          "id": "tk-dg-r13",
+          "band": "II-5",
+          "type": "choice",
+          "skillTag": "topik2-reading-main",
+          "points": 2,
+          "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.",
+          "passage": "기술의 발전은 우리 삶을 편리하게 만들었다. 그러나 편리함에 익숙해질수록 스스로 해결하는 능력은 약해질 수 있다. 길 찾기 앱에 의존하다 보면 지도를 읽는 능력이 떨어지는 것처럼 말이다. 따라서 기술을 이용하되 그것에 지나치게 의존하지 않도록 균형을 찾는 지혜가 필요하다.",
+          "options": [
+            "기술을 쓰지 말아야 한다.",
+            "기술에 지나치게 의존하지 않도록 균형을 찾아야 한다.",
+            "길 찾기 앱은 정확하다.",
+            "기술 발전은 빠를수록 좋다."
+          ],
+          "answer": 1,
+          "explain": "The conclusion after 따라서: use technology, but in balance."
+        },
+        {
+          "id": "tk-dg-r14",
+          "band": "II-5",
+          "type": "choice",
+          "skillTag": "topik2-reading-long",
+          "points": 2,
+          "prompt": "필자의 태도로 가장 알맞은 것을 고르십시오.",
+          "passage": "최근 여러 지역에서 오래된 건물을 허물고 새 건물을 세우는 개발이 활발하다. 개발은 지역 경제를 살린다는 장점이 있다. 하지만 그 과정에서 지역의 역사와 기억을 담은 공간까지 사라지는 것은 안타까운 일이다. 오래된 건물을 고쳐 새로운 쓰임을 찾는 방법도 충분히 고려되어야 한다.",
+          "options": [
+            "개발에 전적으로 찬성한다.",
+            "모든 개발을 반대한다.",
+            "새 건물이 더 아름답다고 강조한다.",
+            "개발의 장점을 인정하면서도 오래된 공간을 살리는 방법을 함께 고려해야 한다고 본다."
+          ],
+          "answer": 3,
+          "explain": "The writer grants the benefit, regrets the loss, and asks that renovation also be considered."
+        }
       ]
     }
   ]

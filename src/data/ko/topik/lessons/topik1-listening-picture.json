@@ -12,19 +12,70 @@
       "A scene from before or after the dialogue."
     ],
     "phrases": [
-      { "ko": "-아/어 주시겠어요?", "en": "would you (do it for me)?" }, { "ko": "찍다", "en": "to take (a photo)" },
-      { "ko": "꺼내다", "en": "to take out" }, { "ko": "같이 쓰다", "en": "to share (an umbrella)" },
-      { "ko": "어떤", "en": "which, what kind" }, { "ko": "송이", "en": "counter for flowers" }
+      {
+        "ko": "-아/어 주시겠어요?",
+        "en": "would you (do it for me)?"
+      },
+      {
+        "ko": "찍다",
+        "en": "to take (a photo)"
+      },
+      {
+        "ko": "꺼내다",
+        "en": "to take out"
+      },
+      {
+        "ko": "같이 쓰다",
+        "en": "to share (an umbrella)"
+      },
+      {
+        "ko": "어떤",
+        "en": "which, what kind"
+      },
+      {
+        "ko": "송이",
+        "en": "counter for flowers"
+      }
     ],
     "example": {
       "item": {
-        "id": "tk-t1lc-ex", "type": "picture", "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.", "promptEn": "Listen and choose the matching picture.",
-        "audio": { "script": [{ "who": "남", "text": "이 꽃은 얼마예요?" }, { "who": "여", "text": "한 송이에 삼천 원이에요." }, { "who": "남", "text": "그럼 다섯 송이 주세요." }] },
+        "id": "tk-t1lc-ex",
+        "type": "picture",
+        "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.",
+        "promptEn": "Listen and choose the matching picture.",
+        "audio": {
+          "script": [
+            {
+              "who": "남",
+              "text": "이 꽃은 얼마예요?"
+            },
+            {
+              "who": "여",
+              "text": "한 송이에 삼천 원이에요."
+            },
+            {
+              "who": "남",
+              "text": "그럼 다섯 송이 주세요."
+            }
+          ]
+        },
         "options": [
-          { "img": "tk-t1lc-ex-1.webp", "alt": "A man buying flowers from a woman at a flower shop counter" },
-          { "img": "tk-t1lc-ex-2.webp", "alt": "A man watering flowers in a garden" },
-          { "img": "tk-t1lc-ex-3.webp", "alt": "A woman giving a bouquet of flowers to a man" },
-          { "img": "tk-t1lc-ex-4.webp", "alt": "A man buying bread at a bakery" }
+          {
+            "img": "tk-t1lc-ex-1.webp",
+            "alt": "A man buying flowers from a woman at a flower shop counter"
+          },
+          {
+            "img": "tk-t1lc-ex-2.webp",
+            "alt": "A man watering flowers in a garden"
+          },
+          {
+            "img": "tk-t1lc-ex-3.webp",
+            "alt": "A woman in a coat at the front door of a house, handing a bouquet of flowers to a man as a gift"
+          },
+          {
+            "img": "tk-t1lc-ex-4.webp",
+            "alt": "A man buying bread at a bakery"
+          }
         ],
         "answer": 0,
         "explain": "He asks the price and buys five flowers: he is a customer at a flower shop."
@@ -37,45 +88,209 @@
     }
   },
   "items": [
-    { "id": "tk-t1lc-01", "type": "picture", "skillTag": "topik1-listening-picture", "points": 4, "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.", "promptEn": "Listen and choose the matching picture.",
-      "audio": { "script": [{ "who": "남", "text": "어서 오세요. 어떤 케이크를 찾으세요?" }, { "who": "여", "text": "딸기 케이크 하나 주세요. 친구 생일 선물이에요." }] },
+    {
+      "id": "tk-t1lc-01",
+      "type": "picture",
+      "skillTag": "topik1-listening-picture",
+      "points": 4,
+      "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.",
+      "promptEn": "Listen and choose the matching picture.",
+      "audio": {
+        "script": [
+          {
+            "who": "남",
+            "text": "어서 오세요. 어떤 케이크를 찾으세요?"
+          },
+          {
+            "who": "여",
+            "text": "딸기 케이크 하나 주세요. 친구 생일 선물이에요."
+          }
+        ]
+      },
       "options": [
-        { "img": "tk-t1lc-01-1.webp", "alt": "A woman baking a cake in a home kitchen" },
-        { "img": "tk-t1lc-01-2.webp", "alt": "A woman buying a strawberry cake from a man at a bakery counter" },
-        { "img": "tk-t1lc-01-3.webp", "alt": "A man and a woman eating cake at a café table" },
-        { "img": "tk-t1lc-01-4.webp", "alt": "A woman buying flowers at a flower shop" }
+        {
+          "img": "tk-t1lc-01-1.webp",
+          "alt": "A woman baking a cake in a home kitchen"
+        },
+        {
+          "img": "tk-t1lc-01-2.webp",
+          "alt": "A woman buying a strawberry cake from a man at a bakery counter"
+        },
+        {
+          "img": "tk-t1lc-01-3.webp",
+          "alt": "A man and a woman eating cake at a café table"
+        },
+        {
+          "img": "tk-t1lc-01-4.webp",
+          "alt": "A woman buying flowers at a flower shop"
+        }
       ],
       "answer": 1,
-      "explain": "The man greets a customer (어서 오세요) and she orders a strawberry cake: she is buying it at a bakery.", "vocab": [{ "ko": "딸기", "en": "strawberry" }, { "ko": "찾다", "en": "to look for" }] },
-    { "id": "tk-t1lc-02", "type": "picture", "skillTag": "topik1-listening-picture", "points": 4, "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.", "promptEn": "Listen and choose the matching picture.",
-      "audio": { "script": [{ "who": "남", "text": "저기요, 사진 좀 찍어 주시겠어요?" }, { "who": "여", "text": "네. 웃으세요. 하나, 둘, 셋!" }] },
+      "explain": "The man greets a customer (어서 오세요) and she orders a strawberry cake: she is buying it at a bakery.",
+      "vocab": [
+        {
+          "ko": "딸기",
+          "en": "strawberry"
+        },
+        {
+          "ko": "찾다",
+          "en": "to look for"
+        }
+      ]
+    },
+    {
+      "id": "tk-t1lc-02",
+      "type": "picture",
+      "skillTag": "topik1-listening-picture",
+      "points": 4,
+      "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.",
+      "promptEn": "Listen and choose the matching picture.",
+      "audio": {
+        "script": [
+          {
+            "who": "남",
+            "text": "저기요, 사진 좀 찍어 주시겠어요?"
+          },
+          {
+            "who": "여",
+            "text": "네. 웃으세요. 하나, 둘, 셋!"
+          }
+        ]
+      },
       "options": [
-        { "img": "tk-t1lc-02-1.webp", "alt": "A man taking a photo of a woman" },
-        { "img": "tk-t1lc-02-2.webp", "alt": "A man and a woman taking a selfie together" },
-        { "img": "tk-t1lc-02-3.webp", "alt": "A woman looking at a photo album" },
-        { "img": "tk-t1lc-02-4.webp", "alt": "A woman taking a photo of a man standing in front of a palace gate" }
+        {
+          "img": "tk-t1lc-02-1.webp",
+          "alt": "A man taking a photo of a woman"
+        },
+        {
+          "img": "tk-t1lc-02-2.webp",
+          "alt": "A man and a woman taking a selfie together"
+        },
+        {
+          "img": "tk-t1lc-02-3.webp",
+          "alt": "A woman looking at a photo album"
+        },
+        {
+          "img": "tk-t1lc-02-4.webp",
+          "alt": "A woman taking a photo of a man standing in front of a palace gate"
+        }
       ],
       "answer": 3,
-      "explain": "He asks her to take a photo for him (찍어 주시겠어요?), and she counts down: she holds the camera and he is in the picture.", "vocab": [{ "ko": "저기요", "en": "excuse me (to get attention)" }, { "ko": "웃다", "en": "to smile" }] },
-    { "id": "tk-t1lc-03", "type": "picture", "skillTag": "topik1-listening-picture", "points": 4, "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.", "promptEn": "Listen and choose the matching picture.",
-      "audio": { "script": [{ "who": "여", "text": "죄송하지만 저 위에 있는 책 좀 꺼내 주시겠어요?" }, { "who": "남", "text": "네, 이 책이요?" }, { "who": "여", "text": "네, 고맙습니다." }] },
+      "explain": "He asks her to take a photo for him (찍어 주시겠어요?), and she counts down: she holds the camera and he is in the picture.",
+      "vocab": [
+        {
+          "ko": "저기요",
+          "en": "excuse me (to get attention)"
+        },
+        {
+          "ko": "웃다",
+          "en": "to smile"
+        }
+      ]
+    },
+    {
+      "id": "tk-t1lc-03",
+      "type": "picture",
+      "skillTag": "topik1-listening-picture",
+      "points": 4,
+      "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.",
+      "promptEn": "Listen and choose the matching picture.",
+      "audio": {
+        "script": [
+          {
+            "who": "여",
+            "text": "죄송하지만 저 위에 있는 책 좀 꺼내 주시겠어요?"
+          },
+          {
+            "who": "남",
+            "text": "네, 이 책이요?"
+          },
+          {
+            "who": "여",
+            "text": "네, 고맙습니다."
+          }
+        ]
+      },
       "options": [
-        { "img": "tk-t1lc-03-1.webp", "alt": "A man reaching for a book on the top shelf and handing it to a woman" },
-        { "img": "tk-t1lc-03-2.webp", "alt": "A woman reading a book on a sofa" },
-        { "img": "tk-t1lc-03-3.webp", "alt": "A man paying for a book at a bookshop counter" },
-        { "img": "tk-t1lc-03-4.webp", "alt": "A woman putting books into her bag" }
+        {
+          "img": "tk-t1lc-03-1.webp",
+          "alt": "A man reaching for a book on the top shelf and handing it to a woman"
+        },
+        {
+          "img": "tk-t1lc-03-2.webp",
+          "alt": "A woman reading a book on a sofa"
+        },
+        {
+          "img": "tk-t1lc-03-3.webp",
+          "alt": "A man paying for a book at a bookshop counter"
+        },
+        {
+          "img": "tk-t1lc-03-4.webp",
+          "alt": "A woman putting books into her bag"
+        }
       ],
       "answer": 0,
-      "explain": "She asks him to take down a book from up high (저 위에 있는 책을 꺼내 주시겠어요?), and he does.", "vocab": [{ "ko": "위", "en": "top, above" }, { "ko": "꺼내다", "en": "to take out, take down" }] },
-    { "id": "tk-t1lc-04", "type": "picture", "skillTag": "topik1-listening-picture", "points": 4, "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.", "promptEn": "Listen and choose the matching picture.",
-      "audio": { "script": [{ "who": "남", "text": "비가 많이 오네요. 우산 같이 써요." }, { "who": "여", "text": "고마워요. 정말 다행이에요." }] },
+      "explain": "She asks him to take down a book from up high (저 위에 있는 책을 꺼내 주시겠어요?), and he does.",
+      "vocab": [
+        {
+          "ko": "위",
+          "en": "top, above"
+        },
+        {
+          "ko": "꺼내다",
+          "en": "to take out, take down"
+        }
+      ]
+    },
+    {
+      "id": "tk-t1lc-04",
+      "type": "picture",
+      "skillTag": "topik1-listening-picture",
+      "points": 4,
+      "prompt": "다음을 듣고 가장 알맞은 그림을 고르십시오.",
+      "promptEn": "Listen and choose the matching picture.",
+      "audio": {
+        "script": [
+          {
+            "who": "남",
+            "text": "비가 많이 오네요. 우산 같이 써요."
+          },
+          {
+            "who": "여",
+            "text": "고마워요. 정말 다행이에요."
+          }
+        ]
+      },
       "options": [
-        { "img": "tk-t1lc-04-1.webp", "alt": "A man and a woman running through the rain without an umbrella" },
-        { "img": "tk-t1lc-04-2.webp", "alt": "A woman handing an umbrella to a man at a front door" },
-        { "img": "tk-t1lc-04-3.webp", "alt": "A man and a woman walking together under one umbrella in the rain" },
-        { "img": "tk-t1lc-04-4.webp", "alt": "A man buying an umbrella in a shop" }
+        {
+          "img": "tk-t1lc-04-1.webp",
+          "alt": "A man and a woman running through the rain without an umbrella"
+        },
+        {
+          "img": "tk-t1lc-04-2.webp",
+          "alt": "A woman handing an umbrella to a man at a front door"
+        },
+        {
+          "img": "tk-t1lc-04-3.webp",
+          "alt": "A man and a woman walking together under one umbrella in the rain"
+        },
+        {
+          "img": "tk-t1lc-04-4.webp",
+          "alt": "A man buying an umbrella in a shop"
+        }
       ],
       "answer": 2,
-      "explain": "우산 같이 써요: let's share the umbrella. They walk together under one umbrella.", "vocab": [{ "ko": "우산을 쓰다", "en": "to use an umbrella" }, { "ko": "다행이다", "en": "to be a relief" }] }
+      "explain": "우산 같이 써요: let's share the umbrella. They walk together under one umbrella.",
+      "vocab": [
+        {
+          "ko": "우산을 쓰다",
+          "en": "to use an umbrella"
+        },
+        {
+          "ko": "다행이다",
+          "en": "to be a relief"
+        }
+      ]
+    }
   ]
 }
