@@ -1,35 +1,35 @@
 {
-  "_Item-DIjfVism.js": {
-    "file": "assets/Item-DIjfVism.js",
+  "_Item-Vv3d_OUc.js": {
+    "file": "assets/Item-Vv3d_OUc.js",
     "name": "Item",
     "imports": [
       "index.html",
-      "_useTopik-DcrXhajv.js",
-      "_i18n-ChO_vgIX.js",
+      "_useTopik-Bqa8btRq.js",
+      "_i18n-Da9sKWlh.js",
       "_react-D-Fs45tc.js",
-      "_data-Nptzxt7M.js",
-      "_Writing-BqeYjVdv.js"
+      "_data-BXeGiKBX.js",
+      "_Writing-D08qE5ww.js"
     ]
   },
-  "_PracticeRun-Dg0L1kLP.js": {
-    "file": "assets/PracticeRun-Dg0L1kLP.js",
+  "_PracticeRun-BDlILO5N.js": {
+    "file": "assets/PracticeRun-BDlILO5N.js",
     "name": "PracticeRun",
     "imports": [
       "_react-D-Fs45tc.js",
       "index.html",
-      "_useTopik-DcrXhajv.js",
-      "_i18n-ChO_vgIX.js",
-      "_Item-DIjfVism.js"
+      "_useTopik-Bqa8btRq.js",
+      "_i18n-Da9sKWlh.js",
+      "_Item-Vv3d_OUc.js"
     ]
   },
-  "_Shell-BIbaARUp.js": {
-    "file": "assets/Shell-BIbaARUp.js",
+  "_Shell-DhWsOf4w.js": {
+    "file": "assets/Shell-DhWsOf4w.js",
     "name": "Shell",
     "imports": [
       "index.html",
-      "_i18n-ChO_vgIX.js",
-      "_useTopik-DcrXhajv.js",
-      "_overlay-DIUe0ja3.js"
+      "_i18n-Da9sKWlh.js",
+      "_useTopik-Bqa8btRq.js",
+      "_overlay-BUGaLogp.js"
     ],
     "css": [
       "assets/Shell-_HSSy635.css"
@@ -39,24 +39,24 @@
     "file": "assets/Shell-_HSSy635.css",
     "src": "_Shell-_HSSy635.css"
   },
-  "_Writing-BqeYjVdv.js": {
-    "file": "assets/Writing-BqeYjVdv.js",
+  "_Writing-D08qE5ww.js": {
+    "file": "assets/Writing-D08qE5ww.js",
     "name": "Writing",
     "imports": [
       "_react-D-Fs45tc.js",
-      "_Shell-BIbaARUp.js",
-      "_useTopik-DcrXhajv.js",
-      "_i18n-ChO_vgIX.js",
+      "_Shell-DhWsOf4w.js",
+      "_useTopik-Bqa8btRq.js",
+      "_i18n-Da9sKWlh.js",
       "index.html"
     ]
   },
-  "_data-Nptzxt7M.js": {
-    "file": "assets/data-Nptzxt7M.js",
+  "_data-BXeGiKBX.js": {
+    "file": "assets/data-BXeGiKBX.js",
     "name": "data",
     "imports": [
-      "_i18n-ChO_vgIX.js",
-      "_overlay-DIUe0ja3.js",
-      "_Shell-BIbaARUp.js",
+      "_i18n-Da9sKWlh.js",
+      "_overlay-BUGaLogp.js",
+      "_Shell-DhWsOf4w.js",
       "index.html"
     ],
     "dynamicImports": [
@@ -104,19 +104,64 @@
       "src/data/ko/topik/tests/topik1-mock-a.json",
       "src/data/ko/topik/tests/topik1-mock-b.json",
       "src/data/ko/topik/tests/topik2-mock-a.json",
-      "src/data/ko/topik/tests/topik2-reading-sprint.json"
+      "src/data/ko/topik/tests/topik2-reading-sprint.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-answer.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-long.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-match.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-next.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-picture.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-place.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-thought.json",
+      "src/data/ko/topik/uz/lessons/topik1-listening-topic.json",
+      "src/data/ko/topik/uz/lessons/topik1-reading-blank.json",
+      "src/data/ko/topik/uz/lessons/topik1-reading-long.json",
+      "src/data/ko/topik/uz/lessons/topik1-reading-main.json",
+      "src/data/ko/topik/uz/lessons/topik1-reading-match.json",
+      "src/data/ko/topik/uz/lessons/topik1-reading-notice.json",
+      "src/data/ko/topik/uz/lessons/topik1-reading-order.json",
+      "src/data/ko/topik/uz/lessons/topik1-reading-topic.json",
+      "src/data/ko/topik/uz/lessons/topik2-listening-action.json",
+      "src/data/ko/topik/uz/lessons/topik2-listening-match.json",
+      "src/data/ko/topik/uz/lessons/topik2-listening-next.json",
+      "src/data/ko/topik/uz/lessons/topik2-listening-paired.json",
+      "src/data/ko/topik/uz/lessons/topik2-listening-picture.json",
+      "src/data/ko/topik/uz/lessons/topik2-listening-thought.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-ads.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-agree.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-blank.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-grammar.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-graph.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-headline.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-idiom.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-insert.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-linking.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-long.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-main.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-order.json",
+      "src/data/ko/topik/uz/lessons/topik2-reading-story.json",
+      "src/data/ko/topik/uz/lessons/topik2-writing-51.json",
+      "src/data/ko/topik/uz/lessons/topik2-writing-52.json",
+      "src/data/ko/topik/uz/lessons/topik2-writing-53.json",
+      "src/data/ko/topik/uz/lessons/topik2-writing-54.json",
+      "src/data/ko/topik/uz/lessons/topik2-writing-style.json",
+      "src/data/ko/topik/uz/lessons/topik2-writing-wongoji.json",
+      "src/data/ko/topik/uz/tests/diagnostic.json",
+      "src/data/ko/topik/uz/tests/topik1-mock-a.json",
+      "src/data/ko/topik/uz/tests/topik1-mock-b.json",
+      "src/data/ko/topik/uz/tests/topik2-mock-a.json",
+      "src/data/ko/topik/uz/tests/topik2-reading-sprint.json"
     ]
   },
-  "_dates-z9_vfiQU.js": {
-    "file": "assets/dates-z9_vfiQU.js",
+  "_dates-BOQh-ByQ.js": {
+    "file": "assets/dates-BOQh-ByQ.js",
     "name": "dates",
     "imports": [
-      "_Shell-BIbaARUp.js",
-      "_i18n-ChO_vgIX.js"
+      "_Shell-DhWsOf4w.js",
+      "_i18n-Da9sKWlh.js"
     ]
   },
-  "_i18n-ChO_vgIX.js": {
-    "file": "assets/i18n-ChO_vgIX.js",
+  "_i18n-Da9sKWlh.js": {
+    "file": "assets/i18n-Da9sKWlh.js",
     "name": "i18n",
     "imports": [
       "_react-D-Fs45tc.js"
@@ -126,34 +171,34 @@
     "file": "assets/motion-DZPubiKZ.js",
     "name": "motion"
   },
-  "_overlay-DIUe0ja3.js": {
-    "file": "assets/overlay-DIUe0ja3.js",
+  "_overlay-BUGaLogp.js": {
+    "file": "assets/overlay-BUGaLogp.js",
     "name": "overlay"
   },
   "_react-D-Fs45tc.js": {
     "file": "assets/react-D-Fs45tc.js",
     "name": "react"
   },
-  "_useTopik-DcrXhajv.js": {
-    "file": "assets/useTopik-DcrXhajv.js",
+  "_useTopik-Bqa8btRq.js": {
+    "file": "assets/useTopik-Bqa8btRq.js",
     "name": "useTopik",
     "imports": [
       "_react-D-Fs45tc.js",
-      "_i18n-ChO_vgIX.js"
+      "_i18n-Da9sKWlh.js"
     ]
   },
   "index.html": {
-    "file": "assets/index-Bsb1GARq.js",
+    "file": "assets/index-B2NY9CMJ.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_react-D-Fs45tc.js",
-      "_i18n-ChO_vgIX.js",
+      "_i18n-Da9sKWlh.js",
       "_motion-DZPubiKZ.js"
     ],
     "dynamicImports": [
-      "_useTopik-DcrXhajv.js",
+      "_useTopik-Bqa8btRq.js",
       "src/components/WordField.jsx",
       "src/lib/pageMetadata.js",
       "src/topik/Hub.jsx",
@@ -179,7 +224,7 @@
     "src": "node_modules/@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2"
   },
   "src/components/WordField.jsx": {
-    "file": "assets/WordField-vNcHcoLu.js",
+    "file": "assets/WordField-DKtWyiOe.js",
     "name": "WordField",
     "src": "src/components/WordField.jsx",
     "isDynamicEntry": true,
@@ -441,13 +486,13 @@
     "isDynamicEntry": true
   },
   "src/data/ko/topik/tests/topik1-mock-b.json": {
-    "file": "assets/topik1-mock-b-BEufB4G2.js",
+    "file": "assets/topik1-mock-b-C0WVhk9E.js",
     "name": "topik1-mock-b",
     "src": "src/data/ko/topik/tests/topik1-mock-b.json",
     "isDynamicEntry": true
   },
   "src/data/ko/topik/tests/topik2-mock-a.json": {
-    "file": "assets/topik2-mock-a-4rsZjLDV.js",
+    "file": "assets/topik2-mock-a-BRlJm4Zs.js",
     "name": "topik2-mock-a",
     "src": "src/data/ko/topik/tests/topik2-mock-a.json",
     "isDynamicEntry": true
@@ -458,155 +503,425 @@
     "src": "src/data/ko/topik/tests/topik2-reading-sprint.json",
     "isDynamicEntry": true
   },
+  "src/data/ko/topik/uz/lessons/topik1-listening-answer.json": {
+    "file": "assets/topik1-listening-answer-BOynAxXP.js",
+    "name": "topik1-listening-answer",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-answer.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-listening-long.json": {
+    "file": "assets/topik1-listening-long-DdnTOrBL.js",
+    "name": "topik1-listening-long",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-long.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-listening-match.json": {
+    "file": "assets/topik1-listening-match-Dsjt1pKm.js",
+    "name": "topik1-listening-match",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-match.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-listening-next.json": {
+    "file": "assets/topik1-listening-next-DGSl0wKz.js",
+    "name": "topik1-listening-next",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-next.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-listening-picture.json": {
+    "file": "assets/topik1-listening-picture-gKOtJguM.js",
+    "name": "topik1-listening-picture",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-picture.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-listening-place.json": {
+    "file": "assets/topik1-listening-place-DPEsVT9v.js",
+    "name": "topik1-listening-place",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-place.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-listening-thought.json": {
+    "file": "assets/topik1-listening-thought-ULGSUqYx.js",
+    "name": "topik1-listening-thought",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-thought.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-listening-topic.json": {
+    "file": "assets/topik1-listening-topic-BCXg2_7L.js",
+    "name": "topik1-listening-topic",
+    "src": "src/data/ko/topik/uz/lessons/topik1-listening-topic.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-reading-blank.json": {
+    "file": "assets/topik1-reading-blank-BDdkOHDW.js",
+    "name": "topik1-reading-blank",
+    "src": "src/data/ko/topik/uz/lessons/topik1-reading-blank.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-reading-long.json": {
+    "file": "assets/topik1-reading-long-D7WZ8GEv.js",
+    "name": "topik1-reading-long",
+    "src": "src/data/ko/topik/uz/lessons/topik1-reading-long.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-reading-main.json": {
+    "file": "assets/topik1-reading-main-Dc7l5JV8.js",
+    "name": "topik1-reading-main",
+    "src": "src/data/ko/topik/uz/lessons/topik1-reading-main.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-reading-match.json": {
+    "file": "assets/topik1-reading-match-nCnd3o-n.js",
+    "name": "topik1-reading-match",
+    "src": "src/data/ko/topik/uz/lessons/topik1-reading-match.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-reading-notice.json": {
+    "file": "assets/topik1-reading-notice-C0IzmcUY.js",
+    "name": "topik1-reading-notice",
+    "src": "src/data/ko/topik/uz/lessons/topik1-reading-notice.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-reading-order.json": {
+    "file": "assets/topik1-reading-order-CGPpexeL.js",
+    "name": "topik1-reading-order",
+    "src": "src/data/ko/topik/uz/lessons/topik1-reading-order.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik1-reading-topic.json": {
+    "file": "assets/topik1-reading-topic-CGl0dzKT.js",
+    "name": "topik1-reading-topic",
+    "src": "src/data/ko/topik/uz/lessons/topik1-reading-topic.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-listening-action.json": {
+    "file": "assets/topik2-listening-action-DusJJREG.js",
+    "name": "topik2-listening-action",
+    "src": "src/data/ko/topik/uz/lessons/topik2-listening-action.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-listening-match.json": {
+    "file": "assets/topik2-listening-match-mre05WKv.js",
+    "name": "topik2-listening-match",
+    "src": "src/data/ko/topik/uz/lessons/topik2-listening-match.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-listening-next.json": {
+    "file": "assets/topik2-listening-next-C7JvWgiH.js",
+    "name": "topik2-listening-next",
+    "src": "src/data/ko/topik/uz/lessons/topik2-listening-next.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-listening-paired.json": {
+    "file": "assets/topik2-listening-paired-uoFxYlkR.js",
+    "name": "topik2-listening-paired",
+    "src": "src/data/ko/topik/uz/lessons/topik2-listening-paired.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-listening-picture.json": {
+    "file": "assets/topik2-listening-picture-djqDxawe.js",
+    "name": "topik2-listening-picture",
+    "src": "src/data/ko/topik/uz/lessons/topik2-listening-picture.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-listening-thought.json": {
+    "file": "assets/topik2-listening-thought-CWfilPGM.js",
+    "name": "topik2-listening-thought",
+    "src": "src/data/ko/topik/uz/lessons/topik2-listening-thought.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-ads.json": {
+    "file": "assets/topik2-reading-ads-BQtTgB48.js",
+    "name": "topik2-reading-ads",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-ads.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-agree.json": {
+    "file": "assets/topik2-reading-agree-CbB3xYI_.js",
+    "name": "topik2-reading-agree",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-agree.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-blank.json": {
+    "file": "assets/topik2-reading-blank-CFgV9lmd.js",
+    "name": "topik2-reading-blank",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-blank.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-grammar.json": {
+    "file": "assets/topik2-reading-grammar-pFSWoTKb.js",
+    "name": "topik2-reading-grammar",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-grammar.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-graph.json": {
+    "file": "assets/topik2-reading-graph-Cv9tZddB.js",
+    "name": "topik2-reading-graph",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-graph.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-headline.json": {
+    "file": "assets/topik2-reading-headline-Dc4x7rRW.js",
+    "name": "topik2-reading-headline",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-headline.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-idiom.json": {
+    "file": "assets/topik2-reading-idiom-Bxr703Yf.js",
+    "name": "topik2-reading-idiom",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-idiom.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-insert.json": {
+    "file": "assets/topik2-reading-insert-DI0gkhiK.js",
+    "name": "topik2-reading-insert",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-insert.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-linking.json": {
+    "file": "assets/topik2-reading-linking-CNWiKUC8.js",
+    "name": "topik2-reading-linking",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-linking.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-long.json": {
+    "file": "assets/topik2-reading-long-BDelq_Y_.js",
+    "name": "topik2-reading-long",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-long.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-main.json": {
+    "file": "assets/topik2-reading-main-BUdhe0_D.js",
+    "name": "topik2-reading-main",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-main.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-order.json": {
+    "file": "assets/topik2-reading-order-Bqx29RuF.js",
+    "name": "topik2-reading-order",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-order.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-reading-story.json": {
+    "file": "assets/topik2-reading-story-sQKdRqOb.js",
+    "name": "topik2-reading-story",
+    "src": "src/data/ko/topik/uz/lessons/topik2-reading-story.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-writing-51.json": {
+    "file": "assets/topik2-writing-51-DHysgbVh.js",
+    "name": "topik2-writing-51",
+    "src": "src/data/ko/topik/uz/lessons/topik2-writing-51.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-writing-52.json": {
+    "file": "assets/topik2-writing-52-BiM7iatW.js",
+    "name": "topik2-writing-52",
+    "src": "src/data/ko/topik/uz/lessons/topik2-writing-52.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-writing-53.json": {
+    "file": "assets/topik2-writing-53-CywsNF5c.js",
+    "name": "topik2-writing-53",
+    "src": "src/data/ko/topik/uz/lessons/topik2-writing-53.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-writing-54.json": {
+    "file": "assets/topik2-writing-54-Cc8MXvOp.js",
+    "name": "topik2-writing-54",
+    "src": "src/data/ko/topik/uz/lessons/topik2-writing-54.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-writing-style.json": {
+    "file": "assets/topik2-writing-style-DmP2URQo.js",
+    "name": "topik2-writing-style",
+    "src": "src/data/ko/topik/uz/lessons/topik2-writing-style.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/lessons/topik2-writing-wongoji.json": {
+    "file": "assets/topik2-writing-wongoji-qFyXc6Gu.js",
+    "name": "topik2-writing-wongoji",
+    "src": "src/data/ko/topik/uz/lessons/topik2-writing-wongoji.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/tests/diagnostic.json": {
+    "file": "assets/diagnostic-B8JptNfn.js",
+    "name": "diagnostic",
+    "src": "src/data/ko/topik/uz/tests/diagnostic.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/tests/topik1-mock-a.json": {
+    "file": "assets/topik1-mock-a-B-Js7IJv.js",
+    "name": "topik1-mock-a",
+    "src": "src/data/ko/topik/uz/tests/topik1-mock-a.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/tests/topik1-mock-b.json": {
+    "file": "assets/topik1-mock-b-C-OyGl4O.js",
+    "name": "topik1-mock-b",
+    "src": "src/data/ko/topik/uz/tests/topik1-mock-b.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/tests/topik2-mock-a.json": {
+    "file": "assets/topik2-mock-a-CmNlWPTe.js",
+    "name": "topik2-mock-a",
+    "src": "src/data/ko/topik/uz/tests/topik2-mock-a.json",
+    "isDynamicEntry": true
+  },
+  "src/data/ko/topik/uz/tests/topik2-reading-sprint.json": {
+    "file": "assets/topik2-reading-sprint-BR0ueSEI.js",
+    "name": "topik2-reading-sprint",
+    "src": "src/data/ko/topik/uz/tests/topik2-reading-sprint.json",
+    "isDynamicEntry": true
+  },
   "src/lib/pageMetadata.js": {
-    "file": "assets/pageMetadata-B4ElY9ot.js",
+    "file": "assets/pageMetadata--Pcexl15.js",
     "name": "pageMetadata",
     "src": "src/lib/pageMetadata.js",
     "isDynamicEntry": true,
     "imports": [
-      "_overlay-DIUe0ja3.js",
-      "_i18n-ChO_vgIX.js",
+      "_overlay-BUGaLogp.js",
+      "_i18n-Da9sKWlh.js",
       "index.html"
     ]
   },
   "src/topik/Guide.jsx": {
-    "file": "assets/Guide-ChOlPHwb.js",
+    "file": "assets/Guide-CgiDIPgJ.js",
     "name": "Guide",
     "src": "src/topik/Guide.jsx",
     "isDynamicEntry": true,
     "imports": [
-      "_Shell-BIbaARUp.js",
-      "_dates-z9_vfiQU.js",
-      "_data-Nptzxt7M.js",
-      "_i18n-ChO_vgIX.js",
+      "_Shell-DhWsOf4w.js",
+      "_dates-BOQh-ByQ.js",
+      "_data-BXeGiKBX.js",
+      "_i18n-Da9sKWlh.js",
       "index.html"
     ]
   },
   "src/topik/Hub.jsx": {
-    "file": "assets/Hub-e12CapDT.js",
+    "file": "assets/Hub-DAN7yJgn.js",
     "name": "Hub",
     "src": "src/topik/Hub.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_Shell-BIbaARUp.js",
-      "_useTopik-DcrXhajv.js",
-      "_data-Nptzxt7M.js",
-      "_i18n-ChO_vgIX.js",
-      "_dates-z9_vfiQU.js"
+      "_Shell-DhWsOf4w.js",
+      "_useTopik-Bqa8btRq.js",
+      "_data-BXeGiKBX.js",
+      "_i18n-Da9sKWlh.js",
+      "_dates-BOQh-ByQ.js"
     ]
   },
   "src/topik/Lesson.jsx": {
-    "file": "assets/Lesson-DG1Ck9pv.js",
+    "file": "assets/Lesson-BsAHRpmy.js",
     "name": "Lesson",
     "src": "src/topik/Lesson.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-D-Fs45tc.js",
       "index.html",
-      "_useTopik-DcrXhajv.js",
-      "_data-Nptzxt7M.js",
-      "_i18n-ChO_vgIX.js",
-      "_Item-DIjfVism.js",
-      "_PracticeRun-Dg0L1kLP.js",
-      "_Shell-BIbaARUp.js"
+      "_useTopik-Bqa8btRq.js",
+      "_data-BXeGiKBX.js",
+      "_i18n-Da9sKWlh.js",
+      "_Item-Vv3d_OUc.js",
+      "_PracticeRun-BDlILO5N.js",
+      "_Shell-DhWsOf4w.js"
     ]
   },
   "src/topik/Notebook.jsx": {
-    "file": "assets/Notebook-DLdUd9U2.js",
+    "file": "assets/Notebook-DecyspC6.js",
     "name": "Notebook",
     "src": "src/topik/Notebook.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-D-Fs45tc.js",
       "index.html",
-      "_useTopik-DcrXhajv.js",
-      "_data-Nptzxt7M.js",
-      "_Item-DIjfVism.js",
-      "_PracticeRun-Dg0L1kLP.js",
-      "_Shell-BIbaARUp.js",
-      "_i18n-ChO_vgIX.js"
+      "_useTopik-Bqa8btRq.js",
+      "_data-BXeGiKBX.js",
+      "_Item-Vv3d_OUc.js",
+      "_PracticeRun-BDlILO5N.js",
+      "_Shell-DhWsOf4w.js",
+      "_i18n-Da9sKWlh.js"
     ]
   },
   "src/topik/Plan.jsx": {
-    "file": "assets/Plan-11JU2WRd.js",
+    "file": "assets/Plan-D_ay7rjo.js",
     "name": "Plan",
     "src": "src/topik/Plan.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_Shell-BIbaARUp.js",
-      "_useTopik-DcrXhajv.js",
-      "_data-Nptzxt7M.js",
-      "_dates-z9_vfiQU.js",
-      "_i18n-ChO_vgIX.js"
+      "_Shell-DhWsOf4w.js",
+      "_useTopik-Bqa8btRq.js",
+      "_data-BXeGiKBX.js",
+      "_dates-BOQh-ByQ.js",
+      "_i18n-Da9sKWlh.js"
     ]
   },
   "src/topik/Resources.jsx": {
-    "file": "assets/Resources-BG-OdI-J.js",
+    "file": "assets/Resources-Cx6KEfX6.js",
     "name": "Resources",
     "src": "src/topik/Resources.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-D-Fs45tc.js",
-      "_Shell-BIbaARUp.js",
-      "_i18n-ChO_vgIX.js",
+      "_Shell-DhWsOf4w.js",
+      "_i18n-Da9sKWlh.js",
       "index.html"
     ]
   },
   "src/topik/TestRun.jsx": {
-    "file": "assets/TestRun-psQU4o-d.js",
+    "file": "assets/TestRun-G3xFrqYi.js",
     "name": "TestRun",
     "src": "src/topik/TestRun.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-D-Fs45tc.js",
       "index.html",
-      "_Shell-BIbaARUp.js",
-      "_useTopik-DcrXhajv.js",
-      "_data-Nptzxt7M.js",
-      "_i18n-ChO_vgIX.js",
-      "_Item-DIjfVism.js"
+      "_Shell-DhWsOf4w.js",
+      "_useTopik-Bqa8btRq.js",
+      "_data-BXeGiKBX.js",
+      "_i18n-Da9sKWlh.js",
+      "_Item-Vv3d_OUc.js"
     ]
   },
   "src/topik/Tests.jsx": {
-    "file": "assets/Tests-B5mTRyXo.js",
+    "file": "assets/Tests-bqNPPfU5.js",
     "name": "Tests",
     "src": "src/topik/Tests.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_useTopik-DcrXhajv.js",
-      "_data-Nptzxt7M.js",
-      "_Shell-BIbaARUp.js",
-      "_i18n-ChO_vgIX.js"
+      "_useTopik-Bqa8btRq.js",
+      "_data-BXeGiKBX.js",
+      "_Shell-DhWsOf4w.js",
+      "_i18n-Da9sKWlh.js"
     ]
   },
   "src/topik/Track.jsx": {
-    "file": "assets/Track-ttCirYB8.js",
+    "file": "assets/Track-CBFlilGZ.js",
     "name": "Track",
     "src": "src/topik/Track.jsx",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_Shell-BIbaARUp.js",
-      "_useTopik-DcrXhajv.js",
-      "_data-Nptzxt7M.js",
-      "_i18n-ChO_vgIX.js"
+      "_Shell-DhWsOf4w.js",
+      "_useTopik-Bqa8btRq.js",
+      "_data-BXeGiKBX.js",
+      "_i18n-Da9sKWlh.js"
     ]
   },
   "src/topik/WongojiPage.jsx": {
-    "file": "assets/WongojiPage-B1p4gTWO.js",
+    "file": "assets/WongojiPage-DSVAvZAx.js",
     "name": "WongojiPage",
     "src": "src/topik/WongojiPage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_react-D-Fs45tc.js",
       "index.html",
-      "_Shell-BIbaARUp.js",
-      "_useTopik-DcrXhajv.js",
-      "_Writing-BqeYjVdv.js",
-      "_i18n-ChO_vgIX.js"
+      "_Shell-DhWsOf4w.js",
+      "_useTopik-Bqa8btRq.js",
+      "_Writing-D08qE5ww.js",
+      "_i18n-Da9sKWlh.js"
     ]
   }
 }
