@@ -1,0 +1,120 @@
+{
+  "teach": {
+    "tests": "46–48-savollarda muallifning asosiy fikri (중심 생각) soʻraladi. Muallif avval vaziyatni tasvirlaydi, keyin oʻz fikri, istagi yoki qarorini bildiradi. Chalgʻituvchi variantlar vaziyatdagi ayrim tafsilotlarni takrorlaydi.",
+    "method": [
+      "Matnni oxirigacha oʻqing. Asosiy fikr odatda oxirgi gapda keladi.",
+      "Fikrni ifodalovchi shakllarga eʼtibor bering: -고 싶다 («xohlamoq»), -아야 하다 («kerak»), -는 것이 좋다 («… qilgan yaxshi»), -겠다 («… qilaman»).",
+      "Oʻsha gapning mazmunini boshqa soʻzlar bilan beradigan variantni tanlang. Biror tafsilotni takrorlashning oʻzi yetarli emas."
+    ],
+    "traps": [
+      "Matnda toʻgʻri keltirilgan, ammo asosiy fikrni bermaydigan tafsilotlar.",
+      "Muallifning soʻzlari bilan unga teskari fikr bildirilgan variant.",
+      "Oʻrinli tuyulsa ham, matnda asosi yoʻq maslahat."
+    ],
+    "phrases": [
+      {
+        "en": "asosiy fikr"
+      },
+      {
+        "en": "… qilishni xohlamoq"
+      },
+      {
+        "en": "… qilish kerak"
+      },
+      {
+        "en": "… qilgan yaxshi"
+      },
+      {
+        "en": "… qilishim kerak (qaror)"
+      },
+      {
+        "en": "shuning uchun"
+      },
+      {
+        "en": "kamaytirmoq"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Muallifning asosiy fikrini tanlang.",
+        "explain": "Muallif hatto band kunlarida ham ertalabki mashqqa vaqt ajratadi. 빼놓지 않습니다 uni biror kun ham kanda qilmasligini anglatadi."
+      },
+      "walkthrough": [
+        "Vaziyat: ertalabki mashq kun boʻyi tetiklik beradi.",
+        "Oxirgi gap: 바빠도 아침 운동은 꼭 합니다 — «Band boʻlsam ham ertalab albatta mashq qilaman».",
+        "① muallifning odatini ifodalaydi. ② da kech turishi aytilgan, ③ da kechqurun mashq qilish tavsiya etilgan, ④ da esa band kunlari mashqni oʻtkazib yuborish taklif qilingan."
+      ]
+    }
+  },
+  "items": {
+    "tk-t1ri-01": {
+      "promptEn": "Muallifning asosiy fikrini tanlang.",
+      "explain": "Qaror oxirgi gapda: 보는 시간을 줄여야겠습니다 — «Koʻrishga sarflaydigan vaqtimni kamaytirishim kerak». ② ham shu mazmunni beradi.",
+      "vocab": [
+        {
+          "en": "kamaytirmoq"
+        },
+        {
+          "en": "kamroq"
+        }
+      ]
+    },
+    "tk-t1ri-02": {
+      "promptEn": "Muallifning asosiy fikrini tanlang.",
+      "explain": "-고 싶습니다 istakni bildiradi. Muallifning asosiy fikri doʻstidan ovqat pishirishni oʻrganish istagidir.",
+      "vocab": [
+        {
+          "en": "ovqat pishirish"
+        },
+        {
+          "en": "oʻrganmoq"
+        }
+      ]
+    },
+    "tk-t1ri-03": {
+      "promptEn": "Muallifning asosiy fikrini tanlang.",
+      "explain": "Asosiy fikr 다른 사람을 생각해야 합니다 («boshqalarni ham oʻylash kerak») degan gapda. 배려하다 «boshqalarni oʻylab ish tutmoq» degani.",
+      "vocab": [
+        {
+          "en": "tinch, sokin"
+        },
+        {
+          "en": "boshqalarni oʻylab ish tutmoq"
+        }
+      ]
+    },
+    "tk-t1ri-04": {
+      "promptEn": "Muallifning asosiy fikrini tanlang.",
+      "explain": "Muallif suratlarni yaxshi koʻradi, chunki ular xotiralarni yodga soladi (기억이 떠오르다). ② shu fikrni ifodalaydi.",
+      "vocab": [
+        {
+          "en": "xotira"
+        },
+        {
+          "en": "yodga tushmoq"
+        }
+      ]
+    },
+    "tk-t1ri-05": {
+      "promptEn": "Muallifning asosiy fikrini tanlang.",
+      "explain": "그래서 dan keyingi xulosa shuki, seriallar orqali oʻrganish qiziqarli hamda foydali.",
+      "vocab": [
+        {
+          "en": "foyda bermoq"
+        }
+      ]
+    },
+    "tk-t1ri-06": {
+      "promptEn": "Muallifning asosiy fikrini tanlang.",
+      "explain": "Asosiy fikr oxirgi gapda bevosita -는 것이 좋습니다 shakli bilan ifodalangan.",
+      "vocab": [
+        {
+          "en": "kerak boʻlmoq"
+        },
+        {
+          "en": "narsa, buyum"
+        }
+      ]
+    }
+  }
+}

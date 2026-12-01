@@ -1,0 +1,175 @@
+{
+  "teach": {
+    "tests": "Eʼlon qilingan 91-, 96- va 102-imtihonlarda 49–70-savollarning aksariyati juft boʻlib, bir matnga tayanadi. 57- va 58-savollarning har birida tartibga keltirish uchun alohida gaplar toʻplami beriladi. Boshqa topshiriqlarda boʻsh joyni toʻldirish, mavzuni aniqlash (52-savol), gapni joylashtirish, muallifning maqsadini topish, tafsilotni tekshirish yoki matnga tayangan xulosa chiqarish (70-savol) soʻraladi.",
+    "method": [
+      "Ikki savolga bitta matn berilgan boʻlsa, matndan oldin ikkala savolni ham oʻqing. Mavzuni topish uchun butun matnni qamrab oladigan fikrni izlang. Xulosa soʻralganida qaysi variantni tafsilotlar asoslashini tekshiring.",
+      "Boʻsh joydan oldingi va keyingi gapni oʻqing. Qaysi bogʻlovchi yoki soʻz mos kelishini ular koʻrsatadi.",
+      "Muallif nima maqsadda yozgani soʻralsa, iltimos yoki xabarni toping. -(으)려고 bilan tugagan variantlar maqsadni izohlaydi.",
+      "Gap qayerga mos kelishini aniqlash uchun undagi oldingi fikrga ishora qiladigan soʻzni toping (이유, 그래서, 이렇게)."
+    ],
+    "traps": [
+      "Matndagi soʻzlarni ishlatib, ularning maʼnosini oʻzgartiradigan variantlar.",
+      "Muallifning nima sababdan yozganini tushuntirmay, faqat bir tafsilotni keltiradigan variantlar.",
+      "Birinchi qiyin boʻsh joyga koʻp vaqt sarflasangiz, keyingi matnlarga vaqt yetmay qolishi mumkin."
+    ],
+    "phrases": [
+      {
+        "en": "… qilish uchun (maqsad)"
+      },
+      {
+        "en": "menga aytib bera olasizmi?"
+      },
+      {
+        "en": "bilishni istamoq, qiziqmoq"
+      },
+      {
+        "en": "dili ogʻrimoq, ranjimoq"
+      },
+      {
+        "en": "taʼsirlanmoq"
+      },
+      {
+        "en": "sabab"
+      },
+      {
+        "en": "yashirincha"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Boʻsh joyga eng mos bogʻlovchini tanlang.",
+        "explain": "Ishga borish yoʻli qisqargani tufayli ertalab koʻproq vaqt qoladi. Ikkinchi gap natijani bildiradi, shuning uchun 그래서 mos keladi."
+      },
+      "walkthrough": [
+        "Boʻsh joydan oldin: endi piyoda borishga atigi oʻn daqiqa ketadi.",
+        "Boʻsh joydan keyin: ertalab vaqtim koʻproq.",
+        "Avval sabab, keyin natija kelgan. Mos javob 그래서. 그런데 va 그러나 qarama-qarshilikni, 그러면 esa shartni bildiradi."
+      ]
+    }
+  },
+  "items": {
+    "tk-t1rl-01": {
+      "promptEn": "Maria bu matnni nima maqsadda yozgan?",
+      "explain": "U ikkita savol beryapti: qachongacha ariza topshirish mumkin (알려 주시겠습니까?) va oʻqish qancha turadi (궁금합니다)?",
+      "vocab": [
+        {
+          "en": "ariza topshirish muddati"
+        },
+        {
+          "en": "oʻqish toʻlovi"
+        }
+      ]
+    },
+    "tk-t1rl-02": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "다음 학기에 한국어 수업을 듣고 싶은 iborasidan u kelasi semestrda koreys tili darsiga qatnashmoqchi ekanini bilamiz. U sanalarni topa olmagan va toʻlov miqdorini bilmaydi.",
+      "vocab": [
+        {
+          "en": "oʻquv davri, semestr"
+        }
+      ]
+    },
+    "tk-t1rl-03": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Tugʻilgan kuningizda hech kim xabar olmasa, biroz ranjiysiz: 서운했습니다. Kutilmagan ziyofat haqida esa keyin bilasiz.",
+      "vocab": [
+        {
+          "en": "dili ogʻrimoq, ranjimoq"
+        },
+        {
+          "en": "bogʻlanmoq, xabar olmoq"
+        }
+      ]
+    },
+    "tk-t1rl-04": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "몰래 파티를 준비한 것이었습니다 ular yashirincha ziyofat tayyorlaganini bildiradi. Ular tugʻilgan kunni unutmagan va ziyofat muallifning uyida boʻlgan.",
+      "vocab": [
+        {
+          "en": "yashirincha"
+        },
+        {
+          "en": "taʼsirlanmoq"
+        }
+      ]
+    },
+    "tk-t1rl-05": {
+      "promptEn": "Berilgan gap qaysi joyga eng mos keladi?",
+      "explain": "Gapda sabab (이유) tilga olinadi. Keyingi gap uning mazmunini ochadi: 일이 술술 잘 풀리라는 뜻. Shu bois u mehmonlar hojatxona qogʻozi olib kelishi haqidagi gapdan keyin, ㉢ oʻrniga tushadi.",
+      "vocab": [
+        {
+          "en": "qogʻoz salfetka, hojatxona qogʻozi"
+        },
+        {
+          "en": "ishlari yurishmoq (soʻzma-soʻz: oson yozilmoq, oʻramdan yechilmoq)"
+        }
+      ]
+    },
+    "tk-t1rl-06": {
+      "promptEn": "Matn mazmuniga mos fikrni tanlang.",
+      "explain": "Bu sovgʻa ishlar yurishib ketishini tilash maʼnosini anglatadi. Ziyofat koʻchib oʻtgandan keyin boʻladi, mezbon taom tortadi, doʻstlar ham keladi.",
+      "vocab": [
+        {
+          "en": "mehmon qilmoq, taom tortmoq"
+        },
+        {
+          "en": "maʼno"
+        }
+      ]
+    },
+    "tk-t1rl-07": {
+      "promptEn": "Boʻsh joyga eng mos keladigan ifodani tanlang.",
+      "explain": "Keyingi gapda bu turlarni hatto mahalladagi doʻkonlardan ham oson sotib olish mumkinligi aytilgan. 많습니다 pishloq yoki tunets solingan kimbap keng tarqalganini bildiradi.",
+      "vocab": [
+        {
+          "en": "masalliq"
+        },
+        {
+          "en": "quritilgan dengiz karami"
+        },
+        {
+          "en": "oʻramoq"
+        }
+      ]
+    },
+    "tk-t1rl-08": {
+      "promptEn": "Matn nima haqida?",
+      "explain": "Matnda kimbapga nimalar solinishi va nima uchun uni sayrga olib chiqish qulayligi tasvirlangan. 김밥의 재료와 특징 shu ikkala fikrni qamrab oladi.",
+      "vocab": [
+        {
+          "en": "xususiyat"
+        },
+        {
+          "en": "tabiat qoʻyniga sayr, piknik"
+        }
+      ]
+    },
+    "tk-t1rl-09": {
+      "promptEn": "Boʻsh joyga eng mos keladigan ifodani tanlang.",
+      "explain": "알게 되면 좋겠습니다 iborasi orqali muallif kitob almashish tadbiri haqida koʻproq odam xabar topishini istayotganini bildiradi.",
+      "vocab": [
+        {
+          "en": "boshqalar bilan baham koʻrish"
+        },
+        {
+          "en": "mahalla"
+        },
+        {
+          "en": "ayirboshlamoq"
+        }
+      ]
+    },
+    "tk-t1rl-10": {
+      "promptEn": "Matndan qanday xulosa chiqarish mumkin?",
+      "explain": "Dastlab faqat muallif va ikki doʻsti kitob olib kelgan. Hozir esa har shanba kuni ertalab oʻttizdan ortiq kishi kitob almashgani keladi.",
+      "vocab": [
+        {
+          "en": "boshlanishi"
+        },
+        {
+          "en": "qoʻshni"
+        }
+      ]
+    }
+  }
+}
