@@ -97,7 +97,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | B10 | **Korean and answer-key review** of every TOPIK item: natural Korean at the stated level, exactly one correct option, explanation matches the answer, script matches the recorded audio, model answers in plain written style. Correct in place, log each change in `docs/TOPIK-REVIEW.md` | Builder | L10–L13 | todo |
 | B11 | **Tests and accessibility**: Testing Library tests for the lesson player, test runner (timer, submit, results) and notebook; extend `e2e/` scans to every TOPIK route, both themes and viewports | Builder | L9, L13 | todo |
 | B12 | **Sharing cards** for `/topik`, the three skill tracks, guide, tests, plan and resources in `scripts/make-images.cjs`, JPEG under 60 KB | Builder | L8 | todo |
-| B13 | **Performance**: TOPIK code and data load only on TOPIK pages; the main bundle must not grow by more than 5 KB gzip. Measure Home and `/topik` on mobile Lighthouse and report in `.github/PERFORMANCE.md` | Builder | L9 | todo |
+| B13 | **Performance**: TOPIK code and data load only on TOPIK pages; the main bundle must not grow by more than 5 KB gzip. Measure Home and `/topik` on mobile Lighthouse and report in `.github/PERFORMANCE.md` | Builder | L9 | review |
 
 ### Lesson plan (L10–L12; B8 checks it)
 
@@ -144,3 +144,5 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 
 - 2026-12-01 | Lead | setup | New phase: TOPIK preparation in the Korean course. Plan, contract and lesson plan written; previous phase archived in `docs/history/phase-2-arabic.md`. B8 can start now; L7 started.
 - 2026-12-01 | Lead | L7–L13 | TOPIK section built on `ui/L7-topik`: engine, data, 10 routes, 36 lessons (233 original items), 5 tests (134 items), notebook, plan, guide, resources, 원고지 tool. `node scripts/check-topik.mjs` reports 0 problems. Images and listening audio in progress (L14).
+- 2026-12-01 03:10 UTC | Builder | B13 | Started measuring TOPIK loading, bundle growth and mobile performance.
+- 2026-12-01 03:25 UTC | Builder | B13 | Verified that vocabulary routes load no TOPIK assets, profiled mobile Home and TOPIK and checked offline navigation. The gzip entry is 1,699 bytes smaller than the pre-TOPIK baseline.

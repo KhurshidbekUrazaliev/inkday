@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Outlet, useLocation } from 'react-router-dom';
+import { Outlet, useLocation, useMatches } from 'react-router-dom';
 import { MotionProvider } from './components/Motion.jsx';
 import { PageHead } from './components/PageHead.jsx';
 import { Header } from './components/Header.jsx';
@@ -15,6 +15,7 @@ const COURSE_PAGE = /^(\/ar)?\/(course|review|progress|letters|day\/\d+(\/practi
 export function Layout({ bare = false }) {
   const [theme, toggleTheme] = useTheme();
   const { pathname } = useLocation();
+  const route = useMatches().at(-1);
   const course = useCourse();
   const profile = useProfile();
 
@@ -25,7 +26,7 @@ export function Layout({ bare = false }) {
 
   return (
     <MotionProvider>
-      <PageHead />
+      <PageHead getMetadata={route?.handle?.getMetadata} />
       <a className="skip-link" href="#main">Skip to content</a>
       {!bare && <Header theme={theme} onToggleTheme={toggleTheme} />}
       <main id="main" className={bare ? '' : 'app-main'}>
