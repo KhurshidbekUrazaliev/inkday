@@ -1,0 +1,66 @@
+{
+  "teach": {
+    "tests": "Q5–8 show a slogan, an ad or a short notice and ask what it is about: a product, a place, a campaign or the kind of notice. Two or three key words decide it.",
+    "method": [
+      "Circle the concrete nouns and verbs: 충전 (charging), 들고 다니다 (carry), 정수 (purified water).",
+      "Ask what product or purpose all of them point to.",
+      "For notices, separate the purpose from the details: 점검 (inspection) or 안내 (guide), 모집 (recruiting) or 판매 (sale)."
+    ],
+    "traps": [
+      "Options that match one word but not the whole slogan.",
+      "Related products: a 정수기 (water purifier) against a 냉장고 (fridge).",
+      "For notices, an option that names a detail rather than the kind of notice."
+    ],
+    "phrases": [
+      { "ko": "충전", "en": "charging" }, { "ko": "정수기", "en": "water purifier" }, { "ko": "열람실", "en": "reading room" },
+      { "ko": "점검", "en": "inspection, maintenance" }, { "ko": "실천", "en": "putting into practice" }, { "ko": "배달 · 배송", "en": "delivery" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t2ra-ex", "type": "choice", "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+        "notice": { "style": "ad", "body": "한 번 충전으로 하루 종일!\n가볍게 들고 다니는 나만의 사무실" },
+        "options": ["노트북", "냉장고", "자전거", "침대"], "answer": 0,
+        "explain": "Charging, all day, light enough to carry, an office you take with you: a laptop."
+      },
+      "walkthrough": [
+        "Key words: 충전 (charge), 하루 종일 (all day), 가볍게 들고 다니다 (carry easily), 사무실 (office).",
+        "A device you charge, carry and work on: 노트북.",
+        "A fridge is not carried, a bicycle is not charged for office work, a bed is neither."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t2ra-01", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "style": "ad", "body": "깨끗한 물, 건강한 하루\n버튼 하나로 차가운 물도 따뜻한 물도" },
+      "options": ["세탁기", "정수기", "선풍기", "전자레인지"], "answer": 1,
+      "explain": "Clean water, cold or hot at the touch of a button: a water purifier, 정수기.", "vocab": [{ "ko": "버튼", "en": "button" }] },
+    { "id": "tk-t2ra-02", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "style": "ad", "body": "읽고 싶은 책이 있다면?\n3층 열람실에서 무료로 빌려 가세요." },
+      "options": ["서점", "문구점", "출판사", "도서관"], "answer": 3,
+      "explain": "Borrowing books for free from a reading room: a library, 도서관. A bookshop sells.", "vocab": [{ "ko": "무료로", "en": "for free" }, { "ko": "열람실", "en": "reading room" }] },
+    { "id": "tk-t2ra-03", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this notice about?",
+      "notice": { "body": "오늘 오후 2시부터 4시까지 엘리베이터 점검이 있습니다.\n불편하시더라도 계단을 이용해 주시기 바랍니다." },
+      "options": ["시설 점검", "안전 교육", "제품 소개", "행사 일정"], "answer": 0,
+      "explain": "The lift is being inspected for two hours: a facility inspection notice, 시설 점검.", "vocab": [{ "ko": "점검", "en": "inspection" }, { "ko": "계단", "en": "stairs" }] },
+    { "id": "tk-t2ra-04", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this notice about?",
+      "notice": { "body": "출발 30분 전까지 탑승구에 와 주십시오.\n액체류는 100mL 이하만 가지고 탈 수 있습니다." },
+      "options": ["식당 이용 안내", "병원 진료 안내", "공항 이용 안내", "도서관 대출 안내"], "answer": 2,
+      "explain": "Boarding gates and liquid limits: an airport notice.", "vocab": [{ "ko": "탑승구", "en": "boarding gate" }, { "ko": "액체류", "en": "liquids" }] },
+    { "id": "tk-t2ra-05", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "style": "ad", "body": "쓰레기는 종류별로 나누어 버려 주세요.\n작은 실천이 지구를 지킵니다." },
+      "options": ["건강 관리", "환경 보호", "교통 안전", "절약 습관"], "answer": 1,
+      "explain": "Sorting rubbish to protect the planet: environmental protection, 환경 보호.", "vocab": [{ "ko": "종류별로", "en": "by type" }, { "ko": "지구", "en": "the earth" }] },
+    { "id": "tk-t2ra-06", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "style": "ad", "body": "하루 30분 걷기, 계단 이용하기\n작은 습관이 건강을 만듭니다." },
+      "options": ["환경 보호", "에너지 절약", "교통 안전", "건강 관리"], "answer": 3,
+      "explain": "Walking and taking the stairs as habits that build health: 건강 관리.", "vocab": [{ "ko": "습관", "en": "habit" }] },
+    { "id": "tk-t2ra-07", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "style": "ad", "body": "바쁜 당신을 위한 빠른 배송\n오후 3시 전에 주문하면 오늘 도착!" },
+      "options": ["여행 상품", "숙박 시설", "택배 서비스", "은행 서비스"], "answer": 2,
+      "explain": "Fast delivery the same day if you order before 3 pm: a delivery service.", "vocab": [{ "ko": "배송", "en": "delivery" }, { "ko": "주문하다", "en": "to order" }] },
+    { "id": "tk-t2ra-08", "type": "choice", "skillTag": "topik2-reading-ads", "points": 2, "prompt": "다음은 무엇에 대한 글인지 고르십시오.", "promptEn": "What is this about?",
+      "notice": { "style": "ad", "body": "피곤한 하루 끝에\n누우면 바로 잠드는 편안함" },
+      "options": ["침대", "의자", "커피", "운동화"], "answer": 0,
+      "explain": "Lying down at the end of a tiring day and falling asleep at once: a bed.", "vocab": [{ "ko": "눕다", "en": "to lie down" }, { "ko": "잠들다", "en": "to fall asleep" }] }
+  ]
+}

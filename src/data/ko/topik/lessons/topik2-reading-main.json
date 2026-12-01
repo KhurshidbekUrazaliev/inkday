@@ -1,0 +1,59 @@
+{
+  "teach": {
+    "tests": "Around Q35–38 TOPIK II asks for the topic (주제) of an editorial-style paragraph. The paragraph usually opens with a common view or a situation, turns with 그러나 or 오히려, and ends with the writer's claim, often after 따라서 or 그러므로.",
+    "method": [
+      "Read the first and last sentences first: the topic and the conclusion.",
+      "Find the turn (그러나, 하지만, 오히려) and the conclusion word (따라서, 그러므로, 이처럼).",
+      "The topic is the claim the paragraph argues for, not the example used to support it.",
+      "Check that your option covers the whole paragraph and is not narrower or wider."
+    ],
+    "traps": [
+      "The common view that the paragraph argues against.",
+      "An example or detail promoted to the topic.",
+      "An option that sounds like good advice but adds something the writer does not say."
+    ],
+    "phrases": [
+      { "ko": "주제", "en": "topic, main point" }, { "ko": "오히려", "en": "rather, on the contrary" }, { "ko": "그러므로 · 따라서", "en": "therefore" },
+      { "ko": "꾸준히", "en": "steadily" }, { "ko": "효과적이다", "en": "effective" }, { "ko": "소비", "en": "consumption" }, { "ko": "태도", "en": "attitude" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t2ri-ex", "type": "choice", "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
+        "passage": "많은 사람들이 새해가 되면 거창한 계획을 세운다. 그러나 큰 목표는 시작하기도 어렵고 오래 유지하기도 힘들다. 오히려 하루 10분 책 읽기처럼 작은 목표를 세우고 꾸준히 지키는 것이 더 효과적이다. 작은 성공이 쌓이면 자신감이 생기고 더 큰 목표에 도전할 힘도 얻게 된다.",
+        "options": ["새해 계획은 크게 세워야 한다.", "작은 목표를 꾸준히 실천하는 것이 효과적이다.", "책을 많이 읽어야 자신감이 생긴다.", "목표를 세우지 않는 것이 좋다."], "answer": 1,
+        "explain": "After the turn (그러나, 오히려) the writer argues for small goals kept steadily."
+      },
+      "walkthrough": [
+        "Opening: people make grand plans (the common view).",
+        "Turn: 그러나 big goals are hard to keep; 오히려 small goals work better.",
+        "① is the view argued against; ③ grows the example into the topic; ④ goes too far. Answer ②."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t2ri-01", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
+      "passage": "도시의 공원은 단순히 쉬는 곳이 아니다. 나무와 풀은 더운 여름에 도시의 온도를 낮추고, 비가 많이 올 때는 물을 머금어 홍수 피해를 줄이는 데 도움을 준다. 또한 사람들이 모여 이웃과 교류하는 공간이 되기도 한다. 따라서 도시를 계획할 때 공원을 충분히 만드는 것이 필요하다.",
+      "options": ["도시 공원은 여러 역할을 하므로 충분히 만들어야 한다.", "공원에서는 이웃과 이야기해야 한다.", "여름에는 공원에 가는 것이 좋다.", "홍수를 막으려면 나무를 심어야 한다."], "answer": 0,
+      "explain": "The roles of parks lead to the conclusion after 따라서: plan enough parks.", "vocab": [{ "ko": "머금다", "en": "to hold (water)" }, { "ko": "교류하다", "en": "to interact" }] },
+    { "id": "tk-t2ri-02", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
+      "passage": "외국어를 배울 때 실수를 두려워하는 사람이 많다. 틀릴까 봐 말을 하지 않으면 실력은 늘지 않는다. 실수는 무엇을 모르는지 알려 주는 좋은 기회이다. 그러므로 외국어를 잘하고 싶다면 틀리더라도 자주 말해 보는 태도가 중요하다.",
+      "options": ["외국어를 배울 때는 실수를 하지 않아야 한다.", "말하기보다 쓰기가 중요하다.", "외국어 실력을 늘리려면 실수를 두려워하지 말고 말해야 한다.", "실수를 많이 하면 실력이 줄어든다."], "answer": 2,
+      "explain": "The conclusion after 그러므로: speak often even if you make mistakes.", "vocab": [{ "ko": "두려워하다", "en": "to fear" }, { "ko": "실력", "en": "ability, skill" }] },
+    { "id": "tk-t2ri-03", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
+      "passage": "최근 중고 물건을 사고파는 사람이 늘고 있다. 필요 없는 물건을 버리지 않고 다른 사람에게 팔면 돈도 벌고 쓰레기도 줄일 수 있다. 사는 사람도 새 물건보다 싸게 살 수 있어 좋다. 중고 거래는 개인뿐만 아니라 환경에도 도움이 되는 소비 방식이다.",
+      "options": ["중고 물건은 품질이 나쁘다.", "새 물건을 사는 것이 경제에 좋다.", "쓰레기를 줄이려면 물건을 사지 말아야 한다.", "중고 거래는 개인과 환경 모두에 도움이 된다."], "answer": 3,
+      "explain": "The last sentence sums it up: good for individuals and for the environment.", "vocab": [{ "ko": "중고", "en": "second-hand" }, { "ko": "거래", "en": "trade, deal" }] },
+    { "id": "tk-t2ri-04", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
+      "passage": "아이를 칭찬할 때는 결과보다 과정을 칭찬하는 것이 좋다. '똑똑하구나'라는 말보다 '열심히 노력했구나'라는 말을 들은 아이가 어려운 문제에 더 오래 도전한다는 연구가 있다. 노력을 칭찬받은 아이는 실패해도 다시 해 볼 수 있다고 생각하기 때문이다.",
+      "options": ["아이를 칭찬하면 안 된다.", "아이를 칭찬할 때는 노력한 과정을 칭찬하는 것이 좋다.", "똑똑한 아이가 어려운 문제를 잘 푼다.", "실패한 아이는 칭찬해야 한다."], "answer": 1,
+      "explain": "The first sentence is the claim; the research and the reason support it.", "vocab": [{ "ko": "과정", "en": "process" }, { "ko": "도전하다", "en": "to take on a challenge" }] },
+    { "id": "tk-t2ri-05", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
+      "passage": "여행을 가면 유명한 곳을 바쁘게 돌아다니며 사진을 찍는 사람이 많다. 하지만 한곳에 오래 머물며 그 지역 사람들의 생활을 경험하는 여행도 의미가 있다. 시장에서 장을 보고 동네 식당에서 밥을 먹다 보면 관광지에서는 볼 수 없는 모습을 발견하게 된다.",
+      "options": ["여행은 유명한 곳 위주로 해야 한다.", "여행지에서 사진을 많이 찍어야 한다.", "한곳에 머물며 그 지역의 생활을 경험하는 여행도 가치가 있다.", "시장은 관광지보다 싸다."], "answer": 2,
+      "explain": "After 하지만 the writer argues that staying in one place and living like a local is worthwhile.", "vocab": [{ "ko": "머물다", "en": "to stay" }, { "ko": "발견하다", "en": "to discover" }] },
+    { "id": "tk-t2ri-06", "type": "choice", "skillTag": "topik2-reading-main", "points": 2, "prompt": "다음 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose the main point of the text.",
+      "passage": "요즘 많은 사람들이 바쁘다는 이유로 가족과 함께 식사하는 시간이 줄었다. 그러나 함께 밥을 먹는 시간은 단순히 배를 채우는 시간이 아니다. 하루 동안 있었던 일을 나누며 서로를 이해하게 되는 소중한 시간이다. 일주일에 한 번이라도 가족이 함께 식사하는 시간을 만들 필요가 있다.",
+      "options": ["가족이 함께 식사하는 시간을 만들 필요가 있다.", "바쁠 때는 혼자 먹는 것이 편하다.", "식사는 빨리 하는 것이 좋다.", "가족과 매일 대화해야 한다."], "answer": 0,
+      "explain": "The last sentence states the claim. ④ goes further than the text (매일).", "vocab": [{ "ko": "배를 채우다", "en": "to fill one's stomach" }, { "ko": "소중하다", "en": "precious" }] }
+  ]
+}

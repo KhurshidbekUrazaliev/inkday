@@ -1,0 +1,59 @@
+{
+  "teach": {
+    "tests": "Q25–27 show a newspaper headline and ask which sentence explains it best. Headlines drop endings and particles and use vivid words for change: 껑충 (a jump), 주춤 (a pause), 몸살 (aching, overloaded), 울상 (a long face).",
+    "method": [
+      "Split the headline at the comma or the dots: usually a cause, then a result.",
+      "Translate each vivid word into plain Korean: 껑충 → 크게 올랐다; 주춤 → 줄었다; 울상 → 걱정한다.",
+      "Rebuild a full sentence and find the option that says the same, with the cause and the effect the right way round."
+    ],
+    "traps": [
+      "Cause and effect swapped: 'air conditioners caused the heat' instead of 'the heat sold air conditioners'.",
+      "A literal reading of an idiom: 구멍 in 안전 수칙 '구멍' means a gap in the rules, not a hole.",
+      "A change in the wrong direction: 주춤 is a slowdown, not a rise."
+    ],
+    "phrases": [
+      { "ko": "껑충", "en": "a big jump (prices, sales)" }, { "ko": "주춤", "en": "a pause, slowdown" }, { "ko": "몸살", "en": "strain, overload (literally: body aches)" },
+      { "ko": "울상", "en": "a worried face" }, { "ko": "급감", "en": "a sharp fall" }, { "ko": "돌파", "en": "passing (a number)" },
+      { "ko": "구멍", "en": "a gap, a loophole" }, { "ko": "-족", "en": "people who (도시락족: people who bring lunch boxes)" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t2rh-ex", "type": "choice", "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "promptEn": "Choose the sentence that best explains the headline.",
+        "passage": "때 이른 무더위에 에어컨 판매 '껑충'",
+        "options": ["더위가 일찍 시작되어 에어컨이 많이 팔렸다.", "에어컨 가격이 크게 올랐다.", "날씨가 더워서 에어컨 판매가 줄었다.", "에어컨 때문에 더위가 일찍 왔다."], "answer": 0,
+        "explain": "때 이른 무더위 (an early heatwave) is the cause; 판매 껑충 (sales jumped) is the result."
+      },
+      "walkthrough": [
+        "Split: 때 이른 무더위에 (because of an early heatwave) / 에어컨 판매 '껑충' (air conditioner sales jumped).",
+        "Plain sentence: the heat came early, so many air conditioners were sold.",
+        "② talks about price, ③ the wrong direction, ④ cause and effect reversed. Answer ①."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t2rh-01", "type": "choice", "skillTag": "topik2-reading-headline", "points": 2, "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "promptEn": "Choose the sentence that best explains the headline.",
+      "passage": "주말 나들이객 몰려 고속도로 '몸살'",
+      "options": ["주말에 고속도로가 공사로 막혔다.", "주말에 나들이 가는 사람이 많아서 고속도로가 매우 막혔다.", "고속도로에서 사고가 나서 많은 사람이 다쳤다.", "주말에는 고속도로를 이용하는 사람이 줄었다."], "answer": 1,
+      "explain": "나들이객 몰려 (day-trippers crowd in) is the cause; 몸살 means the motorway was overloaded with traffic.", "vocab": [{ "ko": "나들이객", "en": "day-trippers" }, { "ko": "몰리다", "en": "to crowd in" }] },
+    { "id": "tk-t2rh-02", "type": "choice", "skillTag": "topik2-reading-headline", "points": 2, "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "promptEn": "Choose the sentence that best explains the headline.",
+      "passage": "신인 작가 첫 소설, 출간 한 달 만에 10만 부 돌파",
+      "options": ["작가가 한 달 동안 소설 10만 권을 썼다.", "10만 명이 작가의 첫 소설을 기다리고 있다.", "신인 작가의 첫 소설이 나온 지 한 달 만에 10만 권 넘게 팔렸다.", "신인 작가가 한 달에 한 권씩 소설을 낸다."], "answer": 2,
+      "explain": "출간 (publication) a month ago and 10만 부 돌파 (passed 100,000 copies): it sold over 100,000 in a month.", "vocab": [{ "ko": "신인", "en": "newcomer" }, { "ko": "출간", "en": "publication" }, { "ko": "부", "en": "copies" }] },
+    { "id": "tk-t2rh-03", "type": "choice", "skillTag": "topik2-reading-headline", "points": 2, "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "promptEn": "Choose the sentence that best explains the headline.",
+      "passage": "물가 상승에 외식 '주춤', 도시락족 늘어",
+      "options": ["외식 가격이 내려서 도시락을 먹는 사람이 줄었다.", "도시락 가격이 올라서 외식하는 사람이 늘었다.", "물가가 올라도 외식하는 사람은 그대로이다.", "물가가 올라서 외식은 줄고 도시락을 싸 오는 사람이 늘었다."], "answer": 3,
+      "explain": "Rising prices (물가 상승) slowed eating out (외식 주춤), and lunch-box people (도시락족) increased.", "vocab": [{ "ko": "물가", "en": "cost of living" }, { "ko": "외식", "en": "eating out" }] },
+    { "id": "tk-t2rh-04", "type": "choice", "skillTag": "topik2-reading-headline", "points": 2, "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "promptEn": "Choose the sentence that best explains the headline.",
+      "passage": "잦은 비에 과일 농가 '울상'… 수확량 급감",
+      "options": ["비가 자주 와서 과일 수확량이 크게 줄어 농가가 걱정하고 있다.", "비가 자주 와서 과일이 많이 열렸다.", "과일 값이 내려서 농가가 기뻐하고 있다.", "농가가 비를 기다리고 있다."], "answer": 0,
+      "explain": "잦은 비 (frequent rain) is the cause; 울상 (long faces) and 수확량 급감 (harvest falls sharply) are the result.", "vocab": [{ "ko": "잦다", "en": "frequent" }, { "ko": "농가", "en": "farms, farmers" }, { "ko": "수확량", "en": "harvest" }] },
+    { "id": "tk-t2rh-05", "type": "choice", "skillTag": "topik2-reading-headline", "points": 2, "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "promptEn": "Choose the sentence that best explains the headline.",
+      "passage": "공연장 안전 수칙 '구멍', 관객 불안 커져",
+      "options": ["공연장에 구멍이 나서 공사를 한다.", "공연장의 안전 규칙에 허점이 있어서 관객들이 불안해하고 있다.", "관객들이 안전 수칙을 잘 지키고 있다.", "공연장이 문을 닫아서 관객들이 실망했다."], "answer": 1,
+      "explain": "구멍 here is a gap in the safety rules (a 허점), which makes audiences uneasy.", "vocab": [{ "ko": "안전 수칙", "en": "safety rules" }, { "ko": "허점", "en": "weak point" }, { "ko": "불안", "en": "anxiety" }] },
+    { "id": "tk-t2rh-06", "type": "choice", "skillTag": "topik2-reading-headline", "points": 2, "prompt": "다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오.", "promptEn": "Choose the sentence that best explains the headline.",
+      "passage": "개강 앞두고 대학가 원룸 월세 '들썩'",
+      "options": ["새 학기가 시작되자 원룸이 많이 비었다.", "대학가 원룸 월세가 내려갔다.", "새 학기를 앞두고 대학 근처 원룸 월세가 오를 조짐을 보이고 있다.", "대학생들이 원룸 대신 기숙사를 고르고 있다."], "answer": 2,
+      "explain": "개강 앞두고 (ahead of the new term) and 들썩 (stirring, moving up): rents near universities are rising.", "vocab": [{ "ko": "개강", "en": "start of term" }, { "ko": "들썩", "en": "stirring, starting to rise" }, { "ko": "조짐", "en": "sign" }] }
+  ]
+}

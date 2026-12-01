@@ -1,0 +1,59 @@
+{
+  "teach": {
+    "tests": "Several TOPIK II reading questions (around Q16–18 and Q28–31) remove part of a sentence from an explanatory text. The sentences before and after the blank decide what fits: a contrast, a cause, a restatement or the conclusion.",
+    "method": [
+      "Read the sentence before the blank, the blank sentence and the sentence after it.",
+      "Name the relation: does the blank continue the idea, contrast it (그러나), give the reason (-기 때문이다) or conclude (이처럼, 따라서)?",
+      "Predict the meaning of the blank in your own words before you read the options.",
+      "Choose the option that matches your prediction and fits the grammar around the blank."
+    ],
+    "traps": [
+      "Options that are true in general but do not fit this paragraph's logic.",
+      "The opposite of what the paragraph argues.",
+      "Options that repeat a word from the text but change its meaning."
+    ],
+    "phrases": [
+      { "ko": "후기", "en": "review (by a customer)" }, { "ko": "습도", "en": "humidity" }, { "ko": "주도하다", "en": "to dominate, lead" },
+      { "ko": "기회를 잃다", "en": "to lose the chance" }, { "ko": "신경을 쓰다", "en": "to pay attention to" }, { "ko": "이처럼", "en": "like this, thus" }
+    ],
+    "example": {
+      "item": {
+        "id": "tk-t2rb-ex", "type": "choice", "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what best fills the blank.",
+        "passage": "요즘은 물건을 사기 전에 다른 사람이 쓴 후기를 꼭 확인하는 사람이 많다. 직접 써 본 사람의 의견을 들으면 (   ). 그러나 광고를 위해 돈을 받고 쓴 후기도 있으므로 주의해야 한다.",
+        "options": ["물건을 더 비싸게 살 수 있다", "실패하지 않고 물건을 고를 수 있다", "후기를 쓰고 싶어진다", "광고를 많이 볼 수 있다"], "answer": 1,
+        "explain": "The blank gives the benefit of reading reviews; 그러나 then adds the warning."
+      },
+      "walkthrough": [
+        "Before: many people check reviews. After: 그러나, some reviews are paid ads.",
+        "So the blank is the advantage of reviews, which 그러나 then limits.",
+        "Prediction: you can choose well. ② says exactly that."
+      ]
+    }
+  },
+  "items": [
+    { "id": "tk-t2rb-01", "type": "choice", "skillTag": "topik2-reading-blank", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what best fills the blank.",
+      "passage": "나무로 지은 집은 콘크리트로 지은 집보다 짓는 데 시간이 적게 든다. 또한 나무는 공기 중의 습기를 빨아들이거나 내보내서 (   ). 그래서 나무로 지은 집은 여름에는 덜 습하고 겨울에는 덜 건조하다.",
+      "options": ["집 안의 습도를 알맞게 조절해 준다", "집을 빨리 지을 수 있게 한다", "불에 잘 타지 않는다", "값이 싸다"], "answer": 0,
+      "explain": "The next sentence (less humid in summer, less dry in winter) is the result of humidity control.", "vocab": [{ "ko": "습기", "en": "moisture" }, { "ko": "조절하다", "en": "to regulate" }, { "ko": "건조하다", "en": "dry" }] },
+    { "id": "tk-t2rb-02", "type": "choice", "skillTag": "topik2-reading-blank", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what best fills the blank.",
+      "passage": "회의를 할 때 모든 사람이 의견을 말하기는 쉽지 않다. 목소리가 큰 몇 사람이 이야기를 주도하기 때문이다. 이런 문제를 줄이려면 회의 전에 의견을 글로 미리 받아 두는 것이 좋다. 그러면 (   ).",
+      "options": ["회의 시간이 길어진다", "목소리가 큰 사람이 더 많이 말한다", "회의를 하지 않아도 된다", "말하기를 어려워하는 사람의 생각도 들을 수 있다"], "answer": 3,
+      "explain": "The problem is that quiet people are not heard; written input before the meeting solves it.", "vocab": [{ "ko": "주도하다", "en": "to dominate" }, { "ko": "미리", "en": "in advance" }] },
+    { "id": "tk-t2rb-03", "type": "choice", "skillTag": "topik2-reading-blank", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what best fills the blank.",
+      "passage": "아이들은 실패를 통해 많은 것을 배운다. 그런데 부모가 아이의 실수를 미리 막아 주면 아이는 (   ). 따라서 위험하지 않은 일이라면 아이가 스스로 해 보게 두는 것이 필요하다.",
+      "options": ["부모를 더 믿게 된다", "실패를 경험하게 된다", "실수를 통해 배울 기회를 잃게 된다", "더 빨리 성장한다"], "answer": 2,
+      "explain": "Children learn through failure; if parents prevent mistakes, the child loses that chance. 따라서 then draws the conclusion.", "vocab": [{ "ko": "스스로", "en": "by oneself" }, { "ko": "기회", "en": "chance" }] },
+    { "id": "tk-t2rb-04", "type": "choice", "skillTag": "topik2-reading-blank", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what best fills the blank.",
+      "passage": "같은 음식이라도 어떤 그릇에 담느냐에 따라 맛이 다르게 느껴진다고 한다. 사람들은 음식을 입으로만 먹는 것이 아니라 (   ). 그래서 식당들은 음식만큼 그릇과 담는 방법에도 신경을 쓴다.",
+      "options": ["눈으로도 먹기 때문이다", "배가 고플 때 먹기 때문이다", "그릇을 직접 고르기 때문이다", "혼자 먹기 때문이다"], "answer": 0,
+      "explain": "-이 아니라 needs a contrast with 'only with the mouth': with the eyes too. That explains why plates matter.", "vocab": [{ "ko": "그릇", "en": "dish, bowl" }, { "ko": "담다", "en": "to put in, serve" }] },
+    { "id": "tk-t2rb-05", "type": "choice", "skillTag": "topik2-reading-blank", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what best fills the blank.",
+      "passage": "한국어에는 같은 뜻이라도 상대에 따라 다르게 말하는 표현이 많다. 예를 들어 친구에게는 '밥 먹었어?'라고 하지만 할머니께는 '진지 드셨어요?'라고 한다. 이처럼 한국어를 잘하려면 (   ).",
+      "options": ["어려운 단어를 많이 알아야 한다", "듣는 사람에 따라 알맞은 표현을 써야 한다", "친구와 자주 이야기해야 한다", "문법을 먼저 공부해야 한다"], "answer": 1,
+      "explain": "이처럼 sums up the example: choose your words according to the listener.", "vocab": [{ "ko": "상대", "en": "the other person" }, { "ko": "진지", "en": "meal (honorific)" }] },
+    { "id": "tk-t2rb-06", "type": "choice", "skillTag": "topik2-reading-blank", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what best fills the blank.",
+      "passage": "운동을 처음 시작하는 사람들은 의욕이 넘쳐서 첫날부터 무리하는 경우가 많다. 하지만 갑자기 운동량을 늘리면 몸이 다치기 쉽고, 힘들어서 (   ). 운동은 가볍게 시작해서 조금씩 늘려 가는 것이 바람직하다.",
+      "options": ["운동을 더 좋아하게 된다", "운동 시간이 줄어든다", "금방 포기하게 되기도 한다", "몸이 빨리 좋아진다"], "answer": 2,
+      "explain": "Overdoing it leads to injury and, because it is hard, to giving up early: both problems support the advice that follows.", "vocab": [{ "ko": "의욕", "en": "eagerness" }, { "ko": "무리하다", "en": "to overdo it" }, { "ko": "포기하다", "en": "to give up" }] }
+  ]
+}
