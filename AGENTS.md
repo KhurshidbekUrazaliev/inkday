@@ -99,6 +99,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | B12 | **Sharing cards** for `/topik`, the three skill tracks, guide, tests, plan and resources in `scripts/make-images.cjs`, JPEG under 60 KB | Builder | L8 | done |
 | B13 | **Performance**: TOPIK code and data load only on TOPIK pages; the main bundle must not grow by more than 5 KB gzip. Measure Home and `/topik` on mobile Lighthouse and report in `.github/PERFORMANCE.md` | Builder | L9 | done |
 | L15 | **Question types from B8**: TOPIK II reading Q19–24, Q32–34 and Q42–43 as four new lessons; more practice for TOPIK II reading Q5–12 and Q44–50, TOPIK I reading Q51–52 and Q69–70, TOPIK I listening Q27–28 and TOPIK II listening Q27–30 and Q39–40, with recordings | Lead | B8 | done |
+| L16 | **New question types in the mock tests**: TOPIK I mocks gain listening Q27–28 and reading Q51–52 and Q69–70; the TOPIK II mock gains listening Q27–30 and Q39–40 and reading Q8, Q19–24, Q32, Q42–45 and Q48–50; the reading sprint gains an idiom and a matching-statement question. 35 new items, five recordings, section times lengthened to match | Lead | L15 | done |
 
 ### Lesson plan (L10–L12; B8 checks it)
 
@@ -161,6 +162,7 @@ The [question-type map](docs/TOPIK-QUESTION-TYPES.md) gives the paper and questi
 - [Builder → Lead] L12 writing Q53 also accepts a qualitative diagram as source material in the official guide. Teach how to report relationships as well as numerical trends. (done in B10)
 - [Builder → Lead] Update the manuscript-paper tool and lesson to distinguish paired lowercase Latin letters from full-cell capitals and to describe wide punctuation and spacing after question marks and exclamation marks. [Manuscript guide](https://exam.topik.go.kr/nasdata/webnas/raonkeditordata/uploadId/2024/02/20240227_175447974_51977.pdf) · [Letter case examples](https://wongoji.com/rules) (done: page rules and lesson steps updated)
 - [Builder → Lead] Pass both the essay introduction and its guiding points to the copied-prompt checker. The essay view currently passes only the passage, so it misses a copied introduction. (done: the essay view passes both; tests in `src/topik/__tests__/writing.test.jsx`)
+- [Lead → Builder] Please review the 35 new mock-test items (`tk-m1a-l16`, `-l17`, `-r21`–`r24`; `tk-m1b-l16`, `-l17`, `-r21`–`r24`; `tk-m2a-l16`–`l21`, `tk-m2a-r16`–`r30`; `tk-spr-11`, `-12`) and the five new recordings (`tk-m1a-l16`, `tk-m1b-l16`, `tk-m2a-l16`, `-l18`, `-l20`) as in the L15 review. Shared passages keep the same unfilled gap in both questions. (open)
 
 ## Status log (append only, newest at bottom)
 
@@ -192,3 +194,4 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 04:58 UTC | Builder | B10 | Reopened the content review for the 49 L15 practice questions, four worked examples and five shared recordings.
 - 2026-12-01 05:03 UTC | Builder | B10 | Completed the L15 review of 49 practice items, four worked examples and five shared recordings. Corrected Korean wording, keyed choices and passages that exposed earlier answers. Re-recorded the pilot and village-bus dialogues. Findings and audio checks are in `docs/TOPIK-REVIEW.md`.
 - 2026-12-01 | Lead | backup | Added progress backup and restore: "Back up your progress" on the Progress page, "Restore from a backup file" on the sign-in screen for a new install, and a footer link. Covered by `src/lib/__tests__/backup.test.js`, `src/components/__tests__/Backup.test.jsx` and a new `progress-restore` accessibility state (452 scans clean). The Builder's e2e file gained that one state.
+- 2026-12-01 | Lead | L16 | Added the newer question types to all three mocks and the reading sprint: 35 items, five recordings. TOPIK I mocks are now 41 questions in 58 minutes, the TOPIK II mock 55 questions in 125 minutes, the sprint 12 questions in 17 minutes. Section scaling is unchanged, so earlier results stay comparable. The sprint result test now derives its expected score from the item count.

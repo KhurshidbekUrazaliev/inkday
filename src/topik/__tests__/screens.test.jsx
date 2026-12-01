@@ -99,9 +99,11 @@ it('retains answers and flags on the answer sheet, confirms early submission and
   expect(confirm).toHaveBeenCalledWith(`${items.length - 1} questions are unanswered. Finish this section anyway?`);
   expect(screen.getByRole('timer')).toBeTruthy();
   await user.click(finish);
-  expect(screen.getByRole('region', { name: 'By section' }).textContent).toContain('10 / 100');
+  // One right answer out of equally weighted questions, scaled to the 100-point section and the 300-point total.
+  const scaled = Math.round(100 / items.length);
+  expect(screen.getByRole('region', { name: 'By section' }).textContent).toContain(`${scaled} / 100`);
   expect(saved().tests).toHaveLength(1);
-  expect(saved().tests[0]).toMatchObject({ id: sprintSlug, answers: { [items[0].id]: items[0].answer }, result: { total: 10, projected: 30 } });
+  expect(saved().tests[0]).toMatchObject({ id: sprintSlug, answers: { [items[0].id]: items[0].answer }, result: { total: scaled, projected: Math.round(scaled * 3) } });
   await user.click(screen.getByRole('link', { name: 'Open the notebook' }));
   const notes = within(await screen.findByRole('region', { name: 'Saved questions' }));
   expect(notes.getAllByRole('listitem')).toHaveLength(items.length - 1);

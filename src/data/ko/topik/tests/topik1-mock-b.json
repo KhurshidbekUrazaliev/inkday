@@ -2,7 +2,7 @@
   "sections": [
     {
       "skill": "listening",
-      "minutes": 20,
+      "minutes": 22,
       "items": [
         {
           "id": "tk-m1b-l01",
@@ -376,6 +376,93 @@
           "explain": "Her view: if it still works, keep using it."
         },
         {
+          "id": "tk-m1b-l16",
+          "type": "choice",
+          "skillTag": "topik1-listening-long",
+          "points": 3,
+          "prompt": "두 사람이 주로 무엇에 대해 이야기하고 있는지 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "여",
+                "text": "준호 씨, 이 사진은 뭐예요?"
+              },
+              {
+                "who": "남",
+                "text": "지난주에 문화 센터에서 만든 잡채예요. 요즘 한국 요리를 배우고 있어요."
+              },
+              {
+                "who": "여",
+                "text": "와, 정말 맛있어 보여요. 수업은 언제 있어요?"
+              },
+              {
+                "who": "남",
+                "text": "매주 수요일 저녁에 있어요. 다음 주에는 김밥을 만들 거예요."
+              },
+              {
+                "who": "여",
+                "text": "저도 같이 배우고 싶어요. 아직 신청할 수 있어요?"
+              },
+              {
+                "who": "남",
+                "text": "네, 이번 주 금요일까지 문화 센터 홈페이지에서 신청하면 돼요."
+              }
+            ]
+          },
+          "options": [
+            "요리 수업",
+            "사진 찍는 방법",
+            "주말 여행",
+            "문화 센터 위치"
+          ],
+          "answer": 0,
+          "explain": "The photo leads to his Korean cooking class: what they made, when it meets and how to sign up."
+        },
+        {
+          "id": "tk-m1b-l17",
+          "type": "choice",
+          "skillTag": "topik1-listening-long",
+          "points": 4,
+          "prompt": "들은 내용과 같은 것을 고르십시오.",
+          "audio": {
+            "clip": "tk-m1b-l16",
+            "script": [
+              {
+                "who": "여",
+                "text": "준호 씨, 이 사진은 뭐예요?"
+              },
+              {
+                "who": "남",
+                "text": "지난주에 문화 센터에서 만든 잡채예요. 요즘 한국 요리를 배우고 있어요."
+              },
+              {
+                "who": "여",
+                "text": "와, 정말 맛있어 보여요. 수업은 언제 있어요?"
+              },
+              {
+                "who": "남",
+                "text": "매주 수요일 저녁에 있어요. 다음 주에는 김밥을 만들 거예요."
+              },
+              {
+                "who": "여",
+                "text": "저도 같이 배우고 싶어요. 아직 신청할 수 있어요?"
+              },
+              {
+                "who": "남",
+                "text": "네, 이번 주 금요일까지 문화 센터 홈페이지에서 신청하면 돼요."
+              }
+            ]
+          },
+          "options": [
+            "남자는 지난주에 김밥을 만들었습니다.",
+            "수업은 매주 수요일 저녁에 있습니다.",
+            "여자는 이미 수업을 신청했습니다.",
+            "신청은 다음 주까지 할 수 있습니다."
+          ],
+          "answer": 1,
+          "explain": "매주 수요일 저녁에 있어요. Last week was japchae, kimbap is next week, she has not signed up, and sign-up closes this Friday."
+        },
+        {
           "id": "tk-m1b-l14",
           "type": "choice",
           "skillTag": "topik1-listening-long",
@@ -458,7 +545,7 @@
     },
     {
       "skill": "reading",
-      "minutes": 30,
+      "minutes": 36,
       "items": [
         {
           "id": "tk-m1b-r01",
@@ -766,6 +853,38 @@
           "explain": "주민들이 읽은 책을 가져와서 만든 도서관: residents brought the books."
         },
         {
+          "id": "tk-m1b-r21",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "(   )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "passage": "한국에서는 아기가 태어나고 백 일이 되면 '백일 잔치'를 합니다. 옛날에는 아기가 백 일 동안 건강하게 자라는 것이 쉽지 (   ). 그래서 가족들은 백 일이 된 날 떡과 음식을 준비해서 함께 축하했습니다. 지금도 많은 가족이 이날 사진을 찍고 아기의 건강을 빕니다.",
+          "options": [
+            "않을 것입니다",
+            "않으면",
+            "않아서",
+            "않았습니다"
+          ],
+          "answer": 3,
+          "explain": "옛날에는 (in the past) needs the past tense, and the full stop needs a finished sentence: 쉽지 않았습니다."
+        },
+        {
+          "id": "tk-m1b-r22",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "무엇에 대한 이야기인지 맞는 것을 고르십시오.",
+          "passage": "한국에서는 아기가 태어나고 백 일이 되면 '백일 잔치'를 합니다. 옛날에는 아기가 백 일 동안 건강하게 자라는 것이 쉽지 (   ). 그래서 가족들은 백 일이 된 날 떡과 음식을 준비해서 함께 축하했습니다. 지금도 많은 가족이 이날 사진을 찍고 아기의 건강을 빕니다.",
+          "options": [
+            "아기 사진을 찍는 방법",
+            "백일 잔치를 하는 이유",
+            "떡을 만드는 방법",
+            "아기 옷을 사는 곳"
+          ],
+          "answer": 1,
+          "explain": "The text explains the 100th-day party and why families held it: surviving the first hundred days used to be hard."
+        },
+        {
           "id": "tk-m1b-r19",
           "type": "choice",
           "skillTag": "topik1-reading-long",
@@ -804,6 +923,38 @@
           ],
           "answer": 1,
           "explain": "The student says Tuesday or Wednesday works. The teacher has yet to confirm a new test date. The wedding is the younger sibling’s."
+        },
+        {
+          "id": "tk-m1b-r23",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "(   )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "passage": "우리 회사 1층 휴게실에는 작은 화분이 많이 있습니다. 작년 봄에 사장님이 직원들에게 화분을 하나씩 나누어 주셨습니다. 처음에는 물 주는 것을 자주 잊어버려서 꽃이 금방 시들었습니다. 그래서 동료들과 요일을 정해서 돌아가면서 물을 주기로 했습니다. 그 뒤로 화분들이 (   ). 지금은 점심시간마다 화분 앞에서 사진을 찍는 직원들도 있습니다.",
+          "options": [
+            "잘 자라기 시작했습니다",
+            "모두 없어졌습니다",
+            "더 빨리 시들었습니다",
+            "1층에서 사라졌습니다"
+          ],
+          "answer": 0,
+          "explain": "After the staff took turns watering, things got better, and people now take photos with the plants: 잘 자라기 시작했습니다."
+        },
+        {
+          "id": "tk-m1b-r24",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "이 글의 내용으로 알 수 있는 것을 고르십시오.",
+          "passage": "우리 회사 1층 휴게실에는 작은 화분이 많이 있습니다. 작년 봄에 사장님이 직원들에게 화분을 하나씩 나누어 주셨습니다. 처음에는 물 주는 것을 자주 잊어버려서 꽃이 금방 시들었습니다. 그래서 동료들과 요일을 정해서 돌아가면서 물을 주기로 했습니다. 그 뒤로 화분들이 (   ). 지금은 점심시간마다 화분 앞에서 사진을 찍는 직원들도 있습니다.",
+          "options": [
+            "사장님은 올해 화분을 나누어 주셨습니다.",
+            "직원들은 처음부터 물을 잘 주었습니다.",
+            "직원들은 화분을 함께 돌보고 있습니다.",
+            "화분은 모두 사장님 방에 있습니다."
+          ],
+          "answer": 2,
+          "explain": "They set days and take turns watering, so they look after the plants together. The plants came last spring, watering was often forgotten at first, and they are in the ground-floor lounge."
         }
       ]
     }

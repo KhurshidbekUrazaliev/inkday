@@ -2,7 +2,7 @@
   "sections": [
     {
       "skill": "reading",
-      "minutes": 14,
+      "minutes": 17,
       "items": [
         {
           "id": "tk-spr-01",
@@ -125,6 +125,22 @@
           "explain": "The paragraph argues for thoughtful gifts; a heartfelt gift brings joy whatever it costs."
         },
         {
+          "id": "tk-spr-11",
+          "type": "choice",
+          "skillTag": "topik2-reading-idiom",
+          "points": 2,
+          "prompt": "(   )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "passage": "새로 온 팀장은 회의 때마다 직원들의 의견에 (   ). 작은 제안이라도 끝까지 듣고, 좋은 생각은 바로 업무에 반영했다. 그러자 조용하던 직원들도 하나둘 자신의 생각을 말하기 시작했다.",
+          "options": [
+            "입을 다물었다",
+            "귀를 기울였다",
+            "눈을 감았다",
+            "손을 뗐다"
+          ],
+          "answer": 1,
+          "explain": "She heard every suggestion out and acted on the good ones, and quiet staff began to speak up: she listened closely, 귀를 기울였다."
+        },
+        {
           "id": "tk-spr-07",
           "type": "choice",
           "skillTag": "topik2-reading-headline",
@@ -139,6 +155,22 @@
           ],
           "answer": 0,
           "explain": "물량 폭증 (a surge in volume) causes 배송 지연 (delays) before the holiday."
+        },
+        {
+          "id": "tk-spr-12",
+          "type": "choice",
+          "skillTag": "topik2-reading-agree",
+          "points": 2,
+          "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.",
+          "passage": "측우기는 비가 내린 양을 재는 기구로, 조선 세종 때인 1441년에 만들어졌다. 그 전에는 땅에 스며든 빗물의 깊이를 재서 비의 양을 짐작했기 때문에 정확하지 않았다. 측우기는 원통 모양의 그릇에 고인 빗물의 깊이를 재는 방식이어서 훨씬 정확하게 비의 양을 알 수 있었다. 조선은 측우기를 전국에 나누어 두고 비의 양을 기록하게 하여 농사에 활용하였다.",
+          "options": [
+            "측우기는 바람의 세기를 재는 기구이다.",
+            "측우기가 만들어지기 전에도 비의 양을 정확하게 알 수 있었다.",
+            "조선은 측우기로 잰 비의 양을 농사에 활용하였다.",
+            "측우기는 한 지역에만 설치되었다."
+          ],
+          "answer": 2,
+          "explain": "비의 양을 기록하게 하여 농사에 활용하였다. It measures rain, earlier methods were not accurate, and it was placed across the country."
         },
         {
           "id": "tk-spr-08",

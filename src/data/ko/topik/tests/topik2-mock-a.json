@@ -2,7 +2,7 @@
   "sections": [
     {
       "skill": "listening",
-      "minutes": 25,
+      "minutes": 33,
       "items": [
         {
           "id": "tk-m2a-l01",
@@ -509,6 +509,195 @@
           ],
           "answer": 2,
           "explain": "음식물이 묻어 있으면 재활용하기 어렵기 때문입니다."
+        },
+        {
+          "id": "tk-m2a-l16",
+          "type": "choice",
+          "skillTag": "topik2-listening-paired",
+          "points": 2,
+          "prompt": "여자가 말하는 의도로 가장 알맞은 것을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "여",
+                "text": "과장님, 다음 달 신입 사원 교육을 이번에는 온라인으로 하는 건 어떨까요?"
+              },
+              {
+                "who": "남",
+                "text": "온라인으로요? 지금까지 계속 본사 회의실에서 했잖아요."
+              },
+              {
+                "who": "여",
+                "text": "네, 그런데 올해는 신입 사원들이 지방 지사에 많이 배치돼서 본사까지 오려면 하루가 꼬박 걸려요. 온라인으로 하면 이동 시간도 줄이고, 교육 내용을 녹화해서 나중에 다시 볼 수도 있어요."
+              },
+              {
+                "who": "남",
+                "text": "그래도 처음 만나는 동료들끼리 얼굴을 보는 것도 중요하지 않을까요?"
+              },
+              {
+                "who": "여",
+                "text": "그래서 첫날만 다 같이 모이고 나머지는 온라인으로 하면 좋을 것 같아요."
+              }
+            ]
+          },
+          "options": [
+            "교육 장소가 바뀐 것을 알리려고",
+            "교육 방식을 바꾸자고 제안하려고",
+            "지방 지사의 문제를 보고하려고",
+            "교육 내용을 녹화하는 방법을 물어보려고"
+          ],
+          "answer": 1,
+          "explain": "She opens with 온라인으로 하는 건 어떨까요? and ends with a plan: meet on the first day, the rest online. She is proposing a new format, not announcing a decision."
+        },
+        {
+          "id": "tk-m2a-l17",
+          "type": "choice",
+          "skillTag": "topik2-listening-paired",
+          "points": 2,
+          "prompt": "들은 내용과 같은 것을 고르십시오.",
+          "audio": {
+            "clip": "tk-m2a-l16",
+            "script": [
+              {
+                "who": "여",
+                "text": "과장님, 다음 달 신입 사원 교육을 이번에는 온라인으로 하는 건 어떨까요?"
+              },
+              {
+                "who": "남",
+                "text": "온라인으로요? 지금까지 계속 본사 회의실에서 했잖아요."
+              },
+              {
+                "who": "여",
+                "text": "네, 그런데 올해는 신입 사원들이 지방 지사에 많이 배치돼서 본사까지 오려면 하루가 꼬박 걸려요. 온라인으로 하면 이동 시간도 줄이고, 교육 내용을 녹화해서 나중에 다시 볼 수도 있어요."
+              },
+              {
+                "who": "남",
+                "text": "그래도 처음 만나는 동료들끼리 얼굴을 보는 것도 중요하지 않을까요?"
+              },
+              {
+                "who": "여",
+                "text": "그래서 첫날만 다 같이 모이고 나머지는 온라인으로 하면 좋을 것 같아요."
+              }
+            ]
+          },
+          "options": [
+            "신입 사원 교육은 지금까지 온라인으로 했다.",
+            "남자는 온라인 교육에 바로 찬성했다.",
+            "여자는 첫날에는 직접 모이자고 했다.",
+            "신입 사원들은 모두 본사에서 일한다."
+          ],
+          "answer": 2,
+          "explain": "첫날만 다 같이 모이고 나머지는 온라인으로. Training has been held in the meeting room, the man raises a concern, and many new staff work at regional branches."
+        },
+        {
+          "id": "tk-m2a-l18",
+          "type": "choice",
+          "skillTag": "topik2-listening-paired",
+          "points": 2,
+          "prompt": "남자가 누구인지 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "여",
+                "text": "이 일을 하신 지 얼마나 되셨어요?"
+              },
+              {
+                "who": "남",
+                "text": "올해로 십오 년째입니다. 저는 주로 오래되어 상한 책을 고치는 일을 합니다. 찢어진 종이를 한 장씩 이어 붙이고, 떨어져 나간 표지는 원래 재료와 비슷한 종이로 다시 만들지요. 책에 따라 몇 달이 걸리기도 합니다. 가장 중요한 건 원래 모습을 최대한 살리는 겁니다. 책을 새것처럼 바꾸기보다 그 책이 지나온 시간을 지키는 일이니까요."
+              }
+            ]
+          },
+          "options": [
+            "책을 수리하는 사람",
+            "책을 쓰는 작가",
+            "헌책을 파는 사람",
+            "도서관 사서"
+          ],
+          "answer": 0,
+          "explain": "He mends torn pages and remakes covers for old, damaged books: a book restorer."
+        },
+        {
+          "id": "tk-m2a-l19",
+          "type": "choice",
+          "skillTag": "topik2-listening-paired",
+          "points": 2,
+          "prompt": "들은 내용과 같은 것을 고르십시오.",
+          "audio": {
+            "clip": "tk-m2a-l18",
+            "script": [
+              {
+                "who": "여",
+                "text": "이 일을 하신 지 얼마나 되셨어요?"
+              },
+              {
+                "who": "남",
+                "text": "올해로 십오 년째입니다. 저는 주로 오래되어 상한 책을 고치는 일을 합니다. 찢어진 종이를 한 장씩 이어 붙이고, 떨어져 나간 표지는 원래 재료와 비슷한 종이로 다시 만들지요. 책에 따라 몇 달이 걸리기도 합니다. 가장 중요한 건 원래 모습을 최대한 살리는 겁니다. 책을 새것처럼 바꾸기보다 그 책이 지나온 시간을 지키는 일이니까요."
+              }
+            ]
+          },
+          "options": [
+            "남자는 이 일을 한 지 오 년이 되었다.",
+            "남자는 상한 책을 새것처럼 바꾼다.",
+            "책을 고치는 데 몇 달이 걸리기도 한다.",
+            "남자는 표지를 새로운 재료로만 만든다."
+          ],
+          "answer": 2,
+          "explain": "책에 따라 몇 달이 걸리기도 합니다. He has done it fifteen years, keeps the book's original look rather than making it new, and uses paper close to the original."
+        },
+        {
+          "id": "tk-m2a-l20",
+          "type": "choice",
+          "skillTag": "topik2-listening-paired",
+          "points": 2,
+          "prompt": "이 대화 전의 내용으로 가장 알맞은 것을 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "여",
+                "text": "그러니까 이 지역에서는 바다에 떠다니는 쓰레기를 모아서 다시 쓸 수 있는 재료로 만들고 있다는 말씀이시군요. 어떤 물건으로 다시 태어나나요?"
+              },
+              {
+                "who": "남",
+                "text": "네, 주로 버려진 그물과 플라스틱 병을 모으는데요. 그물은 깨끗하게 씻어서 잘게 자른 뒤 의자나 화분 같은 생활용품으로 만듭니다. 처음에는 바다 냄새가 난다고 사람들이 꺼렸지만, 세척 과정을 바꾼 뒤로는 주문이 꾸준히 늘고 있습니다. 무엇보다 어민들이 직접 쓰레기를 가져오면서 바다를 지키는 일에 함께하게 되었다는 점이 가장 큰 변화입니다."
+              }
+            ]
+          },
+          "options": [
+            "이 지역의 어민들이 새 그물을 사기 시작했다.",
+            "이 지역에서 플라스틱 사용을 금지했다.",
+            "이 지역의 바다에서 쓰레기가 모두 사라졌다.",
+            "이 지역에서 바다 쓰레기를 모아 재료로 만들고 있다."
+          ],
+          "answer": 3,
+          "explain": "Her first line sums up what came before: 그러니까 ... 바다에 떠다니는 쓰레기를 모아서 다시 쓸 수 있는 재료로 만들고 있다는 말씀이시군요."
+        },
+        {
+          "id": "tk-m2a-l21",
+          "type": "choice",
+          "skillTag": "topik2-listening-paired",
+          "points": 2,
+          "prompt": "들은 내용과 같은 것을 고르십시오.",
+          "audio": {
+            "clip": "tk-m2a-l20",
+            "script": [
+              {
+                "who": "여",
+                "text": "그러니까 이 지역에서는 바다에 떠다니는 쓰레기를 모아서 다시 쓸 수 있는 재료로 만들고 있다는 말씀이시군요. 어떤 물건으로 다시 태어나나요?"
+              },
+              {
+                "who": "남",
+                "text": "네, 주로 버려진 그물과 플라스틱 병을 모으는데요. 그물은 깨끗하게 씻어서 잘게 자른 뒤 의자나 화분 같은 생활용품으로 만듭니다. 처음에는 바다 냄새가 난다고 사람들이 꺼렸지만, 세척 과정을 바꾼 뒤로는 주문이 꾸준히 늘고 있습니다. 무엇보다 어민들이 직접 쓰레기를 가져오면서 바다를 지키는 일에 함께하게 되었다는 점이 가장 큰 변화입니다."
+              }
+            ]
+          },
+          "options": [
+            "그물은 씻은 뒤 잘게 잘라서 쓴다.",
+            "처음부터 사람들이 이 제품을 좋아했다.",
+            "주문이 점점 줄고 있다.",
+            "어민들은 이 일에 참여하지 않는다."
+          ],
+          "answer": 0,
+          "explain": "그물은 깨끗하게 씻어서 잘게 자른 뒤. People were put off by the smell at first, orders are rising, and fishers bring in rubbish themselves."
         }
       ]
     },
@@ -606,7 +795,7 @@
     },
     {
       "skill": "reading",
-      "minutes": 25,
+      "minutes": 42,
       "items": [
         {
           "id": "tk-m2a-r01",
@@ -674,6 +863,24 @@
           ],
           "answer": 1,
           "explain": "Freshly roasted beans (원두): coffee. 향기 alone could suggest perfume, but 원두 decides it."
+        },
+        {
+          "id": "tk-m2a-r16",
+          "type": "choice",
+          "skillTag": "topik2-reading-ads",
+          "points": 2,
+          "prompt": "다음은 무엇에 대한 글인지 고르십시오.",
+          "notice": {
+            "body": "사용 후에는 전원을 꺼 주십시오.\n물기가 있는 손으로 만지지 마십시오.\n어린이의 손이 닿지 않는 곳에 두십시오."
+          },
+          "options": [
+            "사용 순서",
+            "구입 방법",
+            "주의 사항",
+            "교환 안내"
+          ],
+          "answer": 2,
+          "explain": "Switch it off after use, do not touch it with wet hands, keep it away from children: warnings for safe use."
         },
         {
           "id": "tk-m2a-r05",
@@ -769,6 +976,102 @@
           "explain": "Cheap things break and must be bought again, which is why quality saves money."
         },
         {
+          "id": "tk-m2a-r17",
+          "type": "choice",
+          "skillTag": "topik2-reading-linking",
+          "points": 2,
+          "prompt": "(   )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "passage": "흔히 아이들은 놀이를 통해 많은 것을 배운다고 한다. 블록을 쌓으며 모양과 균형을 익히고, 친구와 역할 놀이를 하며 다른 사람의 입장을 생각해 보게 된다. (   ) 놀이가 공부를 방해한다고 생각해 아이의 놀이 시간을 줄이는 부모도 있다. 그러나 충분히 놀아 본 아이는 스스로 문제를 해결하는 힘도 키울 수 있다. 놀이 시간을 아끼기보다 아이가 마음껏 놀 수 있는 환경을 만들어 주어야 한다.",
+          "options": [
+            "그런데도",
+            "게다가",
+            "예를 들어",
+            "따라서"
+          ],
+          "answer": 0,
+          "explain": "Play teaches children a lot, and yet some parents cut play time: a result against what the first sentences lead you to expect, so 그런데도."
+        },
+        {
+          "id": "tk-m2a-r18",
+          "type": "choice",
+          "skillTag": "topik2-reading-linking",
+          "points": 2,
+          "prompt": "위 글의 주제로 가장 알맞은 것을 고르십시오.",
+          "passage": "흔히 아이들은 놀이를 통해 많은 것을 배운다고 한다. 블록을 쌓으며 모양과 균형을 익히고, 친구와 역할 놀이를 하며 다른 사람의 입장을 생각해 보게 된다. (   ) 놀이가 공부를 방해한다고 생각해 아이의 놀이 시간을 줄이는 부모도 있다. 그러나 충분히 놀아 본 아이는 스스로 문제를 해결하는 힘도 키울 수 있다. 놀이 시간을 아끼기보다 아이가 마음껏 놀 수 있는 환경을 만들어 주어야 한다.",
+          "options": [
+            "블록 놀이는 균형 감각을 길러 준다.",
+            "아이들의 공부 시간을 늘려야 한다.",
+            "아이가 충분히 놀 수 있는 환경을 만들어 주어야 한다.",
+            "역할 놀이는 친구와 함께 해야 한다."
+          ],
+          "answer": 2,
+          "explain": "The last sentence states the writer's point with -아/어야 한다: give children room to play. Blocks and role play are examples."
+        },
+        {
+          "id": "tk-m2a-r19",
+          "type": "choice",
+          "skillTag": "topik2-reading-idiom",
+          "points": 2,
+          "prompt": "(   )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "passage": "우리 동네 빵집 사장님은 동네에 일이 생기면 언제나 (   ). 지난겨울 눈이 많이 와서 길이 막혔을 때도 가장 먼저 나와 눈을 치웠고, 혼자 사는 어르신들 댁에 빵을 가져다드렸다. 사장님 덕분에 이웃들도 하나둘 함께 나서기 시작했다. 요즘은 주말마다 주민들이 모여 골목을 청소한다.",
+          "options": [
+            "손을 뗀다",
+            "발 벗고 나선다",
+            "귀를 막는다",
+            "눈을 감는다"
+          ],
+          "answer": 1,
+          "explain": "He was first out to clear the snow and brought bread to older neighbours: he eagerly steps in to help, 발 벗고 나선다. 손을 떼다 means to pull out of something."
+        },
+        {
+          "id": "tk-m2a-r20",
+          "type": "choice",
+          "skillTag": "topik2-reading-idiom",
+          "points": 2,
+          "prompt": "위 글의 내용과 같은 것을 고르십시오.",
+          "passage": "우리 동네 빵집 사장님은 동네에 일이 생기면 언제나 (   ). 지난겨울 눈이 많이 와서 길이 막혔을 때도 가장 먼저 나와 눈을 치웠고, 혼자 사는 어르신들 댁에 빵을 가져다드렸다. 사장님 덕분에 이웃들도 하나둘 함께 나서기 시작했다. 요즘은 주말마다 주민들이 모여 골목을 청소한다.",
+          "options": [
+            "빵집 사장님은 지난겨울 눈을 치우지 않았다.",
+            "주민들은 매일 골목을 청소한다.",
+            "사장님은 혼자 사는 사람이다.",
+            "사장님은 어르신들 댁에 빵을 가져다드렸다."
+          ],
+          "answer": 3,
+          "explain": "혼자 사는 어르신들 댁에 빵을 가져다드렸다. He cleared the snow first, residents clean on weekends, and it is the older neighbours who live alone."
+        },
+        {
+          "id": "tk-m2a-r21",
+          "type": "choice",
+          "skillTag": "topik2-reading-story",
+          "points": 2,
+          "prompt": "밑줄 친 부분에 나타난 '나'의 심정으로 가장 알맞은 것을 고르십시오.",
+          "passage": "아버지는 말수가 적은 분이셨다. 내가 대학에 합격했을 때도 '수고했다'는 한마디뿐이었다. 나는 그런 아버지가 늘 조금 서운했다. 그런데 이삿짐을 싸던 날, 아버지의 책상 서랍에서 낡은 공책 한 권을 발견했다. 그 안에는 내가 초등학교 때 받은 상장부터 대학 합격 소식이 실린 학교 신문까지 꼼꼼하게 붙어 있었다. __나는 공책을 손에 든 채 한참 동안 그 자리에 서 있었다.__",
+          "options": [
+            "답답하고 속상하다",
+            "부럽고 샘이 난다",
+            "놀랍고 뭉클하다",
+            "지루하고 귀찮다"
+          ],
+          "answer": 2,
+          "explain": "The writer thought their father showed no interest, then finds every certificate and clipping kept with care. Standing still with the notebook shows surprise and being deeply moved."
+        },
+        {
+          "id": "tk-m2a-r22",
+          "type": "choice",
+          "skillTag": "topik2-reading-story",
+          "points": 2,
+          "prompt": "위 글의 내용과 같은 것을 고르십시오.",
+          "passage": "아버지는 말수가 적은 분이셨다. 내가 대학에 합격했을 때도 '수고했다'는 한마디뿐이었다. 나는 그런 아버지가 늘 조금 서운했다. 그런데 이삿짐을 싸던 날, 아버지의 책상 서랍에서 낡은 공책 한 권을 발견했다. 그 안에는 내가 초등학교 때 받은 상장부터 대학 합격 소식이 실린 학교 신문까지 꼼꼼하게 붙어 있었다. __나는 공책을 손에 든 채 한참 동안 그 자리에 서 있었다.__",
+          "options": [
+            "아버지는 내 합격 소식을 듣고 많은 말씀을 하셨다.",
+            "공책에는 내가 받은 상장이 붙어 있었다.",
+            "나는 대학에 떨어졌다.",
+            "공책은 내 책상 서랍에 있었다."
+          ],
+          "answer": 1,
+          "explain": "내가 초등학교 때 받은 상장부터 ... 붙어 있었다. The father said only one word, the writer got into university, and the notebook was in the father's desk."
+        },
+        {
           "id": "tk-m2a-r09",
           "type": "choice",
           "skillTag": "topik2-reading-blank",
@@ -815,6 +1118,22 @@
           ],
           "answer": 1,
           "explain": "주춤 is a slowdown in online growth, and store visits rise again."
+        },
+        {
+          "id": "tk-m2a-r23",
+          "type": "choice",
+          "skillTag": "topik2-reading-agree",
+          "points": 2,
+          "prompt": "다음을 읽고 내용이 같은 것을 고르십시오.",
+          "passage": "해녀는 산소통 같은 장비 없이 바다에 들어가 전복, 소라, 성게 등을 따는 여성을 말한다. 해녀들은 물속에서 숨을 참고 일하다가 물 위로 올라와 '호오이' 하는 소리를 내며 숨을 내쉬는데, 이를 '숨비소리'라고 한다. 해녀들은 실력에 따라 상군, 중군, 하군으로 나뉘며, 경험이 많은 해녀가 바다에 대한 지식을 다른 해녀들에게 전해 준다. 이러한 공동체 문화를 인정받아 '제주 해녀 문화'는 2016년 유네스코 인류무형문화유산으로 등재되었다.",
+          "options": [
+            "해녀들은 실력에 따라 무리가 나뉜다.",
+            "해녀는 산소통을 메고 바다에 들어간다.",
+            "숨비소리는 해녀가 물속에서 부르는 노래이다.",
+            "제주 해녀 문화는 2016년에 처음 시작되었다."
+          ],
+          "answer": 0,
+          "explain": "실력에 따라 상군, 중군, 하군으로 나뉘며. Haenyeo dive without air tanks, the sumbi sound is breathing out at the surface, and 2016 is the year of the UNESCO listing."
         },
         {
           "id": "tk-m2a-r12",
@@ -866,6 +1185,70 @@
           "explain": "At ㉢ the painted streets have become a popular photo spot. 그 결과 introduces the increase in visitors, which the next sentence picks up with 관광객이 늘자."
         },
         {
+          "id": "tk-m2a-r24",
+          "type": "choice",
+          "skillTag": "topik2-reading-story",
+          "points": 2,
+          "prompt": "밑줄 친 부분에 나타난 영호 씨의 심정으로 가장 알맞은 것을 고르십시오.",
+          "passage": "영호 씨는 삼십 년 동안 운영하던 시계방의 문을 닫기로 했다. 요즘은 시계를 고치러 오는 손님이 한 달에 몇 명도 되지 않았다. 마지막 날, 영호 씨는 진열장을 정리하다가 구석에서 오래된 손목시계 하나를 발견했다. 이십 년 전 한 학생이 맡기고 찾아가지 않은 시계였다. 그때 가게 문이 열리더니 양복을 입은 중년의 남자가 들어왔다. \"혹시 이십 년 전에 맡긴 시계가 아직 있을까요? 아버지께 받은 첫 선물이었는데, 그동안 외국에서 지내느라 찾으러 오지 못했습니다.\" __영호 씨는 시계를 꺼내 남자의 손에 올려놓으며 환하게 웃었다.__",
+          "options": [
+            "아쉽고 후회스럽다",
+            "귀찮고 불편하다",
+            "당황스럽고 불안하다",
+            "반갑고 뿌듯하다"
+          ],
+          "answer": 3,
+          "explain": "On his last day the owner of a watch he kept for twenty years walks in, and he hands it over with a broad smile: glad to see him and proud to have kept it."
+        },
+        {
+          "id": "tk-m2a-r25",
+          "type": "choice",
+          "skillTag": "topik2-reading-story",
+          "points": 2,
+          "prompt": "위 글의 내용으로 알 수 있는 것을 고르십시오.",
+          "passage": "영호 씨는 삼십 년 동안 운영하던 시계방의 문을 닫기로 했다. 요즘은 시계를 고치러 오는 손님이 한 달에 몇 명도 되지 않았다. 마지막 날, 영호 씨는 진열장을 정리하다가 구석에서 오래된 손목시계 하나를 발견했다. 이십 년 전 한 학생이 맡기고 찾아가지 않은 시계였다. 그때 가게 문이 열리더니 양복을 입은 중년의 남자가 들어왔다. \"혹시 이십 년 전에 맡긴 시계가 아직 있을까요? 아버지께 받은 첫 선물이었는데, 그동안 외국에서 지내느라 찾으러 오지 못했습니다.\" __영호 씨는 시계를 꺼내 남자의 손에 올려놓으며 환하게 웃었다.__",
+          "options": [
+            "영호 씨는 시계방을 계속 운영할 것이다.",
+            "남자는 이십 년 전에 시계를 맡긴 그 학생이다.",
+            "시계방에는 요즘 손님이 많다.",
+            "남자는 아버지에게 시계를 선물하려고 왔다."
+          ],
+          "answer": 1,
+          "explain": "A student left the watch twenty years ago, and the man asks for the watch he left twenty years ago: he is that student, now grown up. The shop is closing and has few customers."
+        },
+        {
+          "id": "tk-m2a-r26",
+          "type": "choice",
+          "skillTag": "topik2-reading-long",
+          "points": 2,
+          "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.",
+          "passage": "최근 많은 도시가 자동차 도로를 줄이고 그 자리에 보행자 거리와 자전거 도로를 만들고 있다. 처음에는 차가 다니기 불편해지면 주변 상점의 손님이 줄어들 것이라는 걱정이 많았다. 그러나 걷기 좋은 거리가 생기자 오히려 사람들이 천천히 머물며 가게를 둘러보는 경우가 늘었다. 거리를 (   ) 지역 경제에도 도움이 될 수 있는 것이다. 도시를 계획할 때 자동차보다 사람이 중심이 되는 공간을 먼저 생각해야 하는 이유가 여기에 있다.",
+          "options": [
+            "사람 중심으로 바꾸는 것이",
+            "자동차 중심으로 넓히는 것이",
+            "상점을 줄이는 것이",
+            "도로를 새로 만드는 것이"
+          ],
+          "answer": 0,
+          "explain": "People stayed longer and browsed once streets became good for walking, so changing streets to put people first can help local business too."
+        },
+        {
+          "id": "tk-m2a-r27",
+          "type": "choice",
+          "skillTag": "topik2-reading-long",
+          "points": 2,
+          "prompt": "위 글의 주제로 가장 알맞은 것을 고르십시오.",
+          "passage": "최근 많은 도시가 자동차 도로를 줄이고 그 자리에 보행자 거리와 자전거 도로를 만들고 있다. 처음에는 차가 다니기 불편해지면 주변 상점의 손님이 줄어들 것이라는 걱정이 많았다. 그러나 걷기 좋은 거리가 생기자 오히려 사람들이 천천히 머물며 가게를 둘러보는 경우가 늘었다. 거리를 (   ) 지역 경제에도 도움이 될 수 있는 것이다. 도시를 계획할 때 자동차보다 사람이 중심이 되는 공간을 먼저 생각해야 하는 이유가 여기에 있다.",
+          "options": [
+            "상점 주인들은 보행자 거리를 싫어한다.",
+            "자동차 도로를 더 넓혀야 한다.",
+            "자전거 도로는 위험하다.",
+            "도시는 사람이 중심이 되는 공간을 먼저 생각해야 한다."
+          ],
+          "answer": 3,
+          "explain": "The closing sentence gives the point: plan cities around people before cars. The shopkeepers' worry is the view the passage answers."
+        },
+        {
           "id": "tk-m2a-r15",
           "type": "choice",
           "skillTag": "topik2-reading-long",
@@ -880,6 +1263,54 @@
           ],
           "answer": 2,
           "explain": "그러나 시설만으로는 한계가 있다; 무엇보다 (above all) personal habits matter."
+        },
+        {
+          "id": "tk-m2a-r28",
+          "type": "choice",
+          "skillTag": "topik2-reading-long",
+          "points": 2,
+          "prompt": "필자가 이 글을 쓴 목적으로 가장 알맞은 것을 고르십시오.",
+          "passage": "최근 일부 지역에서는 동네 의원이 문을 닫으면서 주민들이 진료를 받기 위해 먼 도시까지 가야 하는 일이 늘고 있다. 특히 차가 없는 노인들은 병원에 한 번 다녀오는 데 하루를 다 쓰기도 한다. 이를 해결하기 위해 화상으로 의사와 상담하는 원격 진료를 도입하자는 의견이 나오고 있다. 원격 진료는 이동이 어려운 환자들도 집에서 진료를 받을 수 있게 해 준다는 점에서 의미가 있다. 그러나 (   ) 화면만으로는 정확한 진단이 어려운 경우도 있다. 또한 기계 사용이 익숙하지 않은 노인들에게는 또 다른 벽이 될 수 있다. 따라서 원격 진료를 도입하더라도 정기적인 방문 진료와 사용 교육을 함께 마련해야 한다. 기술은 의료가 닿지 않는 곳을 채우는 데 쓰여야 할 것이다.",
+          "options": [
+            "동네 의원이 문을 닫는 이유를 분석하기 위해",
+            "원격 진료를 전면 금지하자고 주장하기 위해",
+            "원격 진료를 도입할 때 함께 필요한 조건을 제시하기 위해",
+            "노인들에게 기계 사용법을 가르치기 위해"
+          ],
+          "answer": 2,
+          "explain": "The writer accepts the value of remote care, lists its limits, and ends with 따라서 ... 함께 마련해야 한다: the conditions it needs."
+        },
+        {
+          "id": "tk-m2a-r29",
+          "type": "choice",
+          "skillTag": "topik2-reading-long",
+          "points": 2,
+          "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.",
+          "passage": "최근 일부 지역에서는 동네 의원이 문을 닫으면서 주민들이 진료를 받기 위해 먼 도시까지 가야 하는 일이 늘고 있다. 특히 차가 없는 노인들은 병원에 한 번 다녀오는 데 하루를 다 쓰기도 한다. 이를 해결하기 위해 화상으로 의사와 상담하는 원격 진료를 도입하자는 의견이 나오고 있다. 원격 진료는 이동이 어려운 환자들도 집에서 진료를 받을 수 있게 해 준다는 점에서 의미가 있다. 그러나 (   ) 화면만으로는 정확한 진단이 어려운 경우도 있다. 또한 기계 사용이 익숙하지 않은 노인들에게는 또 다른 벽이 될 수 있다. 따라서 원격 진료를 도입하더라도 정기적인 방문 진료와 사용 교육을 함께 마련해야 한다. 기술은 의료가 닿지 않는 곳을 채우는 데 쓰여야 할 것이다.",
+          "options": [
+            "의사가 환자를 직접 보고 진찰하는 것과 달리",
+            "환자가 병원에 직접 가는 것처럼",
+            "노인들이 기계를 잘 다루기 때문에",
+            "동네 의원이 많아지면서"
+          ],
+          "answer": 0,
+          "explain": "The sentence explains why a screen alone can make diagnosis hard: unlike a doctor examining the patient in person."
+        },
+        {
+          "id": "tk-m2a-r30",
+          "type": "choice",
+          "skillTag": "topik2-reading-long",
+          "points": 2,
+          "prompt": "위 글의 내용과 같은 것을 고르십시오.",
+          "passage": "최근 일부 지역에서는 동네 의원이 문을 닫으면서 주민들이 진료를 받기 위해 먼 도시까지 가야 하는 일이 늘고 있다. 특히 차가 없는 노인들은 병원에 한 번 다녀오는 데 하루를 다 쓰기도 한다. 이를 해결하기 위해 화상으로 의사와 상담하는 원격 진료를 도입하자는 의견이 나오고 있다. 원격 진료는 이동이 어려운 환자들도 집에서 진료를 받을 수 있게 해 준다는 점에서 의미가 있다. 그러나 (   ) 화면만으로는 정확한 진단이 어려운 경우도 있다. 또한 기계 사용이 익숙하지 않은 노인들에게는 또 다른 벽이 될 수 있다. 따라서 원격 진료를 도입하더라도 정기적인 방문 진료와 사용 교육을 함께 마련해야 한다. 기술은 의료가 닿지 않는 곳을 채우는 데 쓰여야 할 것이다.",
+          "options": [
+            "원격 진료로 모든 진단을 정확하게 할 수 있다.",
+            "차가 없는 노인들은 병원에 다녀오는 데 오랜 시간이 걸리기도 한다.",
+            "최근 동네 의원이 늘어나고 있다.",
+            "필자는 방문 진료를 없애야 한다고 본다."
+          ],
+          "answer": 1,
+          "explain": "차가 없는 노인들은 병원에 한 번 다녀오는 데 하루를 다 쓰기도 한다. Local clinics are closing, and the writer wants home visits alongside remote care."
         }
       ]
     }

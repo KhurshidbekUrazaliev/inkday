@@ -2,7 +2,7 @@
   "sections": [
     {
       "skill": "listening",
-      "minutes": 20,
+      "minutes": 22,
       "items": [
         {
           "id": "tk-m1a-l01",
@@ -413,12 +413,99 @@
           ],
           "answer": 1,
           "explain": "Cars must be moved out before two: you cannot leave them underground during the cleaning."
+        },
+        {
+          "id": "tk-m1a-l16",
+          "type": "choice",
+          "skillTag": "topik1-listening-long",
+          "points": 3,
+          "prompt": "두 사람이 주로 무엇에 대해 이야기하고 있는지 고르십시오.",
+          "audio": {
+            "script": [
+              {
+                "who": "남",
+                "text": "리나 씨, 요즘 주말에도 바빠요?"
+              },
+              {
+                "who": "여",
+                "text": "네, 토요일마다 빵집에서 아르바이트를 해요. 아침 여덟 시부터 오후 두 시까지 일해요."
+              },
+              {
+                "who": "남",
+                "text": "힘들지 않아요?"
+              },
+              {
+                "who": "여",
+                "text": "조금 힘들지만 빵 만드는 것도 배우고, 손님들하고 한국어로 이야기할 수 있어서 좋아요."
+              },
+              {
+                "who": "남",
+                "text": "저도 아르바이트를 찾고 있는데 그 빵집에서 사람을 더 뽑아요?"
+              },
+              {
+                "who": "여",
+                "text": "다음 달에 한 명 더 뽑는대요. 제가 사장님께 물어봐 줄게요."
+              }
+            ]
+          },
+          "options": [
+            "주말 여행",
+            "빵 만드는 방법",
+            "아르바이트",
+            "한국어 공부"
+          ],
+          "answer": 2,
+          "explain": "They talk about her Saturday job at the bakery and whether he can work there too. Making bread and speaking Korean are reasons she likes it."
+        },
+        {
+          "id": "tk-m1a-l17",
+          "type": "choice",
+          "skillTag": "topik1-listening-long",
+          "points": 4,
+          "prompt": "들은 내용과 같은 것을 고르십시오.",
+          "audio": {
+            "clip": "tk-m1a-l16",
+            "script": [
+              {
+                "who": "남",
+                "text": "리나 씨, 요즘 주말에도 바빠요?"
+              },
+              {
+                "who": "여",
+                "text": "네, 토요일마다 빵집에서 아르바이트를 해요. 아침 여덟 시부터 오후 두 시까지 일해요."
+              },
+              {
+                "who": "남",
+                "text": "힘들지 않아요?"
+              },
+              {
+                "who": "여",
+                "text": "조금 힘들지만 빵 만드는 것도 배우고, 손님들하고 한국어로 이야기할 수 있어서 좋아요."
+              },
+              {
+                "who": "남",
+                "text": "저도 아르바이트를 찾고 있는데 그 빵집에서 사람을 더 뽑아요?"
+              },
+              {
+                "who": "여",
+                "text": "다음 달에 한 명 더 뽑는대요. 제가 사장님께 물어봐 줄게요."
+              }
+            ]
+          },
+          "options": [
+            "여자는 일요일마다 빵집에서 일합니다.",
+            "여자는 오후 두 시까지 일합니다.",
+            "남자는 빵집에서 일하고 있습니다.",
+            "빵집은 이번 달에 사람을 뽑습니다."
+          ],
+          "answer": 1,
+          "explain": "아침 여덟 시부터 오후 두 시까지 일해요. She works on Saturdays, the man is still looking for a job, and the bakery hires next month."
         }
       ]
     },
     {
       "skill": "reading",
-      "minutes": 30,
+      "minutes": 36,
       "items": [
         {
           "id": "tk-m1a-r01",
@@ -722,6 +809,38 @@
           "explain": "친구가 준비한 김밥 says the friend brought the gimbap. The mountain was not high, and the next trip is planned for next month."
         },
         {
+          "id": "tk-m1a-r21",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "(   )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "passage": "한국 사람들은 이사를 하거나 가게를 열면 이웃에게 떡을 (   ). 떡을 나누면서 앞으로 잘 지내자는 인사를 하는 것입니다. 요즘은 떡 대신 작은 과자나 수건을 주는 사람도 있습니다. 하지만 이웃과 가깝게 지내고 싶은 마음은 같습니다.",
+          "options": [
+            "나누어 줄까요",
+            "나누어 주려고",
+            "나누어 줍니다",
+            "나누어 주지만"
+          ],
+          "answer": 2,
+          "explain": "The sentence ends with a full stop and states a custom, so it needs a finished statement: 나누어 줍니다."
+        },
+        {
+          "id": "tk-m1a-r22",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "무엇에 대한 이야기인지 맞는 것을 고르십시오.",
+          "passage": "한국 사람들은 이사를 하거나 가게를 열면 이웃에게 떡을 (   ). 떡을 나누면서 앞으로 잘 지내자는 인사를 하는 것입니다. 요즘은 떡 대신 작은 과자나 수건을 주는 사람도 있습니다. 하지만 이웃과 가깝게 지내고 싶은 마음은 같습니다.",
+          "options": [
+            "떡을 만드는 방법",
+            "이웃에게 떡을 나누는 이유",
+            "가게를 여는 방법",
+            "이사하는 날짜"
+          ],
+          "answer": 1,
+          "explain": "The text says why people share rice cakes with neighbours: to greet them and get along. How to make rice cakes or open a shop is not discussed."
+        },
+        {
           "id": "tk-m1a-r19",
           "type": "choice",
           "skillTag": "topik1-reading-long",
@@ -760,6 +879,38 @@
           ],
           "answer": 3,
           "explain": "회사 일 때문에 ... 늦을 것 같습니다. They registered this month, take the 7 pm class and want to switch from next week."
+        },
+        {
+          "id": "tk-m1a-r23",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "(   )에 들어갈 말로 가장 알맞은 것을 고르십시오.",
+          "passage": "저는 한국에 온 지 일 년이 되었습니다. 처음에는 한국어를 잘 못해서 식당에서 주문하는 것도 어려웠습니다. 그래서 매일 저녁 한국어 라디오를 들으면서 따라 했습니다. 모르는 단어는 공책에 써서 다음 날 친구에게 물어봤습니다. 이렇게 공부하니까 지금은 친구들과 한국어로 (   ). 다음 달에는 한국어능력시험도 볼 생각입니다.",
+          "options": [
+            "이야기할 수 없습니다",
+            "이야기할 수 있게 되었습니다",
+            "이야기하지 않습니다",
+            "이야기하고 싶지 않습니다"
+          ],
+          "answer": 1,
+          "explain": "이렇게 공부하니까 지금은 (because I studied like this, now ...) points to a result: 이야기할 수 있게 되었습니다."
+        },
+        {
+          "id": "tk-m1a-r24",
+          "type": "choice",
+          "skillTag": "topik1-reading-long",
+          "points": 3,
+          "prompt": "이 글의 내용으로 알 수 있는 것을 고르십시오.",
+          "passage": "저는 한국에 온 지 일 년이 되었습니다. 처음에는 한국어를 잘 못해서 식당에서 주문하는 것도 어려웠습니다. 그래서 매일 저녁 한국어 라디오를 들으면서 따라 했습니다. 모르는 단어는 공책에 써서 다음 날 친구에게 물어봤습니다. 이렇게 공부하니까 지금은 친구들과 한국어로 (   ). 다음 달에는 한국어능력시험도 볼 생각입니다.",
+          "options": [
+            "이 사람은 한국에 온 지 한 달이 되었습니다.",
+            "이 사람은 모르는 단어를 선생님에게 물어봤습니다.",
+            "이 사람은 처음부터 식당에서 주문을 잘했습니다.",
+            "이 사람의 한국어 실력이 처음보다 좋아졌습니다."
+          ],
+          "answer": 3,
+          "explain": "Ordering food was hard at first; after studying this way the writer now talks with friends and plans to take TOPIK, so their Korean has improved. They have been in Korea a year and asked friends, not a teacher."
         }
       ]
     }

@@ -52,9 +52,9 @@
   ],
   "tests": [
     { "slug": "diagnostic", "kind": "diagnostic", "level": "I", "title": "Quick level check", "minutes": 20, "plays": 2, "summary": "20 questions from beginner to intermediate. Tells you which track to start with." },
-    { "slug": "topik1-mock-a", "kind": "mock", "level": "I", "title": "TOPIK I mock test A", "minutes": 50, "plays": 2, "summary": "15 listening and 20 reading questions in 50 minutes, scaled to the 200-point TOPIK I score." },
-    { "slug": "topik1-mock-b", "kind": "mock", "level": "I", "title": "TOPIK I mock test B", "minutes": 50, "plays": 2, "summary": "A second half-length TOPIK I with new questions. Take it a week or two after mock A." },
-    { "slug": "topik2-mock-a", "kind": "mock", "level": "II", "title": "TOPIK II mock test A", "minutes": 100, "plays": 1, "summary": "15 listening, 4 writing and 15 reading questions. Writing is self-scored with the rubric and model answers." },
-    { "slug": "topik2-reading-sprint", "kind": "section", "level": "II", "title": "TOPIK II reading sprint", "minutes": 14, "summary": "10 reading questions in 14 minutes: the pace the real reading section needs." }
+    { "slug": "topik1-mock-a", "kind": "mock", "level": "I", "title": "TOPIK I mock test A", "minutes": 58, "plays": 2, "summary": "17 listening and 24 reading questions in 58 minutes, scaled to the 200-point TOPIK I score." },
+    { "slug": "topik1-mock-b", "kind": "mock", "level": "I", "title": "TOPIK I mock test B", "minutes": 58, "plays": 2, "summary": "A second half-length TOPIK I with new questions. Take it a week or two after mock A." },
+    { "slug": "topik2-mock-a", "kind": "mock", "level": "II", "title": "TOPIK II mock test A", "minutes": 125, "plays": 1, "summary": "21 listening, 4 writing and 30 reading questions. Writing is self-scored with the rubric and model answers." },
+    { "slug": "topik2-reading-sprint", "kind": "section", "level": "II", "title": "TOPIK II reading sprint", "minutes": 17, "summary": "12 reading questions in 17 minutes: the pace the real reading section needs." }
   ]
 }
