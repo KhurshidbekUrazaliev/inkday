@@ -1,3 +1,5 @@
+import { t } from '../i18n/index.js';
+
 /** Circular progress ring. value 0..1 */
 export function Ring({ value, size = 44, stroke = 4, label, children, tone = 'accent' }) {
   const r = (size - stroke) / 2;
@@ -23,9 +25,9 @@ export function Ring({ value, size = 44, stroke = 4, label, children, tone = 'ac
 
 /** Five small bars showing a word's review box (0 = new, 5 = long-term). */
 export function Mastery({ level, label = true }) {
-  const names = ['New', 'Learning', 'Learning', 'Familiar', 'Strong', 'Mastered'];
+  const names = [t('New'), t('Learning'), t('Learning'), t('Familiar'), t('Strong'), t('Mastered')];
   return (
-    <span className="mastery" data-level={level} title={names[level]} role="img" aria-label={`Mastery: ${names[level]}`}>
+    <span className="mastery" data-level={level} title={names[level]} role="img" aria-label={t('Mastery: {level}', { level: names[level] })}>
       {[1, 2, 3, 4, 5].map((i) => (
         <i key={i} data-on={i <= level} />
       ))}

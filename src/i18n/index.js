@@ -1,6 +1,7 @@
 // Interface languages. English pages keep their addresses; Uzbek repeats every page under /uz.
 // Strings are written in English in the code, `t('Start practice')`, and looked up in the
 // Uzbek dictionary; anything not translated yet stays in English.
+import { cloneElement, isValidElement } from 'react';
 import uz from './uz.js';
 
 const BASE = import.meta.env?.BASE_URL ?? '/inkday/';
@@ -37,6 +38,20 @@ export function t(text, vars) {
   return fill((current !== 'en' && DICTIONARIES[current]?.[text]) || text, vars);
 }
 
+/**
+ * Like t(), for sentences with icons or emphasis inside: `{name}` placeholders take React elements,
+ * so each language can put them where its word order needs them. Returns an array for JSX.
+ */
+export function tx(text, nodes) {
+  const s = (current !== 'en' && DICTIONARIES[current]?.[text]) || text;
+  return s.split(/(\{\w+\})/).filter(Boolean).map((part, i) => {
+    const m = /^\{(\w+)\}$/.exec(part);
+    if (!m || !(m[1] in nodes)) return part;
+    const node = nodes[m[1]];
+    return isValidElement(node) ? cloneElement(node, { key: i }) : node;
+  });
+}
+
 /** Count-aware text: English picks `one` or `other`, then the result is translated. */
 export function tn(n, one, other, vars = {}) {
   return t(n === 1 ? one : other, { n, ...vars });
@@ -47,6 +62,8 @@ export const translated = (text) => current === 'en' || Boolean(DICTIONARIES[cur
 
 /** A word's meaning in the interface language; English until a translation exists. */
 export const meaningOf = (word) => (current === 'uz' && word.uzbek) || word.english;
+/** "Day 07" in English, "7-kun" in Uzbek. */
+export const dayName = (n) => (current === 'uz' ? `${Number(n)}-kun` : `Day ${String(n).padStart(2, '0')}`);
 /** A day's title in the interface language. */
 export const titleOf = (day) => (current === 'uz' && day.titleUz) || day.title;
 

@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import Lenis from 'lenis';
+import { t } from '../i18n/index.js';
 import { gsap, ScrollTrigger, reducedMotion } from '../lib/motion.js';
 
 const MotionContext = createContext(null);
@@ -70,7 +71,7 @@ export function MotionProvider({ children }) {
       <div className="curtain" ref={curtainRef} aria-hidden="true">
         <div className="curtain__word">
           {label.native && <span lang={/[\u0600-\u06FF]/.test(label.native) ? 'ar' : 'ko'}>{label.native}</span>}
-          {label.en && <small>{label.en}</small>}
+          {label.en && <small>{t(label.en)}</small>}
         </div>
       </div>
     </MotionContext.Provider>

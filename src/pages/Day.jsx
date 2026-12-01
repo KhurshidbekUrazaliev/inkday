@@ -8,7 +8,8 @@ import { ArrowLeft, ArrowRight, Check } from '../components/Icons.jsx';
 import { pad, PLANNED_DAYS } from '../data/index.js';
 import { useCourse } from '../hooks/useCourse.js';
 import { useProgress } from '../hooks/useProgress.js';
-import { MODE_ORDER, MODE_STEPS, MODE_TITLES, dayStatus, wordLevel } from '../lib/stats.js';
+import { MODE_ORDER, dayStatus, modeStep, modeTitle, wordLevel } from '../lib/stats.js';
+import { dayName, meaningOf, t, titleOf } from '../i18n/index.js';
 import { gsap, SplitText, useGSAP, reducedMotion } from '../lib/motion.js';
 import NotFound from './NotFound.jsx';
 import '../styles/day.css';
@@ -16,10 +17,10 @@ import '../styles/day.css';
 const asset = (p) => `${import.meta.env.BASE_URL}${p}`;
 
 const MODE_INFO = {
-  flashcards: { body: 'See it, say it, flip it.', keys: 'Space' },
-  choice: { body: 'Pick the meaning from four.', keys: '1–4' },
-  typing: { body: 'Type the meaning from memory.', keys: 'Enter' },
-  listening: { body: 'Hear it, choose the meaning.', keys: 'R replays' },
+  flashcards: () => t('See it, say it, flip it.'),
+  choice: () => t('Pick the meaning from four.'),
+  typing: () => t('Type the meaning from memory.'),
+  listening: () => t('Hear it, choose the meaning.'),
 };
 
 export default function Day() {
@@ -54,7 +55,7 @@ export default function Day() {
   const next = course.getDay(day.number + 1);
   const unit = Math.ceil(day.number / 10);
   const primary = s.nextMode ?? 'choice';
-  const primaryLabel = !s.nextMode ? 'Practice again' : s.modes.length ? `Continue: ${MODE_TITLES[primary]}` : 'Start the lesson';
+  const primaryLabel = !s.nextMode ? t('Practice again') : s.modes.length ? t('Continue: {mode}', { mode: modeTitle(primary) }) : t('Start the lesson');
 
   return (
     <div ref={ref} key={day.id}>
@@ -63,11 +64,11 @@ export default function Day() {
           <p className="day-hero__crumbs">
             <TLink to={course.path('/course')}>{course.name}</TLink>
             <span aria-hidden="true">/</span>
-            <span>Unit {unit}</span>
+            <span>{t('Unit {n}', { n: unit })}</span>
             <span aria-hidden="true">/</span>
-            <span>Day {pad(day.number)} of {PLANNED_DAYS}</span>
-            {day.status === 'draft' && <span className="badge">Draft list</span>}
-            {day.status === 'reviewed' && <span className="badge">Dictionary-reviewed</span>}
+            <span>{t('{day} of {total}', { day: dayName(day.number), total: PLANNED_DAYS })}</span>
+            {day.status === 'draft' && <span className="badge">{t('Draft list')}</span>}
+            {day.status === 'reviewed' && <span className="badge">{t('Dictionary-reviewed')}</span>}
           </p>
           <h1 className="day-hero__title">
             {/* The split letters are for show; screen readers get the title once, as plain text. */}
@@ -75,13 +76,13 @@ export default function Day() {
               {day.titleNative}
             </span>
             <span className="visually-hidden" lang={lang}>{day.titleNative}</span>
-            <span className="day-hero__en">{day.title}</span>
+            <span className="day-hero__en">{titleOf(day)}</span>
           </h1>
           <dl className="day-hero__stats">
-            <div><dt>Words</dt><dd className="num">{day.words.length}</dd></div>
-            <div><dt>Learned</dt><dd className="num">{s.learned}<span>/{day.words.length}</span></dd></div>
-            <div><dt>Mastered</dt><dd className="num">{s.mastered}</dd></div>
-            <div><dt>Best</dt><dd className="num">{s.best != null ? `${s.best}%` : '–'}</dd></div>
+            <div><dt>{t('Words')}</dt><dd className="num">{day.words.length}</dd></div>
+            <div><dt>{t('Learned')}</dt><dd className="num">{s.learned}<span>/{day.words.length}</span></dd></div>
+            <div><dt>{t('Mastered')}</dt><dd className="num">{s.mastered}</dd></div>
+            <div><dt>{t('Best')}</dt><dd className="num">{s.best != null ? `${s.best}%` : '–'}</dd></div>
           </dl>
         </div>
         {day.cover && (
@@ -90,25 +91,25 @@ export default function Day() {
           </figure>
         )}
 
-        <nav className="lesson-path card" aria-label="Lesson steps">
+        <nav className="lesson-path card" aria-label={t('Lesson steps')}>
           <ol>
             {MODE_ORDER.map((m, k) => {
               const done = s.modes.includes(m);
               const current = m === s.nextMode;
               return (
                 <li key={m}>
-                  <TLink className="lp-step" data-done={done} data-current={current} to={course.path(`/day/${day.number}/practice/${m}`)} native={day.titleNative} en={MODE_TITLES[m]}>
+                  <TLink className="lp-step" data-done={done} data-current={current} to={course.path(`/day/${day.number}/practice/${m}`)} native={day.titleNative} en={modeTitle(m)}>
                     <span className="lp-step__dot">{done ? <Check width={14} height={14} /> : k + 1}</span>
                     <span className="lp-step__text">
-                      <b>{MODE_STEPS[m]}</b>
-                      <span>{MODE_TITLES[m]} · {MODE_INFO[m].body}</span>
+                      <b>{modeStep(m)}</b>
+                      <span>{modeTitle(m)} · {MODE_INFO[m]()}</span>
                     </span>
                   </TLink>
                 </li>
               );
             })}
           </ol>
-          <TLink className="btn btn--lg btn--accent lesson-path__cta" to={course.path(`/day/${day.number}/practice/${primary}`)} native={day.titleNative} en={MODE_TITLES[primary]}>
+          <TLink className="btn btn--lg btn--accent lesson-path__cta" to={course.path(`/day/${day.number}/practice/${primary}`)} native={day.titleNative} en={modeTitle(primary)}>
             {primaryLabel} <ArrowRight />
           </TLink>
         </nav>
@@ -118,22 +119,22 @@ export default function Day() {
         <div className="section-head">
           <div>
             <p className="eyebrow">
-              Vocabulary · <span lang={lang} dir={dir}>{course.vocabularyNative}</span>
+              {t('Vocabulary')} · <span lang={lang} dir={dir}>{course.vocabularyNative}</span>
             </p>
-            <h2 className="h2" id="words-title">The {day.words.length} words</h2>
+            <h2 className="h2" id="words-title">{t('The {n} words', { n: day.words.length })}</h2>
           </div>
           <div className="words__aside">
-            <p className="lede">Tap the speaker, then say each word after the voice. Tap again to hear it slowly. The bars show how well you know it.</p>
+            <p className="lede">{t('Tap the speaker, then say each word after the voice. Tap again to hear it slowly. The bars show how well you know it.')}</p>
             <TLink className="btn btn--ghost" to={course.path(`/day/${day.number}/practice/match`)} native={day.titleNative} en="Match">
-              Play Match <ArrowRight />
+              {t('Play Match')} <ArrowRight />
             </TLink>
           </div>
         </div>
         {day.status === 'draft' && (
           <p className="draft-note">
             {course.id === 'ar'
-              ? 'This list is waiting for its language review. If a word looks wrong, please report it.'
-              : 'This is a new list that hasn’t been checked against class notes yet. If a word looks wrong, please report it.'}
+              ? t('This list is waiting for its language review. If a word looks wrong, please report it.')
+              : t('This is a new list that hasn’t been checked against class notes yet. If a word looks wrong, please report it.')}
           </p>
         )}
         <RevealGroup as="ol" className="words__list" stagger={0.04}>
@@ -142,7 +143,7 @@ export default function Day() {
               <span className="word-row__i num">{pad(k + 1)}</span>
               <span className="word-row__ko ko" lang={lang} dir={dir}>{w.term}</span>
               <span className="word-row__rom">{w.romanization}</span>
-              <span className="word-row__en">{w.english}</span>
+              <span className="word-row__en">{meaningOf(w)}</span>
               <Mastery level={wordLevel(progress, w)} />
               <SpeakButton text={w.term} />
             </li>
@@ -150,21 +151,21 @@ export default function Day() {
         </RevealGroup>
       </section>
 
-      <nav className="day-pager wrap" aria-label="Other days">
+      <nav className="day-pager wrap" aria-label={t('Other days')}>
         {prev ? (
-          <TLink className="day-pager__link" to={course.path(`/day/${prev.number}`)} native={prev.titleNative} en={`Day ${pad(prev.number)}`}>
+          <TLink className="day-pager__link" to={course.path(`/day/${prev.number}`)} native={prev.titleNative} en={dayName(prev.number)}>
             <ArrowLeft />
-            <span><small>Previous · Day {pad(prev.number)}</small><span className="ko" lang={lang} dir={dir}>{prev.titleNative}</span></span>
+            <span><small>{t('Previous')} · {dayName(prev.number)}</small><span className="ko" lang={lang} dir={dir}>{prev.titleNative}</span></span>
           </TLink>
         ) : <span />}
         {next ? (
-          <TLink className="day-pager__link day-pager__link--next" to={course.path(`/day/${next.number}`)} native={next.titleNative} en={`Day ${pad(next.number)}`}>
-            <span><small>Next · Day {pad(next.number)}</small><span className="ko" lang={lang} dir={dir}>{next.titleNative}</span></span>
+          <TLink className="day-pager__link day-pager__link--next" to={course.path(`/day/${next.number}`)} native={next.titleNative} en={dayName(next.number)}>
+            <span><small>{t('Next')} · {dayName(next.number)}</small><span className="ko" lang={lang} dir={dir}>{next.titleNative}</span></span>
             <ArrowRight />
           </TLink>
         ) : (
           <TLink className="day-pager__link day-pager__link--next" to={course.path('/review')} native={course.reviewNative} en="Review">
-            <span><small>Last day</small>Review your due words</span>
+            <span><small>{t('Last day')}</small>{t('Review your due words')}</span>
             <ArrowRight />
           </TLink>
         )}

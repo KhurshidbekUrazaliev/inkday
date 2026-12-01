@@ -9,13 +9,15 @@ import { getDueWords } from '../lib/srs.js';
 import { getStreak } from '../lib/streak.js';
 import { COURSE_LIST, switchPath } from '../data/index.js';
 import { BRAND } from '../data/brand.js';
+import { UZBEK_LIVE, t } from '../i18n/index.js';
+import { LocaleLink } from './LocaleSwitch.jsx';
 
 const TABS = [
-  { to: '/', label: 'Today', Icon: Today, end: true },
-  { to: '/course', label: 'Course', Icon: Course },
-  { to: '/review', label: 'Review', Icon: Repeat, due: true },
-  { to: '/progress', label: 'Progress', Icon: Chart },
-  { to: '/topik', label: 'TOPIK', Icon: Exam, only: 'ko' },
+  { to: '/', label: () => t('Today'), Icon: Today, end: true },
+  { to: '/course', label: () => t('Course'), Icon: Course },
+  { to: '/review', label: () => t('Review'), Icon: Repeat, due: true },
+  { to: '/progress', label: () => t('Progress'), Icon: Chart },
+  { to: '/topik', label: () => 'TOPIK', Icon: Exam, only: 'ko' },
 ];
 
 /** Korean | Arabic switch. Moves to the same page in the other course and remembers the choice. */
@@ -24,7 +26,7 @@ export function LanguageSwitch({ className = '' }) {
   const { pathname } = useLocation();
   const navigate = useNavigate();
   return (
-    <div className={`lang-switch ${className}`} role="group" aria-label="Course language">
+    <div className={`lang-switch ${className}`} role="group" aria-label={t('Course language')}>
       {COURSE_LIST.map((c) => (
         <button
           key={c.id}
@@ -63,11 +65,11 @@ export function Header({ theme, onToggleTheme }) {
     TABS.filter((t) => !t.only || t.only === course.id).map(({ to, label, Icon, end, due: showDue }) => (
       <NavLink key={to} to={course.path(to)} end={end}>
         {cls === 'tab' && <Icon />}
-        <span>{label}</span>
+        <span>{label()}</span>
         {showDue && due > 0 && (
           <span className="count">
             {due > 99 ? '99+' : due}
-            <span className="visually-hidden"> due</span>
+            <span className="visually-hidden"> {t('due')}</span>
           </span>
         )}
       </NavLink>
@@ -84,33 +86,34 @@ export function Header({ theme, onToggleTheme }) {
               <span className="brand__sub">{course.name}</span>
             </span>
           </TLink>
-          <nav className="appnav" aria-label="Main">{links('nav')}</nav>
+          <nav className="appnav" aria-label={t('Main')}>{links('nav')}</nav>
           <div className="appbar__end">
             <LanguageSwitch />
             {progress.activity.length > 0 && (
-              <NavLink to={course.path('/progress')} className="streak" data-on={practicedToday} aria-label={`${current} day streak`}>
+              <NavLink to={course.path('/progress')} className="streak" data-on={practicedToday} aria-label={t('{n}-day streak', { n: current })}>
                 <Flame />
                 <span className="num">{current}</span>
               </NavLink>
             )}
             {profile && (
-              <TLink to={course.path('/welcome')} className="avatar" title={`${profile.name}: edit profile`}>
+              <TLink to={course.path('/welcome')} className="avatar" title={t('{name}: edit profile', { name: profile.name })}>
                 <span aria-hidden="true">{[...profile.name.trim()][0]?.toUpperCase() ?? '?'}</span>
-                <span className="visually-hidden">Profile: {profile.name}</span>
+                <span className="visually-hidden">{t('Profile: {name}', { name: profile.name })}</span>
               </TLink>
             )}
+            {UZBEK_LIVE && <LocaleLink />}
             <button
               type="button"
               className="icon-btn icon-btn--plain"
               onClick={onToggleTheme}
-              aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+              aria-label={theme === 'dark' ? t('Switch to light theme') : t('Switch to dark theme')}
             >
               {theme === 'dark' ? <Sun width={18} height={18} /> : <Moon width={18} height={18} />}
             </button>
           </div>
         </div>
       </header>
-      <nav className="tabbar" aria-label="Main">{links('tab')}</nav>
+      <nav className="tabbar" aria-label={t('Main')}>{links('tab')}</nav>
     </>
   );
 }

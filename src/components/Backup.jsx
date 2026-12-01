@@ -4,10 +4,10 @@ import { profileStore, useProfile } from '../hooks/useProfile.js';
 import { progressStore, useProgress } from '../hooks/useProgress.js';
 import { backupFileName, createBackup, MAX_BACKUP_BYTES, parseBackup, practisedWords } from '../lib/backup.js';
 import { saveProgress } from '../lib/progress.js';
+import { formatDate, t, tn } from '../i18n/index.js';
 
 const TOPIK_KEY = 'kv.topik'; // owned by src/hooks/useTopik.js
-const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
-const longDate = (iso) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const longDate = (iso) => formatDate(iso);
 const isIos = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 // The TOPIK store ships with the TOPIK pages, so it is loaded only when a backup needs it.
@@ -105,10 +105,10 @@ export function Backup({ restoreOnly = false, headingLevel = 3, onRestored }) {
       const name = backupFileName();
       const json = JSON.stringify(createBackup({ profile, progress, topik: await readTopik() }));
       const how = await saveFile(json, name);
-      if (how === 'downloaded') setStatus({ tone: 'ok', text: `Downloaded ${name}. Keep it somewhere your other devices can reach, such as cloud storage or email.` });
-      if (how === 'shared') setStatus({ tone: 'ok', text: `Shared ${name}.` });
+      if (how === 'downloaded') setStatus({ tone: 'ok', text: t('Downloaded {file}. Keep it somewhere your other devices can reach, such as cloud storage or email.', { file: name }) });
+      if (how === 'shared') setStatus({ tone: 'ok', text: t('Shared {file}.', { file: name }) });
     } catch {
-      setStatus({ tone: 'error', text: 'The backup file could not be created. Try again.' });
+      setStatus({ tone: 'error', text: t('The backup file could not be created. Try again.') });
     } finally {
       setBusy(false);
     }
@@ -120,14 +120,14 @@ export function Backup({ restoreOnly = false, headingLevel = 3, onRestored }) {
     if (!file) return;
     setStatus(null);
     if (file.size > MAX_BACKUP_BYTES) {
-      setStatus({ tone: 'error', text: 'This file is too large to be an Inkday backup.' });
+      setStatus({ tone: 'error', text: t('This file is too large to be an Inkday backup.') });
       return;
     }
     let raw;
     try {
       raw = await readText(file);
     } catch {
-      setStatus({ tone: 'error', text: 'This file could not be read.' });
+      setStatus({ tone: 'error', text: t('This file could not be read.') });
       return;
     }
     const result = parseBackup(raw);
@@ -150,10 +150,10 @@ export function Backup({ restoreOnly = false, headingLevel = 3, onRestored }) {
     setBusy(false);
     setPending(null);
     if (saved.every(Boolean)) {
-      setStatus({ tone: 'ok', focus: true, text: backup.exportedAt ? `Restored your progress from ${longDate(backup.exportedAt)}.` : 'Restored your progress.' });
+      setStatus({ tone: 'ok', focus: true, text: backup.exportedAt ? t('Restored your progress from {date}.', { date: longDate(backup.exportedAt) }) : t('Restored your progress.') });
       onRestored?.(backup);
     } else {
-      setStatus({ tone: 'error', focus: true, text: 'This browser would not save the whole backup. Its storage may be full or turned off, as in a private window.' });
+      setStatus({ tone: 'error', focus: true, text: t('This browser would not save the whole backup. Its storage may be full or turned off, as in a private window.') });
     }
   }
 
@@ -164,37 +164,39 @@ export function Backup({ restoreOnly = false, headingLevel = 3, onRestored }) {
     <div className="backup">
       <div className="backup__actions">
         {!restoreOnly && (
-          <button type="button" className="btn btn--accent" onClick={download} disabled={busy}>Download backup</button>
+          <button type="button" className="btn btn--accent" onClick={download} disabled={busy}>{t('Download backup')}</button>
         )}
         <button type="button" className="btn btn--ghost" ref={restoreButton} onClick={() => fileInput.current?.click()} disabled={busy}>
-          {restoreOnly ? 'Restore from a backup file' : 'Restore from a file'}
+          {restoreOnly ? t('Restore from a backup file') : t('Restore from a file')}
         </button>
         <input ref={fileInput} type="file" accept=".json,application/json" className="visually-hidden" tabIndex={-1} aria-hidden="true" onChange={pick} />
       </div>
 
       {incoming && (
         <div className="backup__confirm" role="group" aria-labelledby={confirmId}>
-          <Heading className="backup__title" id={confirmId} ref={confirmHeading} tabIndex={-1}>Restore this backup?</Heading>
+          <Heading className="backup__title" id={confirmId} ref={confirmHeading} tabIndex={-1}>{t('Restore this backup?')}</Heading>
           <dl className="backup__summary">
-            <div><dt>File</dt><dd>{pending.fileName}</dd></div>
-            {incoming.exportedAt && <div><dt>Made on</dt><dd>{longDate(incoming.exportedAt)}</dd></div>}
+            <div><dt>{t('File')}</dt><dd>{pending.fileName}</dd></div>
+            {incoming.exportedAt && <div><dt>{t('Made on')}</dt><dd>{longDate(incoming.exportedAt)}</dd></div>}
             {incoming.profile && (
-              <div><dt>Profile</dt><dd>{incoming.profile.name}, learning {COURSES[incoming.profile.course].name}</dd></div>
+              <div><dt>{t('Profile')}</dt><dd>{t('{name}, learning {course}', { name: incoming.profile.name, course: COURSES[incoming.profile.course].name })}</dd></div>
             )}
             {practisedWords(incoming.progress, COURSE_LIST).map((c) => (
-              <div key={c.id}><dt>{c.name}</dt><dd>{plural(c.count, 'word')} practised</dd></div>
+              <div key={c.id}><dt>{c.name}</dt><dd>{tn(c.count, '{n} word practised', '{n} words practised')}</dd></div>
             ))}
             <div>
               <dt>TOPIK</dt>
-              <dd>{plural(Object.keys(incoming.topik.lessons).length, 'lesson')}, {plural(incoming.topik.tests.length, 'test')}</dd>
+              <dd>{tn(Object.keys(incoming.topik.lessons).length, '{n} lesson', '{n} lessons')}, {tn(incoming.topik.tests.length, '{n} test', '{n} tests')}</dd>
             </div>
           </dl>
           <p className="backup__warn">
-            Restoring replaces what is saved in this browser{here > 0 ? `, including ${plural(here, 'word')} practised here` : ''}.
+            {here > 0
+              ? tn(here, 'Restoring replaces what is saved in this browser, including {n} word practised here.', 'Restoring replaces what is saved in this browser, including {n} words practised here.')
+              : t('Restoring replaces what is saved in this browser.')}
           </p>
           <div className="backup__actions">
-            <button type="button" className="btn btn--accent" onClick={restore} disabled={busy}>Replace my progress</button>
-            <button type="button" className="btn btn--ghost" onClick={cancel} disabled={busy}>Cancel</button>
+            <button type="button" className="btn btn--accent" onClick={restore} disabled={busy}>{t('Replace my progress')}</button>
+            <button type="button" className="btn btn--ghost" onClick={cancel} disabled={busy}>{t('Cancel')}</button>
           </div>
         </div>
       )}

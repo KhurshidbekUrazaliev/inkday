@@ -3,7 +3,7 @@ import { Session } from '../components/Session.jsx';
 import '../styles/practice.css';
 import { TLink } from '../components/Motion.jsx';
 import { ArrowRight } from '../components/Icons.jsx';
-import { pad } from '../data/index.js';
+import { dayName, localeInfo, t, tn } from '../i18n/index.js';
 import { useCourse } from '../hooks/useCourse.js';
 import { useProgress } from '../hooks/useProgress.js';
 import { getDueWords } from '../lib/srs.js';
@@ -25,7 +25,7 @@ export default function Review() {
     return (
       <div className="review-session">
 
-        <Session words={due} pool={allWords} mode={mode} title={`${course.name} review`} exitTo={course.path('/')} exitLabel="Back to Today" next={{ to: course.path('/progress'), label: 'See your progress' }} />
+        <Session words={due} pool={allWords} mode={mode} title={t('{course} review', { course: course.name })} exitTo={course.path('/')} exitLabel={t('Back to Today')} next={{ to: course.path('/progress'), label: t('See your progress') }} />
       </div>
     );
   }
@@ -34,32 +34,32 @@ export default function Review() {
     <section className="prose-page wrap review-page">
 
       <p className="eyebrow">
-        {course.name} review · <span lang={lang} dir={dir}>{course.reviewNative}</span>
+        {t('{course} review', { course: course.name })} · <span lang={lang} dir={dir}>{course.reviewNative}</span>
       </p>
-      <h1 className="display">{due.length ? `${due.length} ${due.length === 1 ? 'word is' : 'words are'} due.` : 'Nothing due right now.'}</h1>
+      <h1 className="display">{due.length ? tn(due.length, '{n} word is due.', '{n} words are due.') : t('Nothing due right now.')}</h1>
       {due.length ? (
         <>
-          <p className="lede">These are words from any day that are scheduled to come back today. Pick how you want to go through them.</p>
+          <p className="lede">{t('These are words from any day that are scheduled to come back today. Pick how you want to go through them.')}</p>
           <ul className="review-page__words">
             {due.map((w) => (
-              <li key={w.id}><span className="ko" lang={lang} dir={dir}>{w.term}</span><small>Day {pad(w.dayNumber)}</small></li>
+              <li key={w.id}><span className="ko" lang={lang} dir={dir}>{w.term}</span><small>{dayName(w.dayNumber)}</small></li>
             ))}
           </ul>
           <div className="hero__ctas">
-            <button type="button" className="btn btn--lg btn--accent" onClick={() => setMode('choice')}>Review with multiple choice <ArrowRight /></button>
-            <button type="button" className="btn btn--lg btn--ghost" onClick={() => setMode('flashcards')}>Review with flashcards</button>
+            <button type="button" className="btn btn--lg btn--accent" onClick={() => setMode('choice')}>{t('Review with multiple choice')} <ArrowRight /></button>
+            <button type="button" className="btn btn--lg btn--ghost" onClick={() => setMode('flashcards')}>{t('Review with flashcards')}</button>
           </div>
         </>
       ) : (
         <>
           <p className="lede">
             {started
-              ? `Your next word comes back ${next ? next.toLocaleString(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' }) : 'soon'}.`
-              : 'Practice a lesson to start your review list. Missed words are due immediately. A new word you answer correctly comes back in one day.'}
+              ? (next ? t('Your next word comes back {when}.', { when: next.toLocaleString(localeInfo().tag, { weekday: 'long', hour: 'numeric', minute: '2-digit' }) }) : t('Your next word comes back soon.'))
+              : t('Practice a lesson to start your review list. Missed words are due immediately. A new word you answer correctly comes back in one day.')}
           </p>
           <div className="hero__ctas">
-            <TLink className="btn btn--lg btn--accent" to={course.path('/course')}>Open the course <ArrowRight /></TLink>
-            <TLink className="btn btn--lg btn--ghost" to={course.path('/progress')}>See progress</TLink>
+            <TLink className="btn btn--lg btn--accent" to={course.path('/course')}>{t('Open the course')} <ArrowRight /></TLink>
+            <TLink className="btn btn--lg btn--ghost" to={course.path('/progress')}>{t('See progress')}</TLink>
           </div>
         </>
       )}

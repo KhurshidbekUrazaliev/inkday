@@ -8,8 +8,9 @@ import { BRAND } from '../data/brand.js';
 import { GOALS, profileStore, useProfile } from '../hooks/useProfile.js';
 import { useCourse } from '../hooks/useCourse.js';
 import Landing from './Landing.jsx';
+import { t } from '../i18n/index.js';
 
-const GOAL_LABEL = { 10: 'Casual', 20: 'Regular', 30: 'Serious' };
+const GOAL_LABEL = { 10: () => t('Casual'), 20: () => t('Regular'), 30: () => t('Serious') };
 const SAMPLE = { ko: '안녕하세요', ar: 'مَرْحَبًا' };
 
 /**
@@ -34,7 +35,7 @@ export default function Welcome() {
   const submit = (e) => {
     e.preventDefault();
     if (!name.trim()) {
-      setError('Enter a name so we know what to call you.');
+      setError(t('Enter a name so we know what to call you.'));
       document.getElementById(ids.name)?.focus();
       return;
     }
@@ -45,10 +46,10 @@ export default function Welcome() {
   const copy = (
     <div className="hero__copy signin">
       <p className="eyebrow">{BRAND}</p>
-      <h1 className="display signin__title">{profile ? 'Your profile.' : 'Ten words a day, in the language you choose.'}</h1>
+      <h1 className="display signin__title">{profile ? t('Your profile.') : t('Ten words a day, in the language you choose.')}</h1>
       <form className="signin__form" onSubmit={submit} noValidate>
         <div className="field">
-          <label htmlFor={ids.name}>Your name</label>
+          <label htmlFor={ids.name}>{t('Your name')}</label>
           <input
             id={ids.name}
             name="name"
@@ -72,7 +73,7 @@ export default function Welcome() {
         </div>
 
         <fieldset className="choice-group">
-          <legend>I want to learn</legend>
+          <legend>{t('I want to learn')}</legend>
           <div className="lang-cards">
             {COURSE_LIST.map((c) => (
               <label className="lang-card" key={c.id} data-checked={c.id === courseId}>
@@ -81,37 +82,37 @@ export default function Welcome() {
                 <span className="lang-card__name">
                   {c.name} <span className="muted" lang={c.lang}>{c.nativeName}</span>
                 </span>
-                <span className="muted lang-card__meta">{c.days.length} days · {c.allWords.length} words</span>
+                <span className="muted lang-card__meta">{t('{days} days · {words} words', { days: c.days.length, words: c.allWords.length })}</span>
               </label>
             ))}
           </div>
         </fieldset>
 
         <fieldset className="choice-group">
-          <legend>Daily goal</legend>
+          <legend>{t('Daily goal')}</legend>
           <div className="goal-pick">
             {GOALS.map((g) => (
               <label key={g} data-checked={g === goal}>
                 <input type="radio" name="goal" value={g} checked={g === goal} onChange={() => setGoal(g)} />
-                <b>{GOAL_LABEL[g]}</b>
-                <span>{g} answers</span>
+                <b>{GOAL_LABEL[g]()}</b>
+                <span>{t('{n} answers', { n: g })}</span>
               </label>
             ))}
           </div>
         </fieldset>
 
         <button type="submit" className="btn btn--lg btn--accent signin__submit">
-          {profile ? 'Save profile' : `Start learning ${course.name}`} <ArrowRight />
+          {profile ? t('Save profile') : t('Start learning {course}', { course: course.name })} <ArrowRight />
         </button>
-        <p className="muted signin__note">No password and no email. Your profile and progress are saved on this device only.</p>
+        <p className="muted signin__note">{t('No password and no email. Your profile and progress are saved on this device only.')}</p>
       </form>
       {profile ? (
         <p className="signin__restore">
-          <TLink className="link" to={`${course.path('/progress')}#backup`}>Back up or restore your progress</TLink>
+          <TLink className="link" to={`${course.path('/progress')}#backup`}>{t('Back up or restore your progress')}</TLink>
         </p>
       ) : (
         <div className="signin__restore">
-          <p className="muted">Moving from another phone or browser? Restore the backup file you downloaded there.</p>
+          <p className="muted">{t('Moving from another phone or browser? Restore the backup file you downloaded there.')}</p>
           <Backup restoreOnly headingLevel={2} onRestored={(backup) => navigate(COURSES[backup.profile?.course ?? courseId].path('/'))} />
         </div>
       )}

@@ -1,6 +1,7 @@
 // A progress backup is one JSON file: the profile, word progress for both courses and the
 // TOPIK record. It is made and read in the browser; nothing is uploaded.
 import { normalizeProgress } from './progress.js';
+import { t } from '../i18n/index.js';
 
 export const BACKUP_KIND = 'inkday-backup';
 export const BACKUP_VERSION = 1;
@@ -76,7 +77,7 @@ function normalizeTopik(value) {
  * or `{ ok: false, error }` with a message for the learner.
  */
 export function parseBackup(raw) {
-  const notBackup = { ok: false, error: 'This file is not an Inkday backup.' };
+  const notBackup = { ok: false, error: t('This file is not an Inkday backup.') };
   let data;
   try {
     data = JSON.parse(raw);
@@ -85,10 +86,10 @@ export function parseBackup(raw) {
   }
   if (!isRecord(data) || data.kind !== BACKUP_KIND || !Number.isInteger(data.version)) return notBackup;
   if (data.version > BACKUP_VERSION) {
-    return { ok: false, error: 'This backup was made by a newer version of Inkday. Update the app, then restore it again.' };
+    return { ok: false, error: t('This backup was made by a newer version of Inkday. Update the app, then restore it again.') };
   }
   const progress = normalizeProgress(data.progress);
-  if (!progress) return { ok: false, error: 'This backup is damaged: its word progress cannot be read.' };
+  if (!progress) return { ok: false, error: t('This backup is damaged: its word progress cannot be read.') };
   return {
     ok: true,
     backup: {

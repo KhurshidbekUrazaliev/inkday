@@ -8,7 +8,8 @@ import { shuffle } from '../lib/shuffle.js';
 import { speak, canSpeak, warm } from '../lib/speech.js';
 import { feedback, soundOn, setSound } from '../lib/sound.js';
 import { progressStore } from '../hooks/useProgress.js';
-import { MODE_TITLES } from '../lib/stats.js';
+import { MODE_TITLES, modeTitle } from '../lib/stats.js';
+import { meaningOf, t, tn } from '../i18n/index.js';
 import { useCourse } from '../hooks/useCourse.js';
 import { gsap, useGSAP, reducedMotion } from '../lib/motion.js';
 import '../styles/practice.css';
@@ -78,16 +79,16 @@ export function Session({ words, pool = words, mode, dayId, title, exitTo, exitL
           </TLink>
           <div className="session__title">
             <b>{title}</b>
-            <span>{MODE_TITLES[mode]}</span>
+            <span>{modeTitle(mode)}</span>
           </div>
           <div className="session__end">
             {run.now >= 3 && !done && (
               <span className="combo" key={run.now} aria-live="polite">
-                <b className="num">{run.now}</b> in a row
+                <b className="num">{run.now}</b> {t('in a row')}
               </span>
             )}
-            <span className="session__count num" aria-live="polite">{done ? 'Done' : `${index + 1}/${round.queue.length}`}</span>
-            <button type="button" className="icon-btn icon-btn--plain" onClick={toggleSound} aria-pressed={sound} aria-label={sound ? 'Turn sound effects off' : 'Turn sound effects on'}>
+            <span className="session__count num" aria-live="polite">{done ? t('Done') : `${index + 1}/${round.queue.length}`}</span>
+            <button type="button" className="icon-btn icon-btn--plain" onClick={toggleSound} aria-pressed={sound} aria-label={sound ? t('Turn sound effects off') : t('Turn sound effects on')}>
               {sound ? <SoundOn width={18} height={18} /> : <SoundOff width={18} height={18} />}
             </button>
           </div>
@@ -201,7 +202,7 @@ function Flashcard({ word, onAnswer, onNext, left }) {
 
   return (
     <div className="flash">
-      <h1 className="visually-hidden">Flashcard: say the word, then flip to check</h1>
+      <h1 className="visually-hidden">{t('Flashcard: say the word, then flip to check')}</h1>
       <div className="flash__scene" ref={scene} data-left={Math.min(left, 2)}>
         <button
           type="button"
@@ -212,10 +213,10 @@ function Flashcard({ word, onAnswer, onNext, left }) {
         >
           <span className="flash__face" aria-hidden={flipped}>
             <span className="flash__ko ko" {...langOf(word)}>{word.term}</span>
-            <span className="flash__hint">Say it out loud, then flip</span>
+            <span className="flash__hint">{t('Say it out loud, then flip')}</span>
           </span>
           <span className="flash__face flash__face--back" aria-hidden={!flipped}>
-            <span className="flash__en">{word.english}</span>
+            <span className="flash__en">{meaningOf(word)}</span>
             <span className="flash__rom"><span className="ko" {...langOf(word)}>{word.term}</span> · {word.romanization}</span>
           </span>
         </button>
@@ -224,11 +225,11 @@ function Flashcard({ word, onAnswer, onNext, left }) {
         <SpeakButton text={word.term} />
         {flipped ? (
           <>
-            <button type="button" className="btn btn--lg btn--ghost" onClick={() => decide(false)}>Not yet <kbd>1</kbd></button>
-            <button type="button" className="btn btn--lg" onClick={() => decide(true)}>I knew it <kbd>2</kbd></button>
+            <button type="button" className="btn btn--lg btn--ghost" onClick={() => decide(false)}>{t('Not yet')} <kbd>1</kbd></button>
+            <button type="button" className="btn btn--lg" onClick={() => decide(true)}>{t('I knew it')} <kbd>2</kbd></button>
           </>
         ) : (
-          <button type="button" className="btn btn--lg" onClick={flip}>Show meaning <kbd>Space</kbd></button>
+          <button type="button" className="btn btn--lg" onClick={flip}>{t('Show meaning')} <kbd>Space</kbd></button>
         )}
       </div>
     </div>
@@ -288,13 +289,13 @@ function Feedback({ word, correct, onNext }) {
     <div className="feedback" data-correct={correct} role="status">
       <span className="feedback__icon">{correct ? <Check /> : <Close />}</span>
       <p>
-        <b>{correct ? 'Correct' : 'Not quite'}</b>
+        <b>{correct ? t('Correct') : t('Not quite')}</b>
         <span>
-          <span className="ko" {...langOf(word)}>{word.term}</span> · {word.romanization} · {word.english}
+          <span className="ko" {...langOf(word)}>{word.term}</span> · {word.romanization} · {meaningOf(word)}
         </span>
       </p>
       <button type="button" className="btn" onClick={onNext} ref={ref}>
-        Next <kbd>Enter</kbd>
+        {t('Next')} <kbd>Enter</kbd>
       </button>
     </div>
   );
@@ -307,12 +308,12 @@ function Choice({ word, pool, direction, onAnswer, onNext, onDirection }) {
   return (
     <div className="quiz">
       {onDirection && (
-        <div className="seg" role="group" aria-label="Question direction">
-          <button type="button" aria-pressed={direction === 'ko-en'} onClick={() => onDirection('ko-en')}><span lang={course.lang}>{course.nativeName}</span> → English</button>
-          <button type="button" aria-pressed={direction === 'en-ko'} onClick={() => onDirection('en-ko')}>English → <span lang={course.lang}>{course.nativeName}</span></button>
+        <div className="seg" role="group" aria-label={t('Question direction')}>
+          <button type="button" aria-pressed={direction === 'ko-en'} onClick={() => onDirection('ko-en')}><span lang={course.lang}>{course.nativeName}</span> → {t('English')}</button>
+          <button type="button" aria-pressed={direction === 'en-ko'} onClick={() => onDirection('en-ko')}>{t('English')} → <span lang={course.lang}>{course.nativeName}</span></button>
         </div>
       )}
-      <p className="quiz__label">{koPrompt ? 'What does this mean?' : 'Which word means this?'}</p>
+      <p className="quiz__label">{koPrompt ? t('What does this mean?') : t('Which word means this?')}</p>
       <h1 className={`quiz__prompt ${koPrompt ? 'ko' : ''}`} {...(koPrompt ? langOf(word) : {})}>{q.prompt}</h1>
       <Options q={q} picked={picked} onPick={pick} />
       {picked != null && <Feedback word={word} correct={picked === q.answerId} onNext={next} />}
@@ -345,10 +346,10 @@ function Typing({ word, onAnswer, onNext }) {
 
   return (
     <form className="quiz" onSubmit={submit}>
-      <p className="quiz__label">Type the meaning in English</p>
+      <p className="quiz__label">{t('Type the meaning in English')}</p>
       <h1 className="quiz__prompt ko" {...langOf(word)}>{word.term}</h1>
       <div className="type-field" data-state={result ? (result.correct ? 'right' : result.accepted ? 'close' : 'wrong') : ''}>
-        <label className="visually-hidden" htmlFor="answer">Meaning of {word.term}</label>
+        <label className="visually-hidden" htmlFor="answer">{t('Meaning of {term}', { term: word.term })}</label>
         <input
           id="answer"
           ref={field}
@@ -359,21 +360,21 @@ function Typing({ word, onAnswer, onNext }) {
           autoCapitalize="off"
           spellCheck="false"
           enterKeyHint={result ? 'next' : 'done'}
-          placeholder={hint ? `Starts with “${word.english[0]}”` : 'Your answer'}
+          placeholder={hint ? t('Starts with “{letter}”', { letter: [...meaningOf(word)][0] }) : t('Your answer')}
         />
-        <button type="submit" className="btn">{result ? 'Next' : 'Check'}</button>
+        <button type="submit" className="btn">{result ? t('Next') : t('Check')}</button>
       </div>
       {result ? (
         <div className="feedback" data-correct={result.accepted} role="status">
           <span className="feedback__icon">{result.accepted ? <Check /> : <Close />}</span>
           <p>
-            <b>{result.correct ? 'Correct' : result.accepted ? 'Close enough, check the spelling' : 'Not quite'}</b>
-            <span><span className="ko" {...langOf(word)}>{word.term}</span> means “{word.english}”</span>
+            <b>{result.correct ? t('Correct') : result.accepted ? t('Close enough, check the spelling') : t('Not quite')}</b>
+            <span><span className="ko" {...langOf(word)}>{word.term}</span> {t('means “{meaning}”', { meaning: meaningOf(word) })}</span>
           </p>
         </div>
       ) : (
         <div className="quiz__aux">
-          <button type="button" className="link-btn" onClick={() => setHint(true)} disabled={hint}>Show first letter</button>
+          <button type="button" className="link-btn" onClick={() => setHint(true)} disabled={hint}>{t('Show first letter')}</button>
           <SpeakButton text={word.term} />
         </div>
       )}
@@ -402,12 +403,12 @@ function Listening({ word, pool, onAnswer, onNext }) {
   return (
     <div className="quiz">
       {supported ? (
-        <h1 className="quiz__label">Listen and pick the meaning</h1>
+        <h1 className="quiz__label">{t('Listen and pick the meaning')}</h1>
       ) : (
-        <p className="quiz__label">Audio is not available in this browser, so here is the romanization</p>
+        <p className="quiz__label">{t('Audio is not available in this browser, so here is the romanization')}</p>
       )}
       {supported ? (
-        <button type="button" className="listen-btn" data-playing={playing} onClick={play} aria-label="Play the word again">
+        <button type="button" className="listen-btn" data-playing={playing} onClick={play} aria-label={t('Play the word again')}>
           <Speaker width={40} height={40} />
           <span className="listen-btn__ring" />
           <span className="listen-btn__key">R</span>
@@ -449,14 +450,14 @@ function MatchBoard({ words, onAnswer, onDone }) {
       onAnswer(w, !missed.current.has(leftId));
       const next = new Set(matched).add(leftId);
       setMatched(next);
-      setStatus(`Matched: ${w.term} means ${w.english}.`);
+      setStatus(t('Matched: {term} means {meaning}.', { term: w.term, meaning: meaningOf(w) }));
       if (next.size === board.left.length) setTimeout(onDone, reducedMotion() ? 0 : 500);
     } else {
       // A wrong pair counts against both words: each was confused with the other.
       feedback('wrong');
       missed.current.add(leftId).add(rightId);
       setWrong({ leftId, rightId });
-      setStatus('Not a pair. Try again.');
+      setStatus(t('Not a pair. Try again.'));
       setTimeout(() => setWrong(null), 450);
     }
   };
@@ -485,10 +486,10 @@ function MatchBoard({ words, onAnswer, onDone }) {
 
   return (
     <div className="quiz match">
-      <h1 className="quiz__label">Match each word with its meaning</h1>
+      <h1 className="quiz__label">{t('Match each word with its meaning')}</h1>
       <div className="match__cols">
-        <ul aria-label="Words">{board.left.map((c) => card('left', c))}</ul>
-        <ul aria-label="Meanings">{board.right.map((c) => card('right', c))}</ul>
+        <ul aria-label={t('Words')}>{board.left.map((c) => card('left', c))}</ul>
+        <ul aria-label={t('Meanings')}>{board.right.map((c) => card('right', c))}</ul>
       </div>
       <p className="visually-hidden" role="status">{status}</p>
     </div>
@@ -513,8 +514,8 @@ function Results({ results, before, seconds, bestRun, onRetry, exitTo, exitLabel
   const C = 2 * Math.PI * 54;
   const course = useCourse();
   const tier = pct === 100 ? 0 : pct >= 80 ? 1 : pct >= 50 ? 2 : 3;
-  const verdict = [VERDICTS[course.id][tier], ['Perfect round.', 'Strong round.', 'Getting there.', 'A tough one. Run it again.'][tier]];
-  const time = seconds < 60 ? `${seconds}s` : `${Math.floor(seconds / 60)}m ${seconds % 60}s`;
+  const verdict = [VERDICTS[course.id][tier], [t('Perfect round.'), t('Strong round.'), t('Getting there.'), t('A tough one. Run it again.')][tier]];
+  const time = seconds < 60 ? t('{s}s', { s: seconds }) : t('{m}m {s}s', { m: Math.floor(seconds / 60), s: seconds % 60 });
 
   useGSAP(
     () => {
@@ -542,19 +543,19 @@ function Results({ results, before, seconds, bestRun, onRetry, exitTo, exitLabel
         <span>{verdict[1]}</span>
       </h1>
       <ul className="results__stats">
-        <li><b className="num">{score}/{total}</b><span>correct</span></li>
-        <li><b className="num">{time}</b><span>time</span></li>
-        <li><b className="num">{bestRun}</b><span>best run</span></li>
-        <li><b className="num">{movedUp}</b><span>moved up a box</span></li>
+        <li><b className="num">{score}/{total}</b><span>{t('correct')}</span></li>
+        <li><b className="num">{time}</b><span>{t('time')}</span></li>
+        <li><b className="num">{bestRun}</b><span>{t('best run')}</span></li>
+        <li><b className="num">{movedUp}</b><span>{t('moved up a box')}</span></li>
       </ul>
       {missed.length > 0 && (
         <div className="results__missed card">
-          <p className="results__missed-head">Ready to review now</p>
+          <p className="results__missed-head">{t('Ready to review now')}</p>
           <ul>
             {missed.map((w) => (
               <li key={w.id}>
                 <span className="ko" {...langOf(w)}>{w.term}</span>
-                <span className="muted">{w.english}</span>
+                <span className="muted">{meaningOf(w)}</span>
                 <SpeakButton text={w.term} />
               </li>
             ))}
@@ -569,10 +570,10 @@ function Results({ results, before, seconds, bestRun, onRetry, exitTo, exitLabel
         )}
         {missed.length > 0 ? (
           <button type="button" className={`btn btn--lg ${next ? 'btn--ghost' : ''}`} onClick={() => onRetry(missed)}>
-            Retry {missed.length} missed
+            {tn(missed.length, 'Retry {n} missed', 'Retry {n} missed')}
           </button>
         ) : (
-          <button type="button" className="btn btn--lg btn--ghost" onClick={() => onRetry()}>Run it again</button>
+          <button type="button" className="btn btn--lg btn--ghost" onClick={() => onRetry()}>{t('Run it again')}</button>
         )}
         <TLink className="link" to={exitTo}>{exitLabel}</TLink>
       </div>

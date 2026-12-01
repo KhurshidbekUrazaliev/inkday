@@ -18,7 +18,8 @@
             "medial": "ـا",
             "final": "ـا"
           },
-          "term": "أَلِف"
+          "term": "أَلِف",
+          "soundUz": "aa (choʻziq a); hamza ham shu harf ustida yoziladi"
         },
         {
           "id": "ar-letter-02",
@@ -63,7 +64,8 @@
             "medial": "ـثـ",
             "final": "ـث"
           },
-          "term": "ثَاء"
+          "term": "ثَاء",
+          "soundUz": "tishlararo s, inglizcha think soʻzidagi th kabi"
         },
         {
           "id": "ar-letter-05",
@@ -93,7 +95,8 @@
             "medial": "ـحـ",
             "final": "ـح"
           },
-          "term": "حَاء"
+          "term": "حَاء",
+          "soundUz": "h, tomoqdan nafas bilan chiqariladi"
         },
         {
           "id": "ar-letter-07",
@@ -108,7 +111,8 @@
             "medial": "ـخـ",
             "final": "ـخ"
           },
-          "term": "خَاء"
+          "term": "خَاء",
+          "soundUz": "x, oʻzbekcha «xat» soʻzidagi x kabi"
         },
         {
           "id": "ar-letter-08",
@@ -138,7 +142,8 @@
             "medial": "ـذ",
             "final": "ـذ"
           },
-          "term": "ذَال"
+          "term": "ذَال",
+          "soundUz": "tishlararo z, inglizcha this soʻzidagi th kabi"
         },
         {
           "id": "ar-letter-10",
@@ -153,7 +158,8 @@
             "medial": "ـر",
             "final": "ـر"
           },
-          "term": "رَاء"
+          "term": "رَاء",
+          "soundUz": "r, titratib aytiladi"
         },
         {
           "id": "ar-letter-11",
@@ -213,7 +219,8 @@
             "medial": "ـصـ",
             "final": "ـص"
           },
-          "term": "صَاد"
+          "term": "صَاد",
+          "soundUz": "qalin s"
         },
         {
           "id": "ar-letter-15",
@@ -228,7 +235,8 @@
             "medial": "ـضـ",
             "final": "ـض"
           },
-          "term": "ضَاد"
+          "term": "ضَاد",
+          "soundUz": "qalin d"
         },
         {
           "id": "ar-letter-16",
@@ -243,7 +251,8 @@
             "medial": "ـطـ",
             "final": "ـط"
           },
-          "term": "طَاء"
+          "term": "طَاء",
+          "soundUz": "qalin t"
         },
         {
           "id": "ar-letter-17",
@@ -258,7 +267,8 @@
             "medial": "ـظـ",
             "final": "ـظ"
           },
-          "term": "ظَاء"
+          "term": "ظَاء",
+          "soundUz": "qalin tishlararo z (inglizcha this soʻzidagi th kabi)"
         },
         {
           "id": "ar-letter-18",
@@ -273,7 +283,8 @@
             "medial": "ـعـ",
             "final": "ـع"
           },
-          "term": "عَيْن"
+          "term": "عَيْن",
+          "soundUz": "ʻ, tomoqdan chiqadigan jarangli tovush"
         },
         {
           "id": "ar-letter-19",
@@ -288,7 +299,8 @@
             "medial": "ـغـ",
             "final": "ـغ"
           },
-          "term": "غَيْن"
+          "term": "غَيْن",
+          "soundUz": "gʻ, oʻzbekcha «gʻisht» soʻzidagi gʻ kabi"
         },
         {
           "id": "ar-letter-20",
@@ -318,7 +330,8 @@
             "medial": "ـقـ",
             "final": "ـق"
           },
-          "term": "قَاف"
+          "term": "قَاف",
+          "soundUz": "q, oʻzbekcha «qalam» soʻzidagi q kabi"
         },
         {
           "id": "ar-letter-22",
@@ -408,7 +421,8 @@
             "medial": "ـو",
             "final": "ـو"
           },
-          "term": "وَاو"
+          "term": "وَاو",
+          "soundUz": "w; uu (choʻziq u)"
         },
         {
           "id": "ar-letter-28",
@@ -423,9 +437,11 @@
             "medial": "ـيـ",
             "final": "ـي"
           },
-          "term": "يَاء"
+          "term": "يَاء",
+          "soundUz": "y; ii (choʻziq i)"
         }
-      ]
+      ],
+      "titleUz": "28 ta harf"
     },
     {
       "id": "marks",
@@ -437,7 +453,9 @@
           "name": "fatha",
           "romanization": "a",
           "sound": "short a above the letter",
-          "term": "بَ"
+          "term": "بَ",
+          "soundUz": "harf ustidagi qisqa a",
+          "nameUz": "fatha (zabar)"
         },
         {
           "id": "ar-mark-02",
@@ -445,7 +463,9 @@
           "name": "kasra",
           "romanization": "i",
           "sound": "short i below the letter",
-          "term": "بِ"
+          "term": "بِ",
+          "soundUz": "harf ostidagi qisqa i",
+          "nameUz": "kasra (zer)"
         },
         {
           "id": "ar-mark-03",
@@ -453,7 +473,9 @@
           "name": "damma",
           "romanization": "u",
           "sound": "short u above the letter",
-          "term": "بُ"
+          "term": "بُ",
+          "soundUz": "harf ustidagi qisqa u",
+          "nameUz": "damma (pesh)"
         },
         {
           "id": "ar-mark-04",
@@ -461,7 +483,9 @@
           "name": "sukun",
           "romanization": "–",
           "sound": "no vowel after the letter",
-          "term": "بْ"
+          "term": "بْ",
+          "soundUz": "harfdan keyin unli yoʻq",
+          "nameUz": "sukun (jazm)"
         },
         {
           "id": "ar-mark-05",
@@ -469,7 +493,9 @@
           "name": "shadda",
           "romanization": "bb",
           "sound": "the letter is doubled",
-          "term": "بّ"
+          "term": "بّ",
+          "soundUz": "harf qoʻshaloq aytiladi",
+          "nameUz": "shadda (tashdid)"
         },
         {
           "id": "ar-mark-06",
@@ -477,9 +503,12 @@
           "name": "tanwiin",
           "romanization": "an",
           "sound": "-an at the end of a word",
-          "term": "بًا"
+          "term": "بًا",
+          "soundUz": "soʻz oxiridagi -an",
+          "nameUz": "tanvin"
         }
-      ]
+      ],
+      "titleUz": "Unli belgilari (harakatlar)"
     }
   ]
 }

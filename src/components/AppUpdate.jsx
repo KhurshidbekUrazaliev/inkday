@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { isBusyRoute, newerEntry, reloadInto } from '../lib/appUpdate.js';
+import { t } from '../i18n/index.js';
 
 const CHECK_EVERY = 30 * 60_000;
 const MIN_GAP = 60_000;
@@ -63,8 +64,8 @@ export function AppUpdate({ enabled = import.meta.env.PROD, check = newerEntry, 
     <div className="update-note-region" role="status">
       {next && (
         <div className="update-note card">
-          <p>A new version of Inkday is ready. It loads when you open another page.</p>
-          <button type="button" className="btn btn--sm btn--accent" onClick={() => reload(next, { force: true })}>Load it now</button>
+          <p>{t('A new version of Inkday is ready. It loads when you open another page.')}</p>
+          <button type="button" className="btn btn--sm btn--accent" onClick={() => reload(next, { force: true })}>{t('Load it now')}</button>
         </div>
       )}
     </div>

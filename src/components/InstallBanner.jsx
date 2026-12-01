@@ -4,6 +4,7 @@ import { TLink } from './Motion.jsx';
 import { Close, Download, Share } from './Icons.jsx';
 import { promptInstall, useInstall } from '../hooks/useInstall.js';
 import { BRAND } from '../data/brand.js';
+import { t, tx } from '../i18n/index.js';
 
 const KEY = 'kv.install.dismissed';
 const SNOOZE_DAYS = 14;
@@ -44,24 +45,24 @@ export function InstallBanner() {
     <aside className="install-banner card" aria-labelledby="install-banner-title">
       <img src={icon} alt="" width="48" height="48" className="install-banner__icon" />
       <div className="install-banner__text">
-        <p id="install-banner-title"><b>Install {BRAND}</b></p>
+        <p id="install-banner-title"><b>{t('Install {brand}', { brand: BRAND })}</b></p>
         {canPrompt ? (
-          <p className="muted">Open it like an app, in its own window. Pages you have opened also work offline.</p>
+          <p className="muted">{t('Open it like an app, in its own window. Pages you have opened also work offline.')}</p>
         ) : (
           <p className="muted">
-            Tap <Share width={16} height={16} className="install-banner__inline" /> <b>Share</b>, then <b>Add to Home Screen</b>.
+            {tx('Tap {icon} {share}, then {add}.', { icon: <Share width={16} height={16} className="install-banner__inline" />, share: <b>{t('Share')}</b>, add: <b>{t('Add to Home Screen')}</b> })}
           </p>
         )}
       </div>
       <div className="install-banner__actions">
         {canPrompt ? (
           <button type="button" className="btn btn--accent" onClick={async () => (await promptInstall()) === 'dismissed' && dismiss()}>
-            <Download width={18} height={18} /> Install
+            <Download width={18} height={18} /> {t('Install')}
           </button>
         ) : (
-          <TLink className="btn btn--ghost" to="/install">How to install</TLink>
+          <TLink className="btn btn--ghost" to="/install">{t('How to install')}</TLink>
         )}
-        <button type="button" className="icon-btn icon-btn--plain" onClick={dismiss} aria-label="Not now">
+        <button type="button" className="icon-btn icon-btn--plain" onClick={dismiss} aria-label={t('Not now')}>
           <Close width={18} height={18} />
         </button>
       </div>

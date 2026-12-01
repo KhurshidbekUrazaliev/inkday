@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { speak, canSpeak, warm } from '../lib/speech.js';
 import { Speaker } from './Icons.jsx';
+import { t } from '../i18n/index.js';
 
 /** Plays a word. Tapping again within a few seconds replays it slowly. */
 export function SpeakButton({ text, src, label, className = 'icon-btn', size = 20 }) {
@@ -13,8 +14,8 @@ export function SpeakButton({ text, src, label, className = 'icon-btn', size = 2
       className={className}
       data-playing={Boolean(playing)}
       data-slow={playing === 'slow'}
-      aria-label={label ?? `Play pronunciation of ${text}`}
-      title="Tap again to hear it slowly"
+      aria-label={label ?? t('Play pronunciation of {text}', { text })}
+      title={t('Tap again to hear it slowly')}
       onPointerEnter={() => warm(text, src)}
       onFocus={() => warm(text, src)}
       onClick={(e) => {

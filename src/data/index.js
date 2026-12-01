@@ -1,3 +1,4 @@
+import { t } from '../i18n/index.js';
 import koreanLetters from './ko/letters.json';
 import arabicLetters from './ar/letters.json';
 // Course registry. Korean keeps the original URLs; Arabic lives under /ar.
@@ -75,6 +76,18 @@ export const COURSES = {
     arabicLetters,
   ),
 };
+
+// Names, labels and picture descriptions read in the interface language (the English stays in the data above).
+const localized = {
+  ko: { name: () => t('Korean'), romanizationLabel: () => t('Romanization'), alt: () => t('Illustration of a quiet Seoul side street with a corner shop, a bicycle and N Seoul Tower in the distance'), places: () => t('a dinner table, a subway car, a market stall') },
+  ar: { name: () => t('Arabic'), romanizationLabel: () => t('Transliteration'), alt: () => t('Illustration of a quiet old-city lane with a carved wooden door, a screened balcony, a bicycle and a minaret in the distance'), places: () => t('a family table, a market stall, a train platform') },
+};
+for (const [id, text] of Object.entries(localized)) {
+  const c = COURSES[id];
+  Object.defineProperty(c, 'name', { get: text.name, enumerable: true });
+  Object.defineProperty(c, 'romanizationLabel', { get: text.romanizationLabel, enumerable: true });
+  c.scene = Object.defineProperties({ ...c.scene }, { alt: { get: text.alt, enumerable: true }, places: { get: text.places, enumerable: true } });
+}
 
 export const COURSE_LIST = [COURSES.ko, COURSES.ar];
 export const ALL_WORDS = COURSE_LIST.flatMap((c) => c.allWords);

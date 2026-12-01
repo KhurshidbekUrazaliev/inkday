@@ -1,3 +1,4 @@
+import { localeInfo, t } from '../i18n/index.js';
 import { localDateKey } from './progress.js';
 
 export const MODE_ORDER = ['flashcards', 'choice', 'typing', 'listening'];
@@ -41,7 +42,7 @@ export function weekActivity(progress, now = new Date()) {
     const day = new Date(d);
     day.setDate(d.getDate() + i);
     const key = localDateKey(day);
-    return { key, label: day.toLocaleDateString('en', { weekday: 'narrow' }), count: progress.daily?.[key] ?? 0, active: progress.activity.includes(key), today: key === localDateKey(now), future: day > now };
+    return { key, label: day.toLocaleDateString(localeInfo().tag, { weekday: 'narrow' }), count: progress.daily?.[key] ?? 0, active: progress.activity.includes(key), today: key === localDateKey(now), future: day > now };
   });
 }
 
@@ -77,3 +78,7 @@ export function weakWords(progress, allWords, limit = 6) {
 // Match is a bonus game: it has a title and a route, but it is not one of the four lesson steps.
 export const MODE_TITLES = { flashcards: 'Flashcards', choice: 'Multiple choice', typing: 'Typing', listening: 'Listening', match: 'Match' };
 export const MODE_STEPS = { flashcards: 'Learn', choice: 'Recall', typing: 'Produce', listening: 'Listen' };
+
+/** A mode's name and lesson step in the interface language (MODE_TITLES stays English for page metadata). */
+export const modeTitle = (mode) => ({ flashcards: t('Flashcards'), choice: t('Multiple choice'), typing: t('Typing'), listening: t('Listening'), match: t('Match') })[mode];
+export const modeStep = (mode) => ({ flashcards: t('Learn'), choice: t('Recall'), typing: t('Produce'), listening: t('Listen') })[mode];

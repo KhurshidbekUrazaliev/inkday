@@ -16,13 +16,13 @@ function files(dir, out = []) {
   for (const name of readdirSync(dir)) {
     const path = join(dir, name);
     if (statSync(path).isDirectory()) {
-      if (name !== '__tests__' && name !== 'data') files(path, out);
+      if (name !== '__tests__') files(path, out);
     } else if (/\.(jsx?|mjs)$/.test(name) && !path.startsWith(join(SRC, 'i18n'))) out.push(path);
   }
   return out;
 }
 const literal = String.raw`'((?:[^'\\]|\\.)*)'`;
-const callT = new RegExp(String.raw`\bt\(\s*${literal}`, 'g');
+const callT = new RegExp(String.raw`\bt[x]?\(\s*${literal}`, 'g');
 const callTn = new RegExp(String.raw`\btn\([^,]+,\s*${literal}\s*,\s*${literal}`, 'g');
 const unescape = (s) => s.replace(/\\'/g, "'").replace(/\\\\/g, '\\');
 
