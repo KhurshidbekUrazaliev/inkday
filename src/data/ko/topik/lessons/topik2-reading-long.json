@@ -5,6 +5,7 @@
       "Read all the questions attached to the passage first. For feelings, locate the underlined sentence and read what leads up to it.",
       "For attitude, find the writer's own sentences (-아/어야 한다, -기를 바란다, 문제이다) and separate them from the facts they describe.",
       "For purpose, ask what the writer wants the reader to do or know when they finish.",
+      "For a gap in a long passage (Q44, Q49), read the sentence around it, especially one that starts with 따라서, 그 결과 or 그러나: the gap restates what the passage has built up.",
       "Save these questions enough time: plan for about two minutes each."
     ],
     "traps": [
@@ -54,6 +55,26 @@
     { "id": "tk-t2rl-06", "type": "choice", "skillTag": "topik2-reading-long", "points": 2, "prompt": "위 글의 내용과 같은 것을 고르십시오.", "promptEn": "Choose the statement that matches the text.",
       "passage": "합격자 발표가 있는 날, 나는 아침부터 휴대 전화만 들여다보았다. 오후 세 시가 되자 손이 떨려서 화면을 제대로 누를 수가 없었다. 몇 번이나 다시 눌러 겨우 결과를 확인했다. 화면에는 '불합격'이라는 세 글자가 적혀 있었다. 나는 한참 동안 아무것도 하지 못하고 창밖만 바라보았다. 일 년 동안의 노력이 떠올랐다.",
       "options": ["결과는 아침에 발표되었다.", "나는 한 번에 결과를 확인했다.", "나는 일 년 동안 시험을 준비했다.", "나는 시험에 합격했다."], "answer": 2,
-      "explain": "일 년 동안의 노력이 떠올랐다: a year of effort came to mind, so they prepared for a year. Results came at 3 pm and they had to press several times.", "vocab": [{ "ko": "들여다보다", "en": "to look into, stare at" }, { "ko": "겨우", "en": "barely, finally" }] }
+      "explain": "일 년 동안의 노력이 떠올랐다: a year of effort came to mind, so they prepared for a year. Results came at 3 pm and they had to press several times.", "vocab": [{ "ko": "들여다보다", "en": "to look into, stare at" }, { "ko": "겨우", "en": "barely, finally" }] },
+    { "id": "tk-t2rl-07", "type": "choice", "skillTag": "topik2-reading-long", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what fits the blank.",
+      "passage": "최근 많은 기업이 직원들의 업무 성과를 평가할 때 일한 시간보다 결과를 중요하게 보기 시작했다. 오랫동안 자리에 앉아 있는 것이 곧 열심히 일하는 것이라는 생각이 바뀌고 있는 것이다. 실제로 근무 시간을 줄인 일부 회사에서는 직원들이 정해진 시간 안에 일을 끝내기 위해 회의를 줄이고 집중하는 시간을 늘렸다. 그 결과 (   ) 오히려 생산성이 높아진 경우도 있었다. 일하는 시간의 길이보다 일의 내용으로 평가받을 때 직원들은 더 효율적으로 일하는 방법을 찾게 된다.",
+      "options": ["근무 시간이 줄었는데도", "회의 시간이 늘어나면서", "직원 수가 늘어났기 때문에", "근무 시간을 늘린 덕분에"], "answer": 0,
+      "explain": "Hours were cut, and yet productivity rose: -는데도 (even though), and 오히려 marks the surprise. Meetings were cut, not added.", "vocab": [{ "ko": "성과", "en": "results, performance" }, { "ko": "생산성", "en": "productivity" }, { "ko": "효율적", "en": "efficient" }] },
+    { "id": "tk-t2rl-08", "type": "choice", "skillTag": "topik2-reading-long", "points": 2, "prompt": "위 글의 주제로 가장 알맞은 것을 고르십시오.", "promptEn": "What is the passage mainly about?",
+      "passage": "최근 많은 기업이 직원들의 업무 성과를 평가할 때 일한 시간보다 결과를 중요하게 보기 시작했다. 오랫동안 자리에 앉아 있는 것이 곧 열심히 일하는 것이라는 생각이 바뀌고 있는 것이다. 실제로 근무 시간을 줄인 일부 회사에서는 직원들이 정해진 시간 안에 일을 끝내기 위해 회의를 줄이고 집중하는 시간을 늘렸다. 그 결과 근무 시간이 줄었는데도 오히려 생산성이 높아진 경우도 있었다. 일하는 시간의 길이보다 일의 내용으로 평가받을 때 직원들은 더 효율적으로 일하는 방법을 찾게 된다.",
+      "options": ["회의는 짧을수록 좋다.", "근무 시간이 길수록 생산성이 높아진다.", "기업은 직원 수를 줄여야 한다.", "직원을 평가할 때 일한 시간보다 일의 결과를 봐야 한다."], "answer": 3,
+      "explain": "The first and last sentences agree: judge work by its results and content, not by hours at the desk. Shorter meetings are one example of how people adapted.", "vocab": [{ "ko": "평가하다", "en": "to evaluate" }, { "ko": "업무", "en": "work, duties" }] },
+    { "id": "tk-t2rl-09", "type": "choice", "skillTag": "topik2-reading-long", "points": 2, "prompt": "필자가 이 글을 쓴 목적으로 가장 알맞은 것을 고르십시오.", "promptEn": "Why did the writer write this?",
+      "passage": "최근 여러 지역에서 오래된 공공 건물을 허물지 않고 새로운 용도로 바꾸어 활용하는 사례가 늘고 있다. 문을 닫은 공장을 미술관으로 바꾸거나, 학생이 줄어 폐교된 학교를 주민들의 문화 공간으로 꾸미는 식이다. 이러한 방식은 건물을 새로 짓는 것보다 비용이 적게 들고, 공사 과정에서 나오는 폐기물도 줄일 수 있다. 무엇보다 건물에 담긴 지역의 역사와 주민들의 추억을 지킬 수 있다는 점에서 의미가 크다. 그러나 모든 오래된 건물이 이렇게 활용될 수 있는 것은 아니다. 안전 점검 없이 겉모습만 바꾸면 이용자가 위험해질 수 있고, 주민들의 의견을 듣지 않고 계획을 세우면 아무도 찾지 않는 공간이 되기 쉽다. 따라서 (   ) 충분한 안전 진단과 주민 참여가 함께 이루어져야 할 것이다. 오래된 건물을 살리는 일이 지역을 살리는 일이 되려면 이러한 준비가 반드시 필요하다.",
+      "options": ["오래된 건물을 활용할 때 필요한 조건을 제시하기 위해", "폐교된 학교를 다시 여는 방법을 소개하기 위해", "새 건물을 짓는 것의 장점을 알리기 위해", "공장을 미술관으로 바꾼 사례를 칭찬하기 위해"], "answer": 0,
+      "explain": "The writer gives the benefits, then the risks, and ends with what must happen first: safety checks and residents taking part. The aim is to set out those conditions.", "vocab": [{ "ko": "허물다", "en": "to pull down" }, { "ko": "폐교", "en": "closed school" }, { "ko": "폐기물", "en": "waste" }] },
+    { "id": "tk-t2rl-10", "type": "choice", "skillTag": "topik2-reading-long", "points": 2, "prompt": "(   )에 들어갈 내용으로 가장 알맞은 것을 고르십시오.", "promptEn": "Choose what fits the blank.",
+      "passage": "최근 여러 지역에서 오래된 공공 건물을 허물지 않고 새로운 용도로 바꾸어 활용하는 사례가 늘고 있다. 문을 닫은 공장을 미술관으로 바꾸거나, 학생이 줄어 폐교된 학교를 주민들의 문화 공간으로 꾸미는 식이다. 이러한 방식은 건물을 새로 짓는 것보다 비용이 적게 들고, 공사 과정에서 나오는 폐기물도 줄일 수 있다. 무엇보다 건물에 담긴 지역의 역사와 주민들의 추억을 지킬 수 있다는 점에서 의미가 크다. 그러나 모든 오래된 건물이 이렇게 활용될 수 있는 것은 아니다. 안전 점검 없이 겉모습만 바꾸면 이용자가 위험해질 수 있고, 주민들의 의견을 듣지 않고 계획을 세우면 아무도 찾지 않는 공간이 되기 쉽다. 따라서 (   ) 충분한 안전 진단과 주민 참여가 함께 이루어져야 할 것이다. 오래된 건물을 살리는 일이 지역을 살리는 일이 되려면 이러한 준비가 반드시 필요하다.",
+      "options": ["오래된 건물은 모두 허물고", "건물의 겉모습을 먼저 바꾼 후에", "공사 비용을 줄이기 위해서", "건물을 새로운 용도로 바꿀 때에는"], "answer": 3,
+      "explain": "따라서 sums up the risks just described, which arise when a building is given a new use: 건물을 새로운 용도로 바꿀 때에는. Changing only the look is the problem the writer warns about.", "vocab": [{ "ko": "안전 진단", "en": "safety inspection" }, { "ko": "용도", "en": "use, purpose" }] },
+    { "id": "tk-t2rl-11", "type": "choice", "skillTag": "topik2-reading-long", "points": 2, "prompt": "위 글의 내용과 같은 것을 고르십시오.", "promptEn": "Choose the statement that matches the text.",
+      "passage": "최근 여러 지역에서 오래된 공공 건물을 허물지 않고 새로운 용도로 바꾸어 활용하는 사례가 늘고 있다. 문을 닫은 공장을 미술관으로 바꾸거나, 학생이 줄어 폐교된 학교를 주민들의 문화 공간으로 꾸미는 식이다. 이러한 방식은 건물을 새로 짓는 것보다 비용이 적게 들고, 공사 과정에서 나오는 폐기물도 줄일 수 있다. 무엇보다 건물에 담긴 지역의 역사와 주민들의 추억을 지킬 수 있다는 점에서 의미가 크다. 그러나 모든 오래된 건물이 이렇게 활용될 수 있는 것은 아니다. 안전 점검 없이 겉모습만 바꾸면 이용자가 위험해질 수 있고, 주민들의 의견을 듣지 않고 계획을 세우면 아무도 찾지 않는 공간이 되기 쉽다. 따라서 건물을 새로운 용도로 바꿀 때에는 충분한 안전 진단과 주민 참여가 함께 이루어져야 할 것이다. 오래된 건물을 살리는 일이 지역을 살리는 일이 되려면 이러한 준비가 반드시 필요하다.",
+      "options": ["오래된 건물을 활용하면 새로 짓는 것보다 비용이 많이 든다.", "모든 오래된 건물은 새로운 용도로 바꿀 수 있다.", "주민의 의견을 듣지 않으면 찾는 사람이 적은 공간이 되기 쉽다.", "폐교된 학교는 주로 미술관으로 바뀐다."], "answer": 2,
+      "explain": "주민들의 의견을 듣지 않고 계획을 세우면 아무도 찾지 않는 공간이 되기 쉽다. Reuse costs less, not every building qualifies, and it is factories that become galleries.", "vocab": [{ "ko": "추억", "en": "memories" }, { "ko": "참여", "en": "participation" }] }
   ]
 }
