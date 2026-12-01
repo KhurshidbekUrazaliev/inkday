@@ -93,7 +93,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | L13 | Mock tests: diagnostic, TOPIK I mocks, TOPIK II mock with writing; runner with timer, answer sheet, flags; results with estimated level and type breakdown; wrong-answer notebook | Lead | L9 | done |
 | L14 | Listening audio for every item and picture sets for picture questions; static pages, sitemap, llms.txt; QA and deploy | Lead | L10–L13 | doing |
 | B8 | **Verify the question-type map** before content lands: compare the lesson list in the "Lesson plan" below with released official papers on topik.go.kr (for example the 91st, 96th and 102nd) and the official TOPIK II writing guide. Record per question number what it tests in `docs/TOPIK-QUESTION-TYPES.md`, with the paper you checked. Add a Request for every mismatch. Do not copy question text into the repo | Builder | | todo |
-| B9 | **Engine tests** for `src/lib/topik.js`: every threshold boundary for the four formats, section scaling, `checkWriting` cases, each 원고지 rule, notebook scheduling | Builder | L7 | todo |
+| B9 | **Engine tests** for `src/lib/topik.js`: every threshold boundary for the four formats, section scaling, `checkWriting` cases, each 원고지 rule, notebook scheduling | Builder | L7 | review |
 | B10 | **Korean and answer-key review** of every TOPIK item: natural Korean at the stated level, exactly one correct option, explanation matches the answer, script matches the recorded audio, model answers in plain written style. Correct in place, log each change in `docs/TOPIK-REVIEW.md` | Builder | L10–L13 | todo |
 | B11 | **Tests and accessibility**: Testing Library tests for the lesson player, test runner (timer, submit, results) and notebook; extend `e2e/` scans to every TOPIK route, both themes and viewports | Builder | L9, L13 | todo |
 | B12 | **Sharing cards** for `/topik`, the three skill tracks, guide, tests, plan and resources in `scripts/make-images.cjs`, JPEG under 60 KB | Builder | L8 | todo |
@@ -136,7 +136,8 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 
 _(format: `- [from → to] request (status)`)_
 
-_(none open)_
+- [Builder → Lead] Update the manuscript-paper tool and lesson to distinguish paired lowercase Latin letters from full-cell capitals and to describe wide punctuation and spacing after question marks and exclamation marks. [Manuscript guide](https://exam.topik.go.kr/nasdata/webnas/raonkeditordata/uploadId/2024/02/20240227_175447974_51977.pdf) · [Letter case examples](https://wongoji.com/rules) (open)
+- [Builder → Lead] Pass both the essay introduction and its guiding points to the copied-prompt checker. The essay view currently passes only the passage, so it misses a copied introduction. (open)
 
 ## Status log (append only, newest at bottom)
 
@@ -144,3 +145,5 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 
 - 2026-12-01 | Lead | setup | New phase: TOPIK preparation in the Korean course. Plan, contract and lesson plan written; previous phase archived in `docs/history/phase-2-arabic.md`. B8 can start now; L7 started.
 - 2026-12-01 | Lead | L7–L13 | TOPIK section built on `ui/L7-topik`: engine, data, 10 routes, 36 lessons (233 original items), 5 tests (134 items), notebook, plan, guide, resources, 원고지 tool. `node scripts/check-topik.mjs` reports 0 problems. Images and listening audio in progress (L14).
+- 2026-12-01 02:53 UTC | Builder | B9 | Started engine tests against the published TOPIK implementation while L7 is in progress.
+- 2026-12-01 02:56 UTC | Builder | B9 | Added 48 engine tests and corrected writing feedback and manuscript layout regressions. Submitted for review.
