@@ -49,6 +49,21 @@ describe('manuscript-paper layout', () => {
     expect(rows[0][2]).toMatchObject({ text: '다', shared: '.”' });
   });
 
+  it.each([
+    ['(', ')'], ['[', ']'], ['“', '”'], ['‘', '’'], ['「', '」'], ['《', '》'],
+  ])('wraps %s after a full line and keeps %s with the final syllable', (open, close) => {
+    expect(wongoji('가나' + open + '다라' + close, 3)).toEqual([
+      [{ text: '', kind: 'indent' }, { text: '가', kind: 'char' }, { text: '나', kind: 'char' }],
+      [{ text: open, kind: 'punct' }, { text: '다', kind: 'char' }, { text: '라', kind: 'char', shared: close }],
+    ]);
+  });
+
+  it('keeps the opening bracket with its text when only one cell is left', () => {
+    expect(cellTexts('가(나)', 3)).toEqual([['', '가'], ['(', '나', ')']]);
+    expect(cellTexts('가(나)', 4)).toEqual([['', '가', '(', '나']]);
+    expect(wongoji('가(나)', 4)[0][3].shared).toBe(')');
+  });
+
   it.each(['―', '……'])('uses two cells for the manuscript punctuation %s', (mark) => {
     const [row] = wongoji('가' + mark + '나');
     expect(row).toHaveLength(5);

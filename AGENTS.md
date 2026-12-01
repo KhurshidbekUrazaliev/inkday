@@ -26,7 +26,7 @@ The owner tells each agent which role it has. Architecture, data format, design 
 - **Installable app**: `public/manifest.json` plus the generated `sw.js` (offline for opened pages). Install banner and `/install` page.
 - **Brand**: name and logo mark in `src/data/brand.js`. `CHROME_PATH=/path/to/chromium node scripts/make-images.cjs` redraws favicons, app icons and every sharing card.
 - **Audio**: `scripts/make-audio.py` (Supertonic 3 voices, Whisper check). Word clips in `public/audio/<word id>.mp3`.
-- **Local checks**: `npm test`, `npm run build` and `CHROME_PATH=/path/to/chromium A11Y_STRICT=1 npm run test:a11y`. The accessibility suite runs 432 scans across both themes and viewports, including every TOPIK route and nine interactive states.
+- **Local checks**: `npm test`, `npm run build` and `CHROME_PATH=/path/to/chromium A11Y_STRICT=1 npm run test:a11y`. The accessibility suite covers every TOPIK route and nine interactive states in light and dark themes on desktop and mobile.
 - **Deploy**: every push to `main` runs CI (tests, build, accessibility) and publishes `dist` to `gh-pages`.
 - **Design rules**: one seal-red accent on warm paper, no gradients, glass, glow, emoji or sparkle icons; real `<a href>` links; every text pair meets WCAG AA; honour `prefers-reduced-motion`; button labels say what happens; few em dashes in copy.
 
@@ -186,3 +186,5 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 02:56 UTC | Builder | B9 | Added 48 engine tests and corrected writing feedback and manuscript layout regressions. Submitted for review.
 - 2026-12-01 | Lead | B8, B9 | Merged PR #15 and PR #16. Closed the two B9 requests (원고지 rules for lowercase pairs, ?/! spacing and long marks; the essay copy check now reads the introduction and the guiding points). B8 content requests that need new items stay open: TOPIK II reading Q5–8, Q11–12, Q19–24, Q32–34, Q42–45 and Q49, plus practice items for TOPIK I Q27, Q52, Q57–58 and Q70.
 - 2026-12-01 | Lead | L15 | Built every question type B8 found missing: four TOPIK II reading lessons (linking words, idioms, stories, matching statements) and 49 new items in total, with five new recordings checked by Whisper. The bank is now 40 lessons and 416 items; `node scripts/check-topik.mjs` reports 0 problems. All B8 requests are closed.
+- 2026-12-01 04:41 UTC | Builder | B9 | Reopened writing feedback and manuscript layout to reproduce a missed polite ending and an opening bracket sharing the previous row’s last cell.
+- 2026-12-01 04:45 UTC | Builder | B9 | Fixed polite-ending feedback across missing sentence separators and wrapped opening brackets with their text at the right margin. Added 21 regression cases, including noun headings, quoted speech and closing punctuation. All 151 unit and component tests passed.
