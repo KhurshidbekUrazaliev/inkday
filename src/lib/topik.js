@@ -81,9 +81,10 @@ export function scoreTest(test, answers = {}, selfScores = {}) {
 /** Characters as they would fill 원고지 cells: spaces count, line breaks do not. */
 export const countChars = (text) => [...text.replace(/\r?\n/g, '')].length;
 
-const POLITE = /(요|니다)[.!?]?\s*$/;
-const OPINION = /(저는|제 생각|나는 .*생각|생각한다|생각합니다|바람직하다|바람직합니다)/;
-const SPOKEN = ['근데', '그치만', '되게', '진짜', '엄청', '너무너무', '그래서요'];
+// The formal ending -ㅂ니다 has a final ㅂ (Hangul jongseong pieup) before 니다.
+const FORMAL_POLITE_ENDING = '\u11B8' + '니다'.normalize('NFD');
+const OPINION = /(?<![\p{L}\p{M}\p{N}])(?:저는|제\s+생각|나는\s+[^.!?\n]*생각|생각한다|생각합니다|바람직하다|바람직합니다)/u;
+const SPOKEN = /(?<![\p{L}\p{M}\p{N}])(?:근데|그치만|되게|진짜|엄청|너무너무|그래서요)/gu;
 
 /**
  * Warnings for a writing answer. `task` is `{ kind: 'q51'|'q52'|'q53'|'q54', limits?: [min, max], prompt? }`.
@@ -103,9 +104,12 @@ export function checkWriting(text, task) {
 
   const written = task.kind === 'q52' || task.kind === 'q53' || task.kind === 'q54';
   if (written) {
-    const polite = sentences.filter((s) => POLITE.test(s));
+    const polite = sentences.filter((sentence) => {
+      const ending = sentence.replace(/[.!?]+$/, '');
+      return ending.endsWith('요') || ending.normalize('NFD').endsWith(FORMAL_POLITE_ENDING);
+    });
     if (polite.length) add('register', `${polite.length} sentence${polite.length > 1 ? 's end' : ' ends'} in -요 or -습니다. Use the plain written style (-다).`);
-    const spoken = SPOKEN.filter((w) => value.includes(w));
+    const spoken = [...new Set(value.match(SPOKEN))];
     if (spoken.length) add('spoken', `Spoken words in a written answer: ${spoken.join(', ')}.`);
   }
   if (task.kind === 'q53' && OPINION.test(value)) add('opinion', 'Q53 describes the data only. Leave out your own opinion.');
@@ -116,7 +120,7 @@ export function checkWriting(text, task) {
   if (task.prompt) {
     const source = task.prompt.replace(/\s+/g, '');
     const plain = value.replace(/\s+/g, '');
-    for (let i = 0; i + 20 <= plain.length; i += 5) {
+    for (let i = 0; i + 20 <= plain.length; i++) {
       if (source.includes(plain.slice(i, i + 20))) {
         add('copied', 'Part of the answer copies the question. Say it in your own words.');
         break;
@@ -130,10 +134,9 @@ const PUNCT = /[.,!?'"“”‘’·:;()]/;
 
 /**
  * Lay text out on 원고지 (manuscript paper), following the rules in the official guide and wongoji.com:
- * each paragraph starts with one empty cell; one character per cell and a space takes a cell;
- * a line never starts with a space; two digits share a cell; punctuation takes its own cell,
- * except that punctuation falling after the last cell of a line shares that cell.
- * Returns rows of cells `{ text, kind: 'indent'|'char'|'space'|'digits'|'punct', shared? }`.
+ * Each paragraph starts with one empty cell. A space between words takes one cell.
+ * Pair digits and lowercase Latin letters within each run. Closing punctuation can share
+ * the final cell. A long dash or double ellipsis spans two cells.
  */
 export function wongoji(text, columns = 20) {
   const rows = [];
@@ -155,15 +158,28 @@ export function wongoji(text, columns = 20) {
     const chars = [...para];
     for (let i = 0; i < chars.length; i++) {
       const ch = chars[i];
+      const next = chars[i + 1] ?? '';
+      const pair = ch + next;
       if (ch === ' ') {
         if (row.length === columns) continue; // the next line would start with a space: drop it
         push({ text: '', kind: 'space' });
-      } else if (/[0-9]/.test(ch) && /[0-9]/.test(chars[i + 1] ?? '')) {
-        push({ text: ch + chars[i + 1], kind: 'digits' });
+      } else if (/^(?:[0-9]{2}|[a-z]{2})$/.test(pair)) {
+        push({ text: pair, kind: /[0-9]/.test(ch) ? 'digits' : 'char' });
         i += 1;
+      } else if (ch === '―' || pair === '……') {
+        push({ text: ch, kind: 'punct' });
+        push({ text: ch === '―' ? '' : next, kind: 'punct' });
+        if (pair === '……') i += 1;
       } else if (PUNCT.test(ch)) {
-        if (row.length === columns) row[columns - 1] = { ...row[columns - 1], shared: ch };
-        else push({ text: ch, kind: 'punct' });
+        if (row.length === columns) {
+          const last = row[columns - 1];
+          last.shared = (last.shared ?? '') + ch;
+        } else {
+          push({ text: ch, kind: 'punct' });
+        }
+        if (/[!?]/.test(ch) && row.length < columns && next && next !== ' ' && !PUNCT.test(next)) {
+          push({ text: '', kind: 'space' });
+        }
       } else {
         push({ text: ch, kind: 'char' });
       }
