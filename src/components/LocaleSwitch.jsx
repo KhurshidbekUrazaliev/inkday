@@ -14,7 +14,8 @@ export function LocaleLink() {
       href={localeHref(pathname, other.id, { search, hash })}
       hrefLang={other.id}
       lang={other.id}
-      aria-label={other.native}
+      // The spoken name starts with the visible letters, so voice control can say "click UZ".
+      aria-label={`${other.id.toUpperCase()}, ${other.native}`}
       title={other.native}
       onClick={() => rememberLocale(other.id)}
     >

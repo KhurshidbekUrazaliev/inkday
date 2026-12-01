@@ -101,7 +101,7 @@ export default function Progress() {
             const s = dayStatus(progress, d);
             return (
               <li key={d.id} title={t('{day} {title}: {learned}/10 learned, {mastered} mastered', { day: dayName(d.number), title: titleOf(d), learned: s.learned, mastered: s.mastered })}>
-                <TLink to={course.path(`/day/${d.number}`)} aria-label={t('{day}, {n} of 10 learned', { day: dayName(d.number), n: s.learned })}>
+                <TLink to={course.path(`/day/${d.number}`)} aria-label={t('Day {n}, {learned} of 10 learned', { n: d.number, learned: s.learned })}>
                   <span className="daybars__bar"><span style={{ height: `${s.learned * 10}%` }} /><span className="daybars__m" style={{ height: `${s.mastered * 10}%` }} /></span>
                   <span className="daybars__n num">{d.number % 5 === 0 || d.number === 1 ? d.number : ''}</span>
                 </TLink>

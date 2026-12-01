@@ -12,8 +12,8 @@ export const LOCALES = {
   uz: { id: 'uz', name: 'Uzbek', native: 'Oʻzbekcha', prefix: '/uz', tag: 'uz-Latn-UZ', og: 'uz_UZ' },
 };
 export const LOCALE_LIST = [LOCALES.en, LOCALES.uz];
-/** Switched on when the Uzbek interface is complete: until then nothing sends visitors to /uz. */
-export const UZBEK_LIVE = false;
+/** While off, nothing links or sends visitors to /uz and the static builder writes English pages only. */
+export const UZBEK_LIVE = true;
 const DICTIONARIES = { uz };
 
 /** The interface language an address belongs to: /inkday/uz/... is Uzbek. */

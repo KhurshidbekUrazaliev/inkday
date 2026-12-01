@@ -28,7 +28,7 @@ const callTc = new RegExp(String.raw`\btc\(\s*${literal}\s*,\s*${literal}`, 'g')
 const unescape = (s) => s.replace(/\\'/g, "'").replace(/\\\\/g, '\\');
 
 const keys = new Map();
-for (const file of files(SRC)) {
+for (const file of [...files(SRC), 'scripts/postbuild.js']) {
   const text = readFileSync(file, 'utf8');
   for (const m of text.matchAll(callT)) keys.set(unescape(m[1]), file);
   for (const m of text.matchAll(callTc)) keys.set(`${unescape(m[1])}|${unescape(m[2])}`, file);

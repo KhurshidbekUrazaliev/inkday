@@ -49,16 +49,16 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | ID | Task | Role | Depends on | Status |
 |----|------|------|-----------|--------|
 | L17 | Language framework: `src/i18n/`, `/uz` routing, language links, start-address redirect, TOPIK overlay loader, `scripts/check-i18n.mjs`, glossary | Lead | | done |
-| L18 | Course interface in Uzbek: every page and component, legal pages, install, backup, update notice | Lead | L17 | todo |
-| L19 | Uzbek meanings for all 1,000 words, Uzbek day titles, letter pages; typed answers accept Uzbek | Lead | L17 | todo |
-| L20 | TOPIK interface in Uzbek, plus the overlays for `catalog.json`, `exam.json` and `resources.json` and the writing checker's messages | Lead | L17 | todo |
-| L21 | Uzbek static pages: titles, descriptions, `hreflang` alternates, `lang="uz"`, sitemap, `llms.txt`; QA and deploy | Lead | L18–L20 | todo |
+| L18 | Course interface in Uzbek: every page and component, legal pages, install, backup, update notice | Lead | L17 | done |
+| L19 | Uzbek meanings for all 1,000 words, Uzbek day titles, letter pages; typed answers accept Uzbek | Lead | L17 | done |
+| L20 | TOPIK interface in Uzbek, plus the overlays for `catalog.json`, `exam.json` and `resources.json` and the writing checker's messages | Lead | L17 | done |
+| L21 | Uzbek static pages: titles, descriptions, `hreflang` alternates, `lang="uz"`, sitemap, `llms.txt`; QA and deploy | Lead | L18–L20 | done |
 | B14 | **Translate the TOPIK I lessons** (15 files, `src/data/ko/topik/uz/lessons/topik1-*.json`) following the contract and the glossary | Builder | L17 | todo |
 | B15 | **Translate the TOPIK II lessons** (25 files, `uz/lessons/topik2-*.json`), including the writing lessons | Builder | L17 | todo |
 | B16 | **Translate the five tests** (`uz/tests/*.json`), then the review requested below for the 35 new mock items | Builder | L17 | todo |
 | B17 | **Uzbek language review** of the Lead's work: `src/i18n/uz.js`, word meanings and day titles, the catalog, guide and resources overlays, legal pages. Correct in place and log changes in `docs/UZBEK-REVIEW.md` | Builder | L18–L20 | todo |
 | B18 | **Tests and accessibility in Uzbek**: extend `e2e/` to scan the main `/uz` routes in both themes and viewports, test that `/uz` pages render Uzbek with `lang="uz"`, and that the sitemap lists both languages | Builder | L21 | todo |
-| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles | Builder | L21 | todo |
+| B19 | **Uzbek sharing cards** under `public/og/uz/` for the pages that have their own card, with the Uzbek page titles. Uzbek pages use the English cards until then; add a Request when they exist and the Lead points the Uzbek metadata at them | Builder | L21 | todo |
 
 ## File ownership
 
@@ -101,3 +101,7 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 
 - 2026-12-01 | Lead | setup | New phase: Uzbek interface. Plan, contract and glossary written; the TOPIK phase is archived in `docs/history/phase-3-topik.md`. L17 started. B14–B16 can start as soon as L17 is on `main`.
 - 2026-12-01 | Lead | L17 | Framework on `main`: `/uz` routes, `t()`, overlays and the checker. The language links stay hidden and nothing redirects to `/uz` (`UZBEK_LIVE` in `src/i18n/index.js`) until the interface is translated. B14–B16 can start: run `node scripts/check-i18n.mjs --skeleton`, then translate the files of your task.
+- 2026-12-01 | Lead | L18 | Course interface in Uzbek: every page and component, legal pages, install, backup and update notice. 848 interface strings, all in Uzbek (`node scripts/check-i18n.mjs`).
+- 2026-12-01 | Lead | L19 | Uzbek meanings for all 1,000 words and Uzbek day titles; letter names and sounds in Uzbek; typed answers accept either apostrophe in oʻ and gʻ. To keep messages and labels translatable I also edited `src/lib/stats.js`, `quiz.js`, `match.js`, `backup.js` and `topik.js`: text only, apart from the apostrophe rule in `quiz.js`.
+- 2026-12-01 | Lead | L20 | TOPIK interface in Uzbek, plus the `catalog`, `exam` and `resources` overlays (question-number labels are in the catalog overlay's `types`). Lessons and tests are still English: B14–B16.
+- 2026-12-01 | Lead | L21 | Uzbek is live: `UZBEK_LIVE` is on, the header and footer link between languages, and the start address follows the chosen language. The build writes every page under `/uz` with Uzbek titles, descriptions, `lang="uz"`, `hreflang` alternates and `og:locale`; the sitemap lists both languages; `llms.txt` describes the Uzbek pages. English page metadata is unchanged. Checks: 179 unit tests, strict a11y 452 scans clean, plus an axe pass over 24 `/uz` pages in light and dark. B17–B19 can start.
