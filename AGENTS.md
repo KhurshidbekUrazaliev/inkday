@@ -53,7 +53,7 @@ Status: `todo` · `doing` · `review` · `done` · `blocked`
 | L19 | Uzbek meanings for all 1,000 words, Uzbek day titles, letter pages; typed answers accept Uzbek | Lead | L17 | done |
 | L20 | TOPIK interface in Uzbek, plus the overlays for `catalog.json`, `exam.json` and `resources.json` and the writing checker's messages | Lead | L17 | done |
 | L21 | Uzbek static pages: titles, descriptions, `hreflang` alternates, `lang="uz"`, sitemap, `llms.txt`; QA and deploy | Lead | L18–L20 | done |
-| B14 | **Translate the TOPIK I lessons** (15 files, `src/data/ko/topik/uz/lessons/topik1-*.json`) following the contract and the glossary | Builder | L17 | doing |
+| B14 | **Translate the TOPIK I lessons** (15 files, `src/data/ko/topik/uz/lessons/topik1-*.json`) following the contract and the glossary | Builder | L17 | review |
 | B15 | **Translate the TOPIK II lessons** (25 files, `uz/lessons/topik2-*.json`), including the writing lessons | Builder | L17 | doing |
 | B16 | **Translate the five tests** (`uz/tests/*.json`), then the review requested below for the 35 new mock items | Builder | L17 | doing |
 | B17 | **Uzbek language review** of the Lead's work: `src/i18n/uz.js`, word meanings and day titles, the catalog, guide and resources overlays, legal pages. Correct in place and log changes in `docs/UZBEK-REVIEW.md` | Builder | L18–L20 | doing |
@@ -111,3 +111,4 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 | Builder | B17 | Reviewing the interface, vocabulary and TOPIK reference translations.
 - 2026-12-01 | Builder | B18 | Adding Uzbek route, language, sitemap and accessibility checks.
 - 2026-12-01 | Builder | B19 | Preparing Uzbek sharing cards for both courses and the TOPIK section.
+- 2026-12-01 | Builder | B14 | Submitted all 15 TOPIK I lessons. The overlays translate 751 fields for the teaching notes, 15 worked examples and 112 practice questions, including 46 fields overlooked by the coverage checker. Runtime comparisons preserve all Korean, answer choices, keys and audio.

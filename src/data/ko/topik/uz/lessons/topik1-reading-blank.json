@@ -1,0 +1,198 @@
+{
+  "teach": {
+    "tests": "TOPIK I oʻqib tushunish boʻlimining boshidagi 34–39-savollar oltita qisqa topshiriqdan iborat. Har birida bir yoki ikki gap va bitta boʻsh joy beriladi. Birinchi savolda odatda yordamchi qoʻshimcha, qolganlarida vaziyatga mos ot, feʼl, sifat yoki ravish soʻraladi. Asosiy soʻzlarni yaxshi bilsangiz, bu savollardan tez ball toʻplaysiz.",
+    "method": [
+      "Boʻsh joy bor gap bilan cheklanmay, ikkala gapni ham oʻqing. Birinchi gap vaziyatni belgilaydi: 목이 마릅니다, 배가 고픕니다.",
+      "Boʻsh joyga nima kerakligini aniqlang: yordamchi qoʻshimchami, joy nomimi, harakatmi yoki tasvirmi?",
+      "Boʻsh joy oldidagi soʻzga qarang. 물을 dan keyin suv bilan bajariladigan harakat, 코트를 dan keyin esa kiyim kiyishni bildiradigan feʼl kerak.",
+      "Har bir variantni gapga qoʻyib, ichingizda oʻqib koʻring. Vaziyatga maʼno jihatidan mos kelganini tanlang."
+    ],
+    "traps": [
+      "Variant grammatik jihatdan toʻgʻri boʻlsa ham, vaziyatga mos kelmasligi mumkin. 물을 씻습니다 gapini tuzish mumkin, lekin chanqagan odam suvni yuvmaydi.",
+      "Oʻxshash yordamchi qoʻshimchalarni farqlang: 에 yoʻnalish yoki vaqtni, 에서 harakat bajariladigan joyni bildiradi. 에게 «kimgadir», 에게서 esa «kimdandir» degani.",
+      "Kiyish feʼli buyumga qarab oʻzgaradi: kiyim uchun 입다, poyabzal va paypoq uchun 신다, bosh kiyim va koʻzoynak uchun 쓰다, qoʻlqop va uzuk uchun 끼다 ishlatiladi.",
+      "Hisob soʻzlari: 개 buyumlar, 명 odamlar, 마리 hayvonlar, 권 kitoblar, 장 qogʻoz varaqlari va chiptalarni sanashda ishlatiladi."
+    ],
+    "phrases": [
+      {
+        "en": "-da (harakat sodir boʻladigan joy)"
+      },
+      {
+        "en": "-dan (kishidan)"
+      },
+      {
+        "en": "chanqamoq"
+      },
+      {
+        "en": "qorni och boʻlmoq"
+      },
+      {
+        "en": "lekin, ammo"
+      },
+      {
+        "en": "kech"
+      },
+      {
+        "en": "ogʻir boʻlmoq"
+      },
+      {
+        "en": "kiymoq (kiyim yoki poyabzalni)"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+        "explain": "목이 마르다 «chanqamoq» degani. Chanqaganda suv ichasiz, shuning uchun 마십니다 mos keladi."
+      },
+      "walkthrough": [
+        "Birinchi gapni oʻqing: 목이 마릅니다 — «Chanqadim».",
+        "Boʻsh joy 물을 dan keyin kelgan. Demak, suv toʻldiruvchi vazifasida keladigan feʼl kerak.",
+        "Har birini sinab koʻring: 씻다 — yuvmoq, 마시다 — ichmoq, 입다 — kiymoq, 만나다 — uchrashmoq. Chanqoqni faqat suv ichish qondiradi.",
+        "Javob ② 마십니다."
+      ]
+    }
+  },
+  "items": {
+    "tk-t1rb-01": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "운동하다 harakatni bildiradi. Harakat bogʻda bajarilgani uchun joy nomiga 에서 qoʻshiladi. 공원에 갑니다 gapidagi 에 esa yoʻnalishni bildiradi.",
+      "vocab": [
+        {
+          "en": "bogʻ"
+        },
+        {
+          "en": "jismoniy mashq qilmoq"
+        }
+      ]
+    },
+    "tk-t1rb-02": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "배가 고프다 «qorni och boʻlmoq» degani. 밥 ni 식당 da (oshxonada) yeysiz. 은행 — bank, 우체국 — pochta boʻlimi, 서점 — kitob doʻkoni.",
+      "vocab": [
+        {
+          "en": "oshxona, restoran"
+        },
+        {
+          "en": "pochta boʻlimi"
+        },
+        {
+          "en": "kitob doʻkoni"
+        }
+      ]
+    },
+    "tk-t1rb-03": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Ertaga imtihon (시험) bor va kutubxona (도서관) tilga olingan. Shu bois oʻqishni bildiradigan 공부합니다 mos keladi. Kutubxonada ovqat pishirishmaydi, qoʻshiq aytishmaydi va suzishmaydi.",
+      "vocab": [
+        {
+          "en": "sinov, imtihon"
+        },
+        {
+          "en": "kutubxona"
+        },
+        {
+          "en": "shuning uchun"
+        }
+      ]
+    },
+    "tk-t1rb-04": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Sumkani yolgʻiz koʻtara olmaysiz (혼자 들 수 없습니다). Demak, u ogʻir: 무겁습니다. 가볍다 esa «yengil» degani.",
+      "vocab": [
+        {
+          "en": "ogʻir"
+        },
+        {
+          "en": "yengil"
+        },
+        {
+          "en": "koʻtarmoq, koʻtarib yurmoq"
+        }
+      ]
+    },
+    "tk-t1rb-05": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Avtobusga ulgurmasangiz (버스를 놓치다), kech borasiz: 늦게. 일찍 «erta», 먼저 «avval», 벌써 esa «allaqachon» degani.",
+      "vocab": [
+        {
+          "en": "ulgurmay qolmoq (avtobusga), boy bermoq (imkoniyatni)"
+        },
+        {
+          "en": "yetib kelmoq"
+        },
+        {
+          "en": "erta"
+        }
+      ]
+    },
+    "tk-t1rb-06": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Ikki gap qarama-qarshi fikr bildiradi: men qahvani yoqtiraman, ukam yoki singlim esa yoqtirmaydi. Shuning uchun 그런데 («lekin») mos keladi. 그러므로 va 그래서 natijani bildiradi, 그러면 esa «unday boʻlsa» degani.",
+      "vocab": [
+        {
+          "en": "lekin, ammo"
+        },
+        {
+          "en": "uka yoki singil"
+        }
+      ]
+    },
+    "tk-t1rb-07": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Doʻsti qoʻgʻirchoqni muallif uchun yasagan va unga bergan. 에게서 narsa kimdan olinganini bildiradi.",
+      "vocab": [
+        {
+          "en": "tugʻilgan kun"
+        },
+        {
+          "en": "sovgʻa"
+        },
+        {
+          "en": "olmoq, qabul qilmoq"
+        }
+      ]
+    },
+    "tk-t1rb-08": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Shamollash (감기) va dori sotib olish (약을 사다) dorixonani (약국) koʻrsatadi. 시장 — bozor, 공항 — aeroport, 극장 — teatr.",
+      "vocab": [
+        {
+          "en": "shamollamoq"
+        },
+        {
+          "en": "dorixona"
+        },
+        {
+          "en": "dori"
+        }
+      ]
+    },
+    "tk-t1rb-09": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Palto kiyim turiga kiradi, shuning uchun 입다 ishlatiladi. Poyabzal bilan 신다, bosh kiyim va koʻzoynak bilan 쓰다, qoʻlqop va uzuk bilan 끼다 ishlatiladi.",
+      "vocab": [
+        {
+          "en": "qalin"
+        },
+        {
+          "en": "palto"
+        },
+        {
+          "en": "kiymoq (kiyimni)"
+        }
+      ]
+    },
+    "tk-t1rb-10": {
+      "promptEn": "Boʻsh joyga eng mos soʻzni tanlang.",
+      "explain": "Olma buyumlar kabi 개 bilan sanaladi. 마리 hayvonlar, 권 kitoblar, 장 esa qogʻoz va chipta kabi yupqa narsalar uchun ishlatiladi.",
+      "vocab": [
+        {
+          "en": "olma"
+        },
+        {
+          "en": "uchta (narsa)"
+        }
+      ]
+    }
+  }
+}

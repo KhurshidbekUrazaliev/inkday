@@ -1,0 +1,125 @@
+{
+  "teach": {
+    "tests": "(가) dan (라) gacha belgilangan toʻrtta gap va ularning toʻrtta tartibi beriladi. Variantlarda birinchi oʻringa faqat ikki xil gap qoʻyiladi. Avval shu ikki gapdan qaysi biri boshlanishini tanlang.",
+    "method": [
+      "Variantlarga qarab, qaysi ikkita gap birinchi oʻrinda kelganini aniqlang.",
+      "Birinchi gap mavzuni tanishtiradi. U bogʻlovchi (그래서, 그런데, 하지만) bilan boshlanmaydi va oldingi fikrga ishora qilmaydi (그, 그때, 이).",
+      "Birinchi gapni topgach, gaplar orasidagi bogʻlanishga qarang. Bogʻlovchi yoki ishora soʻzi undan oldin nima aytilganini koʻrsatadi.",
+      "Tanlagan tartibingizdagi gaplarni boshidan oxirigacha oʻqib, voqea izchil bayon etilganini tekshiring."
+    ],
+    "traps": [
+      "그래서 yoki 그런데 bilan boshlangan gap bu topshiriqlarda birinchi kelmaydi.",
+      "그때, 그 친구 va 거기 oldin tilga olingan narsa yoki vaziyatga ishora qiladi.",
+      "Ikki variant faqat oʻrtadagi gaplar bilan farqlansa, har bir bogʻlovchidan oldin qaysi gap kelishi kerakligini tekshiring."
+    ],
+    "phrases": [
+      {
+        "en": "shuning uchun (natija)"
+      },
+      {
+        "en": "lekin (qarama-qarshilik)"
+      },
+      {
+        "en": "va"
+      },
+      {
+        "en": "oʻsha paytda"
+      },
+      {
+        "en": "dastlab"
+      },
+      {
+        "en": "endi (oʻzgarishdan keyin)"
+      },
+      {
+        "en": "… tufayli"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+        "explain": "Ertalab havo ochiq edi (나), tushdan keyin esa yomgʻir yogʻdi (다). Shu sababli muallif soyabon sotib olishga bordi (가). Doʻkonda atigi bitta soyabon qolgan ekan (라)."
+      },
+      "walkthrough": [
+        "Birinchi gap (나) yoki (다) boʻlishi mumkin. (다) 그런데 bilan boshlangani uchun birinchi oʻringa (나) keladi.",
+        "(다) dagi 그런데 (나) dagi ochiq havoga qarama-qarshi holatni bildiradi. Tartib: (나)-(다).",
+        "(가) dagi 그래서 yomgʻirning natijasini bildiradi. Tartib: (다)-(가).",
+        "(라) da (가) dagi doʻkon tasvirlangan. Javob ① (나)-(다)-(가)-(라)."
+      ]
+    }
+  },
+  "items": {
+    "tk-t1ro-01": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "(가) da 그 친구 («oʻsha doʻst») deyiladi, demak, doʻst avval (나) da tanishtirilishi kerak. Keyin uning qayerda yashashi (가), qanday aloqada boʻlib turishlari (다) va xulosa (라) keladi.",
+      "vocab": [
+        {
+          "en": "videoqoʻngʻiroq"
+        },
+        {
+          "en": "yaqin boʻlmoq"
+        }
+      ]
+    },
+    "tk-t1ro-02": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Avval mavzuni tanishtiradigan gap (나) keladi. Keyin 처음에는 («dastlab») bilan boshlangan gap (가), soʻng 하지만 bilan vaziyatdagi oʻzgarish (라) beriladi. Oxirida 이제는 («endi») bilan voqea yakunlanadi (다).",
+      "vocab": [
+        {
+          "en": "qoʻrqinchli; qoʻrqmoq"
+        },
+        {
+          "en": "koʻnikmoq"
+        }
+      ]
+    },
+    "tk-t1ro-03": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "(라) da restoran tanishtiriladi. (가) dagi 이 식당 («bu restoran») oʻsha joyga ishora qiladi. Uzoq kutish (다) sabab boʻlsa, 그래서 bilan boshlangan (나) uning natijasini bildiradi.",
+      "vocab": [
+        {
+          "en": "har doim"
+        },
+        {
+          "en": "…dan ortiq"
+        }
+      ]
+    },
+    "tk-t1ro-04": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "(나) vaziyatni tanishtiradi. 그런데 bilan muammo yuzaga keladi (라), 그때 yordam berilgan paytni bildiradi (가), 덕분에 esa yaxshi natijani koʻrsatadi (다).",
+      "vocab": [
+        {
+          "en": "adashib qolmoq"
+        },
+        {
+          "en": "shu tufayli"
+        }
+      ]
+    },
+    "tk-t1ro-05": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Avval kuchuk tanishtiriladi (나), keyin u nimani yaxshi koʻrishi aytiladi (다). 그래서 bilan natija beriladi (가), oxirida esa sayrdan keyin nima boʻlishi tasvirlanadi (라).",
+      "vocab": [
+        {
+          "en": "kuchukcha, it"
+        },
+        {
+          "en": "sayrga olib chiqmoq"
+        }
+      ]
+    },
+    "tk-t1ro-06": {
+      "promptEn": "Gaplarning toʻgʻri tartibini tanlang.",
+      "explain": "Avval oʻtmishdagi holat (나) va uning sababi (라, -기 때문입니다) keladi. 하지만 orqali hozirgi holatga oʻtiladi (가), undan kelgan foyda esa (다) da aytiladi.",
+      "vocab": [
+        {
+          "en": "bir mahal ovqatni oʻtkazib yubormoq"
+        },
+        {
+          "en": "ishga bormoq"
+        }
+      ]
+    }
+  }
+}

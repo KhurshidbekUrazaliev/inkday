@@ -1,0 +1,166 @@
+{
+  "teach": {
+    "tests": "Eʼlon qilingan 91-, 96- va 102-imtihonlarda 25–30-savollar uchta juftlikka boʻlingan. 25-savolda soʻzlovchining maqsadi, 27-savolda suhbat mavzusi, 29-savolda esa biror harakatning sababi soʻraladi. Har bir juftlikning ikkinchi savoli oʻsha audioyozuvdagi bir tafsilotni tekshiradi.",
+    "method": [
+      "Audioyozuvdan oldin ikkala savolni va sakkizta variantning hammasini oʻqing.",
+      "Maqsad soʻralganda taklif, iltimos yoki eʼlonga quloq tuting. Mavzu soʻralganda suhbatdoshlar qayta-qayta qaysi fikrga murojaat qilayotganini aniqlang.",
+      "Sababni topish uchun -아/어서, -기 때문에 va -(으)려고 shakllariga quloq tuting.",
+      "Mazmunga oid variantlardagi tafsilotlarni tinglash jarayonida belgilab boring. Audioyozuv tugashini kutmang."
+    ],
+    "traps": [
+      "Eʼlonda bir necha maʼlumot berilishi mumkin. Uning maqsadini tushunish uchun tinglovchidan asosan nima soʻralayotganini aniqlang.",
+      "Dastlabki sabab keyinchalik oʻzgarishi mumkin: 처음에는 운동하려고 시작했는데 ... («Avvaliga mashq qilish uchun boshlagandim...»).",
+      "Mazmunga oid variantlardagi son va vaqt ifodalariga eʼtibor bering: 십 분, 이십 분, 다음 주, 이번 주."
+    ],
+    "phrases": [
+      {
+        "en": "eʼlon qilamiz"
+      },
+      {
+        "en": "iltimos (rasmiy murojaat)"
+      },
+      {
+        "en": "toʻxtamoq (poyezd yoki avtobus haqida)"
+      },
+      {
+        "en": "tushayotganda unutib qoldirmoq"
+      },
+      {
+        "en": "ishga qatnash"
+      },
+      {
+        "en": "oldindan band qilmoq"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Ayol bu gaplarni nima maqsadda aytyapti?",
+        "explain": "U festivalning vaqti va joyini aytadi. Oxirida 많이 와 주시기 바랍니다 deb barchani kelishga taklif qiladi."
+      },
+      "walkthrough": [
+        "Festival tushdan keyin soat 3 da kutubxona oldida boʻladi. Yomgʻir yogʻsa, u sport zalida oʻtkaziladi.",
+        "Oxiridagi iltimosga eʼtibor bering: 많이 와 주시기 바랍니다.",
+        "Maqsad oʻquvchilarga festival haqida xabar berish va ularni taklif qilish. Toʻgʻri javob ①."
+      ]
+    }
+  },
+  "items": {
+    "tk-t1ll-01": {
+      "promptEn": "Ayol bu gaplarni nima maqsadda aytyapti?",
+      "explain": "Yoʻlovchilardan tushayotganda chiqindilarini oʻzlari bilan olib ketishlari va buyumlarini tekshirishlari soʻralmoqda.",
+      "vocab": [
+        {
+          "en": "yoʻlovchi"
+        },
+        {
+          "en": "chiqindi"
+        }
+      ]
+    },
+    "tk-t1ll-02": {
+      "promptEn": "Eshitganingizga mos fikrni tanlang.",
+      "explain": "십 분 동안 정차합니다 poyezd oʻn daqiqa toʻxtashini bildiradi. Ovqatlanish mumkin, chiqindini oʻzingiz bilan olib ketasiz. Poyezd tez orada yetib boradi (잠시 후).",
+      "vocab": [
+        {
+          "en": "tez orada"
+        },
+        {
+          "en": "toʻxtamoq"
+        }
+      ]
+    },
+    "tk-t1ll-03": {
+      "promptEn": "Ayol nima uchun velosiped minishni boshlagan?",
+      "explain": "처음에는 운동하려고 시작했는데 degan gapdan u dastlab jismoniy mashq qilish uchun velosiped mina boshlaganini bilamiz. Ishga borish vaqti qisqarganini u keyin sezgan.",
+      "vocab": [
+        {
+          "en": "… qilish uchun"
+        },
+        {
+          "en": "yoʻlda tirbandlik bor"
+        }
+      ]
+    },
+    "tk-t1ll-04": {
+      "promptEn": "Eshitganingizga mos fikrni tanlang.",
+      "explain": "이십 분이면 와요 uning yoʻlga taxminan yigirma daqiqa sarflashini bildiradi. Ayol oʻtgan oy boshlagan, erkak esa hali sinab koʻrmagan.",
+      "vocab": [
+        {
+          "en": "velosiped yoʻlagi"
+        }
+      ]
+    },
+    "tk-t1ll-05": {
+      "promptEn": "Ayol bu restoranga nima uchun keldi?",
+      "explain": "U shu yerda ziyofat oʻtkazish mumkinligini soʻraydi va soat yettiga joy band qiladi.",
+      "vocab": [
+        {
+          "en": "ichkarida, orqa tomonda"
+        },
+        {
+          "en": "juda yaxshi-ku!"
+        }
+      ]
+    },
+    "tk-t1ll-06": {
+      "promptEn": "Eshitganingizga mos fikrni tanlang.",
+      "explain": "케이크는 가지고 오셔도 돼요 tort olib kelishga ruxsat borligini bildiradi. Ziyofat kelasi shanba kuni kechki soat 7 da boʻladi, taxminan oʻn besh mehmon keladi.",
+      "vocab": [
+        {
+          "en": "mumkin, ruxsat etiladi"
+        }
+      ]
+    },
+    "tk-t1ll-07": {
+      "promptEn": "Ular asosan nima haqida gaplashyapti?",
+      "explain": "Ular ikki uyni taqqoslayapti: biri ishga yaqin, ammo kichik, ikkinchisi katta, ammo bir soatlik yoʻlda. Suhbat mavzusi yangi uy. Dam olish kunlari esa ayol uylarni yana koʻrib chiqadigan vaqt.",
+      "vocab": [
+        {
+          "en": "yangi uyga koʻchmoq"
+        },
+        {
+          "en": "joy (joylarni sanash uchun hisob soʻzi)"
+        },
+        {
+          "en": "kichik, tor"
+        }
+      ]
+    },
+    "tk-t1ll-08": {
+      "promptEn": "Mazmunga mos fikrni tanlang.",
+      "explain": "Erkak ishga yaqin uyni tanlagan boʻlardi. Ayol ikkala uyni koʻrgan va qaror qilishdan oldin shu dam olish kunlari ularni yana koʻrib chiqmoqchi. Keng va ozoda uy ish joyidan uzoqroqda.",
+      "vocab": [
+        {
+          "en": "tanlamoq"
+        },
+        {
+          "en": "qaror qilmoq"
+        }
+      ]
+    },
+    "tk-t1ll-09": {
+      "promptEn": "Ular asosan nima haqida gaplashyapti?",
+      "explain": "Oʻtgan yili kiyim sovgʻa qilingan, bu yil esa boshqa narsa izlashyapti. Ayol oilaviy suratga tushishni taklif qilyapti. Demak, ular erkakning onasiga tugʻilgan kuni uchun sovgʻa tanlash haqida gaplashyapti. Fotostudiya esa suhbatdagi bir tafsilot.",
+      "vocab": [
+        {
+          "en": "tugʻilgan kun (hurmat shakli)"
+        },
+        {
+          "en": "fotostudiya"
+        }
+      ]
+    },
+    "tk-t1ll-10": {
+      "promptEn": "Mazmunga mos fikrni tanlang.",
+      "explain": "Erkak oʻtgan yili onasiga kiyim sotib olgan. Ayol narxi arzon fotostudiyada oilaviy suratga tushishni taklif qiladi. Erkak butun oila oxirgi marta birga suratga tushganiga ancha boʻlganini aytadi.",
+      "vocab": [
+        {
+          "en": "oldindan band qilmoq"
+        },
+        {
+          "en": "… qilganiga ancha boʻldi"
+        }
+      ]
+    }
+  }
+}

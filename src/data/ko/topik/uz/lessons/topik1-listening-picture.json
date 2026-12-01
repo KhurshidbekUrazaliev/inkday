@@ -1,0 +1,96 @@
+{
+  "teach": {
+    "tests": "15–16-savollarda qisqa suhbatni eshitasiz va toʻrtta rasmni koʻrasiz. Mos rasmda suhbat paytida kim qayerda turgani va nima qilayotgani tasvirlanadi. Boshqa rasmlarda ham oʻsha odamlar yoki buyumlar boʻlishi mumkin, ammo harakat oʻzgaradi.",
+    "method": [
+      "Tinglashdan oldin toʻrtta rasmni koʻrib, farqlarini ayting: kim nimani ushlab turibdi, qayerda turibdi, kim kimga nima beryapti?",
+      "Feʼlga va harakatni kim bajarishiga quloq tuting. 찍어 주시겠어요? («Meni suratga olib bera olasizmi?») deyilsa, fotoapparatni suhbatdosh ushlab turadi.",
+      "Aynan suhbat paytidagi holat tasvirlangan rasmni tanlang. Undan oldingi yoki keyingi holat chalgʻitishi mumkin."
+    ],
+    "traps": [
+      "Bir xil buyum bilan turli ishlar qilinadi. Masalan, bir rasmda tort sotib olinyapti, boshqasida esa pishirilyapti.",
+      "Rollar almashishi mumkin: masalan, ayolning oʻrniga erkak suratga olmoqda.",
+      "Suhbatdan oldingi yoki keyingi voqea tasvirlangan rasm."
+    ],
+    "phrases": [
+      {
+        "en": "… qilib bera olasizmi?"
+      },
+      {
+        "en": "suratga olmoq"
+      },
+      {
+        "en": "ichidan olmoq"
+      },
+      {
+        "en": "bir soyabondan birga foydalanmoq"
+      },
+      {
+        "en": "qaysi, qanday"
+      },
+      {
+        "en": "gullarni sanashda ishlatiladigan hisob soʻzi"
+      }
+    ],
+    "example": {
+      "item": {
+        "promptEn": "Tinglang va suhbatga mos rasmni tanlang.",
+        "explain": "Erkak narxini soʻrab, besh dona gul sotib oladi. Demak, u gul doʻkonidagi xaridor."
+      },
+      "walkthrough": [
+        "Tinglashdan oldin rasmlarga qarang. Uchta rasmda gul bor. Toʻgʻri rasmni harakatga qarab ajratasiz.",
+        "얼마예요? va 다섯 송이 주세요 iboralaridan erkak gul sotib olayotganini bilamiz.",
+        "Faqat ① da erkak sotuvchidan gul sotib olayotgani tasvirlangan."
+      ]
+    }
+  },
+  "items": {
+    "tk-t1lc-01": {
+      "promptEn": "Tinglang va suhbatga mos rasmni tanlang.",
+      "explain": "Erkak xaridorni 어서 오세요 deb kutib oladi. Ayol esa qulupnayli tort buyurtma qiladi. Demak, u qandolat doʻkonida tort sotib olyapti.",
+      "vocab": [
+        {
+          "en": "qulupnay"
+        },
+        {
+          "en": "qidirmoq"
+        }
+      ]
+    },
+    "tk-t1lc-02": {
+      "promptEn": "Tinglang va suhbatga mos rasmni tanlang.",
+      "explain": "Erkak ayoldan uni suratga olib berishini soʻraydi (찍어 주시겠어요?), ayol esa sanay boshlaydi. Fotoapparat ayolning qoʻlida, erkak esa suratga tushyapti.",
+      "vocab": [
+        {
+          "en": "kechirasiz (eʼtiborni jalb qilish uchun)"
+        },
+        {
+          "en": "jilmaymoq"
+        }
+      ]
+    },
+    "tk-t1lc-03": {
+      "promptEn": "Tinglang va suhbatga mos rasmni tanlang.",
+      "explain": "Ayol tepadagi kitobni olib berishini soʻraydi (저 위에 있는 책을 꺼내 주시겠어요?), erkak esa kitobni olib beradi.",
+      "vocab": [
+        {
+          "en": "tepa, yuqorida"
+        },
+        {
+          "en": "ichidan yoki tepadan olib bermoq"
+        }
+      ]
+    },
+    "tk-t1lc-04": {
+      "promptEn": "Tinglang va suhbatga mos rasmni tanlang.",
+      "explain": "우산 같이 써요 «bir soyabon ostida birga boraylik» degani. Ular bitta soyabon ostida yonma-yon ketishyapti.",
+      "vocab": [
+        {
+          "en": "soyabon tutmoq"
+        },
+        {
+          "en": "koʻngli taskin topmoq"
+        }
+      ]
+    }
+  }
+}
