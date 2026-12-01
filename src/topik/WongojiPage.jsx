@@ -8,11 +8,13 @@ import { WongojiGrid } from './Writing.jsx';
 const SAMPLE = '20대와 30대 성인 1,000명을 대상으로 운동 습관에 대해 조사하였다. 그 결과 일주일에 3번 이상 운동한다고 응답한 사람은 2020년 25%에서 2025년 41%로 크게 증가하였다.\n이러한 변화의 원인으로는 건강에 대한 관심이 높아진 것을 들 수 있다.';
 
 const RULES = [
-  ['One character per cell', 'Every Hangul syllable, letter or punctuation mark takes its own cell.'],
+  ['One character per cell', 'Every Hangul syllable, capital Latin letter or punctuation mark takes its own cell.'],
   ['Spaces count', 'A space between words takes a cell and counts toward the length. Q53 and Q54 limits include spaces.'],
   ['Indent each paragraph', 'Leave the first cell of every paragraph empty. Do not leave other cells empty at the start of a line.'],
   ['No space at the start of a line', 'If a space would fall in the first cell of a new line, leave it out and start with the next word.'],
-  ['Two digits per cell', 'Numbers go two digits to a cell: 2026 fills two cells as 20 and 26.'],
+  ['Two digits or two small letters per cell', 'Numbers go two digits to a cell: 2026 fills two cells as 20 and 26. Lowercase Latin letters pair up the same way, so cm fits in one cell, while capitals such as TV take a cell each.'],
+  ['Space after ? and !', 'After a question mark or an exclamation mark, leave one cell empty before the next sentence. After a full stop or a comma, go straight on.'],
+  ['Long marks take two cells', 'A dash (―) and an ellipsis (……) each fill two cells.'],
   ['Punctuation at the end of a line', 'If a line ends exactly at the last cell, write the full stop or comma in that same last cell instead of starting a new line with it.'],
 ];
 

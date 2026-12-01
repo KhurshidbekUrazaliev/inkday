@@ -145,7 +145,8 @@ export function WritingTask({ item, value = {}, onChange, mode }) {
   }
 
   const text = value.text ?? '';
-  const result = checkWriting(text, { kind: item.kind, limits: item.limits, prompt: item.passage });
+  const prompt = [item.prompt, item.passage].filter(Boolean).join('\n');
+  const result = checkWriting(text, { kind: item.kind, limits: item.limits, prompt });
   return (
     <div className="writing">
       {item.outline && !exam && (

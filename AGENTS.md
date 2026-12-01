@@ -141,11 +141,11 @@ _(format: `- [from → to] request (status)`)_
 
 The [question-type map](docs/TOPIK-QUESTION-TYPES.md) gives the paper and question numbers behind these lesson requests.
 
-- [Builder → Lead] L10 listening Q27 asks for the conversation topic. Include it alongside purpose at Q25, reason at Q29 and detail checks at Q26, Q28 and Q30. (open)
-- [Builder → Lead] L10 reading Q52 asks for the topic of a shared passage. Include it in the Q49–70 lesson. (open)
-- [Builder → Lead] L10 reading Q57 and Q58 each present a separate set of sentences to order. Give each its own text when building the longer reading set. (open)
-- [Builder → Lead] L10 reading Q70 asks learners to draw a supported conclusion. Include inference alongside the stated-detail questions. (open)
-- [Builder → Lead] L11 listening Q21–50 pairs two different tasks on one recording. Use the per-question map for speaker intention, role, attitude, prior context and manner of speaking as well as topic and detail. Allow the observed variants at Q44 and Q50. (open)
+- [Builder → Lead] L10 listening Q27 asks for the conversation topic. Include it alongside purpose at Q25, reason at Q29 and detail checks at Q26, Q28 and Q30. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
+- [Builder → Lead] L10 reading Q52 asks for the topic of a shared passage. Include it in the Q49–70 lesson. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
+- [Builder → Lead] L10 reading Q57 and Q58 each present a separate set of sentences to order. Give each its own text when building the longer reading set. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
+- [Builder → Lead] L10 reading Q70 asks learners to draw a supported conclusion. Include inference alongside the stated-detail questions. (partly done: B10 added this to the lesson guide; a practice item for it is still open)
+- [Builder → Lead] L11 listening Q21–50 pairs two different tasks on one recording. Use the per-question map for speaker intention, role, attitude, prior context and manner of speaking as well as topic and detail. Allow the observed variants at Q44 and Q50. (partly done: B10 added intention, attitude, prior context and manner of speaking to the guide; items cover topic, detail, attitude and activity. Items for intention, role and prior context are still open)
 - [Builder → Lead] L11 reading Q5–8 asks what the material is about. Include campaign themes at Q7 and the function of practical instructions at Q8 alongside the advertised product and place at Q5–6. (open)
 - [Builder → Lead] L11 reading Q11–12 matches claims against short prose passages. Use a notice for Q9 and a graph for Q10. (open)
 - [Builder → Lead] L11 reading Q19–20 is missing. Add a shared passage with a linking-expression gap and a main-topic question. (open)
@@ -155,10 +155,10 @@ The [question-type map](docs/TOPIK-QUESTION-TYPES.md) gives the paper and questi
 - [Builder → Lead] L11 reading Q42–43 asks about a character's feelings and a supported conclusion. Distinguish these from the author's attitude at Q46 and stated details at Q47 and Q50. (open)
 - [Builder → Lead] L11 reading Q44 and Q49 require gap completion within a shared passage. Include those slots in the long-passage lesson. (open)
 - [Builder → Lead] L11 reading Q45 asks for the main topic of the same passage as Q44. Include that skill in the long-passage lesson. (open)
-- [Builder → Lead] L12 writing needs task-specific register guidance. For Q51, teach the level of politeness appropriate to the recipient. Model plain expository endings in Q53–54. (open)
-- [Builder → Lead] L12 writing Q53 also accepts a qualitative diagram as source material in the official guide. Teach how to report relationships as well as numerical trends. (open)
-- [Builder → Lead] Update the manuscript-paper tool and lesson to distinguish paired lowercase Latin letters from full-cell capitals and to describe wide punctuation and spacing after question marks and exclamation marks. [Manuscript guide](https://exam.topik.go.kr/nasdata/webnas/raonkeditordata/uploadId/2024/02/20240227_175447974_51977.pdf) · [Letter case examples](https://wongoji.com/rules) (open)
-- [Builder → Lead] Pass both the essay introduction and its guiding points to the copied-prompt checker. The essay view currently passes only the passage, so it misses a copied introduction. (open)
+- [Builder → Lead] L12 writing needs task-specific register guidance. For Q51, teach the level of politeness appropriate to the recipient. Model plain expository endings in Q53–54. (done in B10)
+- [Builder → Lead] L12 writing Q53 also accepts a qualitative diagram as source material in the official guide. Teach how to report relationships as well as numerical trends. (done in B10)
+- [Builder → Lead] Update the manuscript-paper tool and lesson to distinguish paired lowercase Latin letters from full-cell capitals and to describe wide punctuation and spacing after question marks and exclamation marks. [Manuscript guide](https://exam.topik.go.kr/nasdata/webnas/raonkeditordata/uploadId/2024/02/20240227_175447974_51977.pdf) · [Letter case examples](https://wongoji.com/rules) (done: page rules and lesson steps updated)
+- [Builder → Lead] Pass both the essay introduction and its guiding points to the copied-prompt checker. The essay view currently passes only the passage, so it misses a copied introduction. (done: the essay view passes both; tests in `src/topik/__tests__/writing.test.jsx`)
 
 ## Status log (append only, newest at bottom)
 
@@ -183,3 +183,4 @@ _(format: `YYYY-MM-DD HH:MM UTC | role | task | note`. Earlier phases: [docs/his
 - 2026-12-01 04:10 UTC | Builder | B13 | Merged PR #18 with on-demand TOPIK loading and the mobile performance measurements.
 - 2026-12-01 02:53 UTC | Builder | B9 | Started engine tests against the published TOPIK implementation while L7 is in progress.
 - 2026-12-01 02:56 UTC | Builder | B9 | Added 48 engine tests and corrected writing feedback and manuscript layout regressions. Submitted for review.
+- 2026-12-01 | Lead | B8, B9 | Merged PR #15 and PR #16. Closed the two B9 requests (원고지 rules for lowercase pairs, ?/! spacing and long marks; the essay copy check now reads the introduction and the guiding points). B8 content requests that need new items stay open: TOPIK II reading Q5–8, Q11–12, Q19–24, Q32–34, Q42–45 and Q49, plus practice items for TOPIK I Q27, Q52, Q57–58 and Q70.

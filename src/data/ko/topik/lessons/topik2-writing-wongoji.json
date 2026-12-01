@@ -6,12 +6,15 @@
       "Give each Hangul syllable or capital Latin letter one cell. Pair lowercase Latin letters, and count a space between words as one cell.",
       "Never start a line with an empty cell for a space: start with the next word.",
       "Write two digits in one cell: 2026 takes two cells, 20 and 26.",
-      "If a line ends exactly at the last cell, put the full stop or comma in that last cell with the letter."
+      "If a line ends exactly at the last cell, put the full stop or comma in that last cell with the letter.",
+      "Leave one empty cell after a question mark or an exclamation mark. A full stop or a comma needs no empty cell after it.",
+      "Give a dash (―) or an ellipsis (……) two cells."
     ],
     "traps": [
       "Forgetting that spaces count toward 200–300 and 600–700.",
       "Starting a new line with a full stop or a comma.",
-      "Leaving cells empty at the start of a line that is not a new paragraph."
+      "Leaving cells empty at the start of a line that is not a new paragraph.",
+      "Writing two capital letters in one cell. Only lowercase letters and digits pair up."
     ],
     "phrases": [
       { "ko": "원고지", "en": "manuscript paper" }, { "ko": "칸", "en": "cell" }, { "ko": "띄어쓰기", "en": "space between words" },
